@@ -1,0 +1,31 @@
+dataset,stage,n_queries,mean_ms,median_ms
+banknote,boxes (meets),50,0.01988105985,0.01958400026
+banknote,coverage bitset,50,0.3613109002,0.3597940013
+banknote,coverage numpy,50,16.1350422,16.0535085
+banknote,score 12 metrics,50,5.11181664,5.005638999
+banknote,rank+select+vote k=1,50,0.06999459991,0.06968749949
+banknote,rank+select+vote k=3,50,0.0598353002,0.05972950203
+banknote,rank+select+vote k=5,50,0.05851953974,0.05777099977
+banknote,rank+select+vote k=10,50,0.05747285992,0.0573340003
+banknote,predict_one end to end (k=5),50,0.4453464802,0.4218775011
+banknote,300-configuration grid,50,12.26222088,11.8975835
+transfusion,boxes (meets),50,0.006876000116,0.006832997315
+transfusion,coverage bitset,50,0.07938897994,0.0790005015
+transfusion,coverage numpy,50,3.522929,3.512425001
+transfusion,score 12 metrics,50,0.9165291601,0.9086325008
+transfusion,rank+select+vote k=1,50,0.03557784003,0.0351464987
+transfusion,rank+select+vote k=3,50,0.03189855997,0.03120850124
+transfusion,rank+select+vote k=5,50,0.03119695975,0.03079200178
+transfusion,rank+select+vote k=10,50,0.03067845981,0.03072900108
+transfusion,predict_one end to end (k=5),50,0.1520329196,0.1448759995
+transfusion,300-configuration grid,50,6.29864838,6.163050501
+wdbc,boxes (meets),50,0.01482334017,0.01454199992
+wdbc,coverage bitset,50,0.9468674601,0.9323625018
+wdbc,coverage numpy,50,3.855242,3.841096499
+wdbc,score 12 metrics,50,6.0106458,5.967177001
+wdbc,rank+select+vote k=1,50,0.02468774022,0.0238749999
+wdbc,rank+select+vote k=3,50,0.02152183981,0.02110449896
+wdbc,rank+select+vote k=5,50,0.0209843801,0.02056300036
+wdbc,rank+select+vote k=10,50,0.02076257981,0.02033350029
+wdbc,predict_one end to end (k=5),50,1.00982882,1.004592501
+wdbc,300-configuration grid,50,12.62688438,12.432858

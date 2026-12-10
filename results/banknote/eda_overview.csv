@@ -1,0 +1,2 @@
+dataset,title,rows,features,feature_dtype_raw,missing_values_raw,exact_duplicate_rows,duplicate_descriptions_conflicting_labels,class_0_count,class_1_count,class_0_share,class_1_share,positive_label,source_url,doi,sha256
+banknote,Banknote Authentication,1372,4,float64,0,24,0,762,610,0.555393586,0.444606414,1,https://archive.ics.uci.edu/static/public/267/banknote+authentication.zip,https://doi.org/10.24432/C55P57,d0539aaed2139ba7a587b3e34fb345ce503ff7d5d33dbf9912d8e195ce425cb9

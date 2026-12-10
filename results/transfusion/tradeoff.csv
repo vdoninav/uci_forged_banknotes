@@ -1,0 +1,21 @@
+dataset,model,family,metric,strategy,k,f1_mean,f1_std,n_splits,f1_source,size_per_prediction,unit,rules_per_prediction,size_mean_over_splits,conditions_unit
+transfusion,qw_precision/shared/k=1,lazy,qw_precision,shared,1,0.3692933153,0.04878733777,10,lazy_grid_summary.csv,3,interval conditions of the retained candidates,1,,True
+transfusion,qw_precision/shared/k=3,lazy,qw_precision,shared,3,0.4030242998,0.04767436434,10,lazy_grid_summary.csv,9,interval conditions of the retained candidates,3,,True
+transfusion,qw_precision/shared/k=5,lazy,qw_precision,shared,5,0.3823128201,0.04915338628,10,lazy_grid_summary.csv,15,interval conditions of the retained candidates,5,,True
+transfusion,qw_precision/shared/k=10,lazy,qw_precision,shared,10,0.3710249588,0.04016894893,10,lazy_grid_summary.csv,30,interval conditions of the retained candidates,10,,True
+transfusion,graded_hypothesis/shared/k=1,lazy,graded_hypothesis,shared,1,0.3262351114,0.05786143693,10,lazy_grid_summary.csv,3,interval conditions of the retained candidates,1,,True
+transfusion,graded_hypothesis/shared/k=3,lazy,graded_hypothesis,shared,3,0.3389055931,0.07665594214,10,lazy_grid_summary.csv,9,interval conditions of the retained candidates,3,,True
+transfusion,graded_hypothesis/shared/k=5,lazy,graded_hypothesis,shared,5,0.3526358834,0.08676156807,10,lazy_grid_summary.csv,15,interval conditions of the retained candidates,5,,True
+transfusion,graded_hypothesis/shared/k=10,lazy,graded_hypothesis,shared,10,0.3626757322,0.08173746455,10,lazy_grid_summary.csv,30,interval conditions of the retained candidates,10,,True
+transfusion,qw_precision/all,lazy,qw_precision,all,0,0.1452410824,0.08142658227,10,lazy_grid_summary.csv,1197,interval conditions of the retained candidates,399,,True
+transfusion,graded_hypothesis/all,lazy,graded_hypothesis,all,0,0.4917264416,0.04574370336,10,lazy_grid_summary.csv,1197,interval conditions of the retained candidates,399,,True
+transfusion,wracc/per_class/k=10,lazy,wracc,per_class,10,0.4545693255,0.01865641377,10,lazy_grid_summary.csv,60,interval conditions of the retained candidates,20,,True
+transfusion,classical_rule,lazy,-,classical_rule,0,0.1447246479,0.03770178607,10,lazy_grid_summary.csv,70.42666667,interval conditions of the accepted candidates,23.47555556,,True
+transfusion,accepted_share,lazy,-,accepted_share,0,0.4099987588,0.06128422818,10,lazy_grid_summary.csv,70.42666667,interval conditions of the accepted candidates,23.47555556,,True
+transfusion,validated (split 0: wracc/per_class/k=10),lazy validated,wracc,per_class,10,0.4282094781,0.05069605027,10,lazy_validated_summary.csv (scope overall),60,interval conditions of the retained candidates,20,,True
+transfusion,knn,baseline,-,-,0,0.4249995262,0.05728426456,10,baselines_summary.csv,45,stored feature values of the k neighbours,,32.4,False
+transfusion,logreg,baseline,-,-,0,0.172885649,0.06833563513,10,baselines_summary.csv,4,coefficients and intercept,,4,False
+transfusion,svm_rbf,baseline,-,-,0,0.4114847283,0.0613721177,10,baselines_summary.csv,254,support vectors,,256.6,False
+transfusion,decision_tree,baseline,-,-,0,0.4283996394,0.0693797181,10,baselines_summary.csv,3.915555556,conditions on the decision path,,4.173777778,True
+transfusion,random_forest,baseline,-,-,0,0.4111786542,0.06044373683,10,baselines_summary.csv,805.64,conditions on the decision paths of all trees,,640.7031111,True
+transfusion,xgboost,baseline,-,-,0,0.388671901,0.09015162408,10,baselines_summary.csv,926.6355556,conditions on the decision paths of all trees,,740.5075556,True

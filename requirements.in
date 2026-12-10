@@ -1,0 +1,30 @@
+# Direct dependencies. requirements.txt is the pinned lock compiled from this
+# file; regenerate it with:
+#   uv pip compile requirements.in --universal --python-version 3.12 -o requirements.txt
+
+# numerical core and experiment code
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+joblib
+
+# figures and Markdown tables
+matplotlib
+tabulate
+
+# tests
+pytest
+
+# notebook execution
+nbformat
+nbclient
+nbconvert
+ipykernel
+ipython
+
+# PDF report: REPORT.md -> reports/report.pdf (reportlab), text extraction for checks (pypdf)
+markdown-it-py
+reportlab
+pypdf

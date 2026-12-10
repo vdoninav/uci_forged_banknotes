@@ -1,0 +1,23 @@
+group,a,b,pearson
+all,variance,skewness,0.26402553
+all,variance,curtosis,-0.380849972
+all,variance,entropy,0.276816696
+all,skewness,curtosis,-0.7868952243
+all,skewness,entropy,-0.5263208425
+all,curtosis,entropy,0.3188408877
+class 0,variance,skewness,-0.2266616091
+class 0,variance,curtosis,-0.3299912102
+class 0,variance,entropy,0.4161099305
+class 0,skewness,curtosis,-0.7507395419
+class 0,skewness,entropy,-0.6744107189
+class 0,curtosis,entropy,0.4145425928
+class 1,variance,skewness,0.07368861833
+class 1,variance,curtosis,-0.4738669215
+class 1,variance,entropy,0.3240429374
+class 1,skewness,curtosis,-0.8876639555
+class 1,skewness,entropy,-0.5089379082
+class 1,curtosis,entropy,0.276016548
+all,variance,class,-0.7248431424
+all,skewness,class,-0.4446877576
+all,curtosis,class,0.155883236
+all,entropy,class,-0.02342367895

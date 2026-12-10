@@ -1,0 +1,13 @@
+group,a,b,pearson
+all,recency,frequency,-0.1827454681
+all,recency,time,0.1606180942
+all,frequency,time,0.6349402703
+class 0,recency,frequency,-0.1268616244
+class 0,recency,time,0.1752466221
+class 0,frequency,time,0.6540327341
+class 1,recency,frequency,-0.1911013361
+class 1,recency,time,0.07059923745
+class 1,frequency,time,0.74023336
+all,recency,donated,-0.2798688674
+all,frequency,donated,0.2186334418
+all,time,donated,-0.03585440804

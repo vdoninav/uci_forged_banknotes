@@ -1,0 +1,5 @@
+.DS_Store
+.venv/
+*cache*
+*logs*
+*env*

@@ -1,0 +1,61 @@
+dataset,pipeline,strategy,k,max_rel_width,n_queries,mean_ms,median_ms,mean_coverage_computed,frac_no_candidates,test_f1,test_abstention_rate,inner_val_f1,inner_selected
+banknote,(a) shared full coverage,shared,1,none,412,0.4584953785,0.4579409997,949,0,1,0,0.9976635514,False
+banknote,(b) two_stage shortlist,two_stage,1,none,412,0.1431067137,0.1389384997,40,0,1,0,,False
+banknote,(c) shared max_rel_width 0.1,shared,1,0.1,412,0.1015853108,0.1002089994,28.71601942,0,1,0,0.9988304094,True
+banknote,(c) shared max_rel_width 0.2,shared,1,0.2,412,0.1423899053,0.1380635003,135.973301,0,1,0,0.9976635514,False
+banknote,(c) shared max_rel_width 0.3,shared,1,0.3,412,0.2177756652,0.2191474978,326.315534,0,1,0,0.9976635514,False
+banknote,(a) shared full coverage,shared,3,none,412,0.4702677889,0.4688990011,949,0,1,0,0.9964994166,False
+banknote,(b) two_stage shortlist,two_stage,3,none,412,0.1418312306,0.1396260013,40,0,1,0,,False
+banknote,(c) shared max_rel_width 0.1,shared,3,0.1,412,0.09853359944,0.09772999874,28.71601942,0,1,0,0.9988304094,True
+banknote,(c) shared max_rel_width 0.2,shared,3,0.2,412,0.1347115727,0.1328340004,135.973301,0,1,0,0.9964994166,False
+banknote,(c) shared max_rel_width 0.3,shared,3,0.3,412,0.2120958228,0.2100849997,326.315534,0,1,0,0.9964994166,False
+banknote,(a) shared full coverage,shared,5,none,412,0.4510451796,0.4521494993,949,0,1,0,0.9930232558,False
+banknote,(b) two_stage shortlist,two_stage,5,none,412,0.1404298156,0.1382089977,40,0,1,0,,False
+banknote,(c) shared max_rel_width 0.1,shared,5,0.1,412,0.0949066698,0.09420899914,28.71601942,0,1,0,0.9988304094,True
+banknote,(c) shared max_rel_width 0.2,shared,5,0.2,412,0.130354517,0.1295010006,135.973301,0,1,0,0.9941792782,False
+banknote,(c) shared max_rel_width 0.3,shared,5,0.3,412,0.2123521141,0.2085225005,326.315534,0,1,0,0.9930232558,False
+banknote,(a) shared full coverage,shared,10,none,412,0.4509462476,0.4502534994,949,0,1,0,0.9953379953,False
+banknote,(b) two_stage shortlist,two_stage,10,none,412,0.1361526238,0.1344600005,40,0,1,0,,False
+banknote,(c) shared max_rel_width 0.1,shared,10,0.1,412,0.09769706797,0.09647999832,28.71601942,0,1,0,0.9988304094,True
+banknote,(c) shared max_rel_width 0.2,shared,10,0.2,412,0.1336096334,0.1320844985,135.973301,0,1,0,0.9953379953,False
+banknote,(c) shared max_rel_width 0.3,shared,10,0.3,412,0.2113156941,0.2088559995,326.315534,0,1,0,0.9953379953,False
+transfusion,(a) shared full coverage,shared,1,none,225,0.1446413466,0.144292997,399,0,0.3461538462,0,0.3090128755,False
+transfusion,(b) two_stage shortlist,two_stage,1,none,225,0.09685115121,0.09654300084,40,0,0.3461538462,0,,False
+transfusion,(c) shared max_rel_width 0.1,shared,1,0.1,225,0.07837194227,0.07595900024,35.37777778,0,0.3461538462,0,0.303030303,False
+transfusion,(c) shared max_rel_width 0.2,shared,1,0.2,225,0.1057468,0.1055419998,137.8088889,0,0.3461538462,0,0.3189655172,True
+transfusion,(c) shared max_rel_width 0.3,shared,1,0.3,225,0.1265836134,0.1285010003,221.0933333,0,0.3461538462,0,0.3090128755,False
+transfusion,(a) shared full coverage,shared,3,none,225,0.1524755599,0.1506679982,399,0,0.4375,0,0.3240740741,False
+transfusion,(b) two_stage shortlist,two_stage,3,none,225,0.100368609,0.09870899885,40,0,0.4375,0,,False
+transfusion,(c) shared max_rel_width 0.1,shared,3,0.1,225,0.07757878655,0.07570900198,35.37777778,0,0.3870967742,0,0.3142857143,False
+transfusion,(c) shared max_rel_width 0.2,shared,3,0.2,225,0.10708144,0.1053759988,137.8088889,0,0.4375,0,0.3333333333,True
+transfusion,(c) shared max_rel_width 0.3,shared,3,0.3,225,0.1350777867,0.1305430014,221.0933333,0,0.4375,0,0.3240740741,False
+transfusion,(a) shared full coverage,shared,5,none,225,0.1674351199,0.1574599992,399,0,0.4565217391,0,0.33,False
+transfusion,(b) two_stage shortlist,two_stage,5,none,225,0.1046432623,0.1012510002,40,0,0.4731182796,0,,False
+transfusion,(c) shared max_rel_width 0.1,shared,5,0.1,225,0.07829087114,0.07708399789,35.37777778,0,0.4395604396,0,0.3383084577,True
+transfusion,(c) shared max_rel_width 0.2,shared,5,0.2,225,0.1242805021,0.1106680029,137.8088889,0,0.4731182796,0,0.33,False
+transfusion,(c) shared max_rel_width 0.3,shared,5,0.3,225,0.132898889,0.130417,221.0933333,0,0.4731182796,0,0.328358209,False
+transfusion,(a) shared full coverage,shared,10,none,225,0.1941675645,0.1650850027,399,0,0.4367816092,0,0.3608247423,False
+transfusion,(b) two_stage shortlist,two_stage,10,none,225,0.1021984178,0.09879199933,40,0,0.4494382022,0,,False
+transfusion,(c) shared max_rel_width 0.1,shared,10,0.1,225,0.07980771575,0.07791700045,35.37777778,0,0.4545454545,0,0.385786802,True
+transfusion,(c) shared max_rel_width 0.2,shared,10,0.2,225,0.1090237156,0.1057090012,137.8088889,0,0.4719101124,0,0.3711340206,False
+transfusion,(c) shared max_rel_width 0.3,shared,10,0.3,225,0.1282664578,0.1287090017,221.0933333,0,0.4719101124,0,0.358974359,False
+wdbc,(a) shared full coverage,shared,1,none,171,1.040547217,1.030633997,398,0,0.953125,0,0.9261744966,True
+wdbc,(b) two_stage shortlist,two_stage,1,none,171,0.2933603393,0.2907110029,40,0,0.953125,0,,False
+wdbc,(c) shared max_rel_width 0.1,shared,1,0.1,171,0.1704698481,0.1637519999,0.3859649123,0.7543859649,0.03076923077,0,0.06535947712,False
+wdbc,(c) shared max_rel_width 0.2,shared,1,0.2,171,0.2298704912,0.221459999,25.2748538,0.1228070175,0.8035714286,0,0.6778242678,False
+wdbc,(c) shared max_rel_width 0.3,shared,1,0.3,171,0.4047682456,0.4146290012,106.5087719,0.0350877193,0.9193548387,0,0.8561151079,False
+wdbc,(a) shared full coverage,shared,3,none,171,1.02313221,1.016634,398,0,0.9677419355,0,0.9513888889,True
+wdbc,(b) two_stage shortlist,two_stage,3,none,171,0.2803183391,0.2775449975,40,0,0.9677419355,0,,False
+wdbc,(c) shared max_rel_width 0.1,shared,3,0.1,171,0.1711491636,0.1636270026,0.3859649123,0.7543859649,0.03076923077,0,0.06535947712,False
+wdbc,(c) shared max_rel_width 0.2,shared,3,0.2,171,0.2315359472,0.2192520005,25.2748538,0.1228070175,0.8256880734,0,0.7118644068,False
+wdbc,(c) shared max_rel_width 0.3,shared,3,0.3,171,0.4087300351,0.4211289997,106.5087719,0.0350877193,0.9333333333,0,0.8888888889,False
+wdbc,(a) shared full coverage,shared,5,none,171,1.024431006,1.022091998,398,0,0.9516129032,0,0.9436619718,True
+wdbc,(b) two_stage shortlist,two_stage,5,none,171,0.2951454855,0.2908360002,40,0,0.9516129032,0,,False
+wdbc,(c) shared max_rel_width 0.1,shared,5,0.1,171,0.1725108421,0.1655019987,0.3859649123,0.7543859649,0.03076923077,0,0.06535947712,False
+wdbc,(c) shared max_rel_width 0.2,shared,5,0.2,171,0.236083269,0.2256270018,25.2748538,0.1228070175,0.8148148148,0,0.7063829787,False
+wdbc,(c) shared max_rel_width 0.3,shared,5,0.3,171,0.4125288482,0.4157960029,106.5087719,0.0350877193,0.9075630252,0,0.8764044944,False
+wdbc,(a) shared full coverage,shared,10,none,171,1.075567474,1.042926,398,0,0.9593495935,0,0.9366197183,True
+wdbc,(b) two_stage shortlist,two_stage,10,none,171,0.3002132516,0.2907529997,40,0,0.9593495935,0,,False
+wdbc,(c) shared max_rel_width 0.1,shared,10,0.1,171,0.1649562103,0.1581679971,0.3859649123,0.7543859649,0.03076923077,0,0.06535947712,False
+wdbc,(c) shared max_rel_width 0.2,shared,10,0.2,171,0.2280305439,0.222876999,25.2748538,0.1228070175,0.8256880734,0,0.7008547009,False
+wdbc,(c) shared max_rel_width 0.3,shared,10,0.3,171,0.4168334739,0.4316699997,106.5087719,0.0350877193,0.9152542373,0,0.8689138577,False

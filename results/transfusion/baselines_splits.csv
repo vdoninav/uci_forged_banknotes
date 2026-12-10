@@ -1,0 +1,61 @@
+dataset,split,model,n_test,accuracy,precision,recall,f1,params,unit,units_per_prediction,n_neighbors,n_features,n_support_vectors,n_leaves,depth,n_trees,mean_leaves_per_tree
+transfusion,0,knn,225,0.8,0.6551724138,0.3518518519,0.4578313253,"{""n_neighbors"": 15}",stored feature values of the k neighbours,45,15,3,,,,,
+transfusion,0,logreg,225,0.7688888889,0.625,0.09259259259,0.1612903226,"{""alpha"": 0.01}",coefficients and intercept,4,,3,,,,,
+transfusion,0,svm_rbf,225,0.7911111111,0.6,0.3888888889,0.4719101124,"{""C"": 100.0, ""gamma"": ""scale""}",support vectors,254,,3,254,,,,
+transfusion,0,decision_tree,225,0.7866666667,0.5652173913,0.4814814815,0.52,"{""max_depth"": 4, ""min_samples_leaf"": 1}",conditions on the decision path,3.915555556,,,,15,4,,
+transfusion,0,random_forest,225,0.7333333333,0.4423076923,0.4259259259,0.4339622642,"{""max_depth"": null, ""min_samples_leaf"": 1}",conditions on the decision paths of all trees,805.64,,,,,,100,116.24
+transfusion,0,xgboost,225,0.72,0.4237288136,0.462962963,0.4424778761,"{""learning_rate"": 0.3, ""max_depth"": 5}",conditions on the decision paths of all trees,926.6355556,,,,,,200,
+transfusion,1,knn,225,0.7333333333,0.4375,0.3888888889,0.4117647059,"{""n_neighbors"": 3}",stored feature values of the k neighbours,9,3,3,,,,,
+transfusion,1,logreg,225,0.76,0.5,0.05555555556,0.1,"{""alpha"": 0.01}",coefficients and intercept,4,,3,,,,,
+transfusion,1,svm_rbf,225,0.7777777778,0.5714285714,0.2962962963,0.3902439024,"{""C"": 100.0, ""gamma"": ""scale""}",support vectors,257,,3,257,,,,
+transfusion,1,decision_tree,225,0.7688888889,0.5227272727,0.4259259259,0.4693877551,"{""max_depth"": 3, ""min_samples_leaf"": 5}",conditions on the decision path,3,,,,8,3,,
+transfusion,1,random_forest,225,0.7866666667,0.6071428571,0.3148148148,0.4146341463,"{""max_depth"": null, ""min_samples_leaf"": 5}",conditions on the decision paths of all trees,596.7155556,,,,,,100,35.5
+transfusion,1,xgboost,225,0.7955555556,0.6333333333,0.3518518519,0.4523809524,"{""learning_rate"": 0.05, ""max_depth"": 5}",conditions on the decision paths of all trees,943.3422222,,,,,,200,
+transfusion,2,knn,225,0.8044444444,0.6315789474,0.4444444444,0.5217391304,"{""n_neighbors"": 3}",stored feature values of the k neighbours,9,3,3,,,,,
+transfusion,2,logreg,225,0.7822222222,0.7777777778,0.1296296296,0.2222222222,"{""alpha"": 10.0}",coefficients and intercept,4,,3,,,,,
+transfusion,2,svm_rbf,225,0.8222222222,0.8181818182,0.3333333333,0.4736842105,"{""C"": 100.0, ""gamma"": ""scale""}",support vectors,279,,3,279,,,,
+transfusion,2,decision_tree,225,0.8222222222,0.7692307692,0.3703703704,0.5,"{""max_depth"": 4, ""min_samples_leaf"": 5}",conditions on the decision path,3.946666667,,,,15,4,,
+transfusion,2,random_forest,225,0.7822222222,0.5641025641,0.4074074074,0.4731182796,"{""max_depth"": null, ""min_samples_leaf"": 1}",conditions on the decision paths of all trees,789.2,,,,,,100,116.89
+transfusion,2,xgboost,225,0.8088888889,0.6486486486,0.4444444444,0.5274725275,"{""learning_rate"": 0.05, ""max_depth"": 5}",conditions on the decision paths of all trees,928.6577778,,,,,,200,
+transfusion,3,knn,225,0.7733333333,0.5483870968,0.3148148148,0.4,"{""n_neighbors"": 15}",stored feature values of the k neighbours,45,15,3,,,,,
+transfusion,3,logreg,225,0.7422222222,0.3,0.05555555556,0.09375,"{""alpha"": 0.01}",coefficients and intercept,4,,3,,,,,
+transfusion,3,svm_rbf,225,0.7822222222,0.5925925926,0.2962962963,0.3950617284,"{""C"": 100.0, ""gamma"": ""scale""}",support vectors,252,,3,252,,,,
+transfusion,3,decision_tree,225,0.7644444444,0.5151515152,0.3148148148,0.3908045977,"{""max_depth"": 6, ""min_samples_leaf"": 5}",conditions on the decision path,5.462222222,,,,38,6,,
+transfusion,3,random_forest,225,0.7777777778,0.5714285714,0.2962962963,0.3902439024,"{""max_depth"": null, ""min_samples_leaf"": 5}",conditions on the decision paths of all trees,570.4533333,,,,,,100,34.34
+transfusion,3,xgboost,225,0.7466666667,0.4210526316,0.1481481481,0.2191780822,"{""learning_rate"": 0.05, ""max_depth"": 3}",conditions on the decision paths of all trees,594.1822222,,,,,,200,
+transfusion,4,knn,225,0.7733333333,0.5428571429,0.3518518519,0.4269662921,"{""n_neighbors"": 15}",stored feature values of the k neighbours,45,15,3,,,,,
+transfusion,4,logreg,225,0.7733333333,0.6,0.1666666667,0.2608695652,"{""alpha"": 1.0}",coefficients and intercept,4,,3,,,,,
+transfusion,4,svm_rbf,225,0.7688888889,0.5277777778,0.3518518519,0.4222222222,"{""C"": 100.0, ""gamma"": ""scale""}",support vectors,255,,3,255,,,,
+transfusion,4,decision_tree,225,0.76,0.5,0.3703703704,0.4255319149,"{""max_depth"": 4, ""min_samples_leaf"": 1}",conditions on the decision path,3.973333333,,,,14,4,,
+transfusion,4,random_forest,225,0.8,0.6451612903,0.3703703704,0.4705882353,"{""max_depth"": null, ""min_samples_leaf"": 5}",conditions on the decision paths of all trees,572.9244444,,,,,,100,34.7
+transfusion,4,xgboost,225,0.7466666667,0.4634146341,0.3518518519,0.4,"{""learning_rate"": 0.05, ""max_depth"": 5}",conditions on the decision paths of all trees,924.28,,,,,,200,
+transfusion,5,knn,225,0.7822222222,0.619047619,0.2407407407,0.3466666667,"{""n_neighbors"": 15}",stored feature values of the k neighbours,45,15,3,,,,,
+transfusion,5,logreg,225,0.76,0.5,0.07407407407,0.1290322581,"{""alpha"": 1.0}",coefficients and intercept,4,,3,,,,,
+transfusion,5,svm_rbf,225,0.7733333333,0.56,0.2592592593,0.3544303797,"{""C"": 100.0, ""gamma"": ""scale""}",support vectors,251,,3,251,,,,
+transfusion,5,decision_tree,225,0.7422222222,0.4444444444,0.2962962963,0.3555555556,"{""max_depth"": null, ""min_samples_leaf"": 1}",conditions on the decision path,8.462222222,,,,141,19,,
+transfusion,5,random_forest,225,0.7688888889,0.5357142857,0.2777777778,0.3658536585,"{""max_depth"": null, ""min_samples_leaf"": 1}",conditions on the decision paths of all trees,786.7733333,,,,,,100,110.82
+transfusion,5,xgboost,225,0.76,0.5,0.2222222222,0.3076923077,"{""learning_rate"": 0.3, ""max_depth"": 3}",conditions on the decision paths of all trees,592.4622222,,,,,,200,
+transfusion,6,knn,225,0.8311111111,0.9,0.3333333333,0.4864864865,"{""n_neighbors"": 15}",stored feature values of the k neighbours,45,15,3,,,,,
+transfusion,6,logreg,225,0.7733333333,0.8,0.07407407407,0.1355932203,"{""alpha"": 1.0}",coefficients and intercept,4,,3,,,,,
+transfusion,6,svm_rbf,225,0.8177777778,0.8095238095,0.3148148148,0.4533333333,"{""C"": 100.0, ""gamma"": ""scale""}",support vectors,275,,3,275,,,,
+transfusion,6,decision_tree,225,0.7777777778,0.5526315789,0.3888888889,0.4565217391,"{""max_depth"": 3, ""min_samples_leaf"": 5}",conditions on the decision path,3,,,,8,3,,
+transfusion,6,random_forest,225,0.8222222222,0.8181818182,0.3333333333,0.4736842105,"{""max_depth"": null, ""min_samples_leaf"": 5}",conditions on the decision paths of all trees,584.4311111,,,,,,100,36.52
+transfusion,6,xgboost,225,0.7911111111,0.6296296296,0.3148148148,0.4197530864,"{""learning_rate"": 0.3, ""max_depth"": 3}",conditions on the decision paths of all trees,589.2044444,,,,,,200,
+transfusion,7,knn,225,0.7733333333,0.56,0.2592592593,0.3544303797,"{""n_neighbors"": 9}",stored feature values of the k neighbours,27,9,3,,,,,
+transfusion,7,logreg,225,0.7733333333,0.6363636364,0.1296296296,0.2153846154,"{""alpha"": 1.0}",coefficients and intercept,4,,3,,,,,
+transfusion,7,svm_rbf,225,0.8,0.7142857143,0.2777777778,0.4,"{""C"": 10.0, ""gamma"": ""scale""}",support vectors,252,,3,252,,,,
+transfusion,7,decision_tree,225,0.7777777778,0.5666666667,0.3148148148,0.4047619048,"{""max_depth"": 4, ""min_samples_leaf"": 1}",conditions on the decision path,4,,,,16,4,,
+transfusion,7,random_forest,225,0.7911111111,0.64,0.2962962963,0.4050632911,"{""max_depth"": null, ""min_samples_leaf"": 5}",conditions on the decision paths of all trees,560.1733333,,,,,,100,33.97
+transfusion,7,xgboost,225,0.7911111111,0.6666666667,0.2592592593,0.3733333333,"{""learning_rate"": 0.05, ""max_depth"": 3}",conditions on the decision paths of all trees,591.7955556,,,,,,200,
+transfusion,8,knn,225,0.7733333333,0.5365853659,0.4074074074,0.4631578947,"{""n_neighbors"": 9}",stored feature values of the k neighbours,27,9,3,,,,,
+transfusion,8,logreg,225,0.7777777778,0.625,0.1851851852,0.2857142857,"{""alpha"": 0.01}",coefficients and intercept,4,,3,,,,,
+transfusion,8,svm_rbf,225,0.7911111111,0.6,0.3888888889,0.4719101124,"{""C"": 100.0, ""gamma"": ""scale""}",support vectors,251,,3,251,,,,
+transfusion,8,decision_tree,225,0.6977777778,0.4054054054,0.5555555556,0.46875,"{""max_depth"": 2, ""min_samples_leaf"": 1}",conditions on the decision path,2,,,,4,2,,
+transfusion,8,random_forest,225,0.7822222222,0.5862068966,0.3148148148,0.4096385542,"{""max_depth"": null, ""min_samples_leaf"": 5}",conditions on the decision paths of all trees,586.5422222,,,,,,100,34.8
+transfusion,8,xgboost,225,0.7644444444,0.512195122,0.3888888889,0.4421052632,"{""learning_rate"": 0.3, ""max_depth"": 2}",conditions on the decision paths of all trees,397.0311111,,,,,,200,
+transfusion,9,knn,225,0.7688888889,0.5333333333,0.2962962963,0.380952381,"{""n_neighbors"": 9}",stored feature values of the k neighbours,27,9,3,,,,,
+transfusion,9,logreg,225,0.7511111111,0.4,0.07407407407,0.125,"{""alpha"": 0.01}",coefficients and intercept,4,,3,,,,,
+transfusion,9,svm_rbf,225,0.7511111111,0.4583333333,0.2037037037,0.2820512821,"{""C"": 10.0, ""gamma"": ""scale""}",support vectors,240,,3,240,,,,
+transfusion,9,decision_tree,225,0.7422222222,0.4285714286,0.2222222222,0.2926829268,"{""max_depth"": 4, ""min_samples_leaf"": 5}",conditions on the decision path,3.977777778,,,,15,4,,
+transfusion,9,random_forest,225,0.7422222222,0.4230769231,0.2037037037,0.275,"{""max_depth"": 6, ""min_samples_leaf"": 1}",conditions on the decision paths of all trees,554.1777778,,,,,,100,34.71
+transfusion,9,xgboost,225,0.7333333333,0.40625,0.2407407407,0.3023255814,"{""learning_rate"": 0.05, ""max_depth"": 5}",conditions on the decision paths of all trees,917.4844444,,,,,,200,

@@ -1,0 +1,3 @@
+dataset,backends,queries,n_queries,n_candidates,n_cells,tp_equal,fp_equal,mask_equal_cells
+banknote,naive=numpy=bitset,naive subset,20,18980,18220800,18980,18980,18220800
+banknote,numpy=bitset,all test,412,390988,375348480,390988,390988,375348480

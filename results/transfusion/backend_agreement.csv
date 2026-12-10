@@ -1,0 +1,3 @@
+dataset,backends,queries,n_queries,n_candidates,n_cells,tp_equal,fp_equal,mask_equal_cells
+transfusion,naive=numpy=bitset,naive subset,20,7980,4173540,7980,7980,4173540
+transfusion,numpy=bitset,all test,225,89775,46952325,89775,89775,46952325

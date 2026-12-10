@@ -1,0 +1,11 @@
+{
+  "dataset": "Banknote Authentication",
+  "uci_id": 267,
+  "doi": "https://doi.org/10.24432/C55P57",
+  "url": "https://archive.ics.uci.edu/static/public/267/banknote+authentication.zip",
+  "license": "CC BY 4.0 (UCI Machine Learning Repository)",
+  "file": "data_banknote_authentication.txt",
+  "archive_sha256": "1e2acd9a2085fadf3d8145c12d3d22af853320d52294a6590c2eaf75fdc05227",
+  "file_sha256": "d0539aaed2139ba7a587b3e34fb345ce503ff7d5d33dbf9912d8e195ce425cb9",
+  "retrieved_utc": "2026-12-10T17:07:30Z"
+}

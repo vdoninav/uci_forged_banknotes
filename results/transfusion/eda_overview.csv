@@ -1,0 +1,2 @@
+dataset,title,rows,features,feature_dtype_raw,missing_values_raw,exact_duplicate_rows,duplicate_descriptions_conflicting_labels,class_0_count,class_1_count,class_0_share,class_1_share,positive_label,source_url,doi,sha256
+transfusion,Blood Transfusion Service Center,748,3,int64,0,215,31,570,178,0.7620320856,0.2379679144,1,https://archive.ics.uci.edu/static/public/176/blood+transfusion+service+center.zip,https://doi.org/10.24432/C5GS39,96c8e1091b9c037bcaf25a19b24b49d07771cd88689ffd273e056e9e8845ffe7

@@ -1,0 +1,61 @@
+dataset,split,model,n_test,accuracy,precision,recall,f1,params,unit,units_per_prediction,n_neighbors,n_features,n_support_vectors,n_leaves,depth,n_trees,mean_leaves_per_tree
+wdbc,0,knn,171,0.9590643275,1,0.890625,0.9421487603,"{""n_neighbors"": 3}",stored feature values of the k neighbours,90,3,30,,,,,
+wdbc,0,logreg,171,0.9707602339,0.9836065574,0.9375,0.96,"{""alpha"": 1.0}",coefficients and intercept,31,,30,,,,,
+wdbc,0,svm_rbf,171,0.9707602339,0.9836065574,0.9375,0.96,"{""C"": 10.0, ""gamma"": ""scale""}",support vectors,75,,30,75,,,,
+wdbc,0,decision_tree,171,0.918128655,1,0.78125,0.8771929825,"{""max_depth"": 3, ""min_samples_leaf"": 1}",conditions on the decision path,2.730994152,,,,6,3,,
+wdbc,0,random_forest,171,0.9707602339,1,0.921875,0.9593495935,"{""max_depth"": 6, ""min_samples_leaf"": 1}",conditions on the decision paths of all trees,437.1637427,,,,,,100,15.97
+wdbc,0,xgboost,171,0.9766081871,1,0.9375,0.9677419355,"{""learning_rate"": 0.3, ""max_depth"": 5}",conditions on the decision paths of all trees,244.4736842,,,,,,200,
+wdbc,1,knn,171,0.9707602339,0.9836065574,0.9375,0.96,"{""n_neighbors"": 15}",stored feature values of the k neighbours,450,15,30,,,,,
+wdbc,1,logreg,171,0.9883040936,0.984375,0.984375,0.984375,"{""alpha"": 10.0}",coefficients and intercept,31,,30,,,,,
+wdbc,1,svm_rbf,171,0.9824561404,0.9692307692,0.984375,0.976744186,"{""C"": 1.0, ""gamma"": ""scale""}",support vectors,100,,30,100,,,,
+wdbc,1,decision_tree,171,0.9473684211,0.9230769231,0.9375,0.9302325581,"{""max_depth"": 6, ""min_samples_leaf"": 5}",conditions on the decision path,4.052631579,,,,11,6,,
+wdbc,1,random_forest,171,0.9649122807,0.9677419355,0.9375,0.9523809524,"{""max_depth"": 6, ""min_samples_leaf"": 5}",conditions on the decision paths of all trees,382.5906433,,,,,,100,10.83
+wdbc,1,xgboost,171,0.9707602339,0.9836065574,0.9375,0.96,"{""learning_rate"": 0.3, ""max_depth"": 5}",conditions on the decision paths of all trees,211.754386,,,,,,200,
+wdbc,2,knn,171,0.9766081871,1,0.9375,0.9677419355,"{""n_neighbors"": 9}",stored feature values of the k neighbours,270,9,30,,,,,
+wdbc,2,logreg,171,0.9707602339,0.9682539683,0.953125,0.9606299213,"{""alpha"": 1.0}",coefficients and intercept,31,,30,,,,,
+wdbc,2,svm_rbf,171,0.9707602339,0.9836065574,0.9375,0.96,"{""C"": 10.0, ""gamma"": ""scale""}",support vectors,74,,30,74,,,,
+wdbc,2,decision_tree,171,0.918128655,0.890625,0.890625,0.890625,"{""max_depth"": 4, ""min_samples_leaf"": 1}",conditions on the decision path,3.964912281,,,,11,4,,
+wdbc,2,random_forest,171,0.9649122807,0.9833333333,0.921875,0.9516129032,"{""max_depth"": 6, ""min_samples_leaf"": 1}",conditions on the decision paths of all trees,377.0877193,,,,,,100,14.14
+wdbc,2,xgboost,171,0.9590643275,0.9672131148,0.921875,0.944,"{""learning_rate"": 0.3, ""max_depth"": 2}",conditions on the decision paths of all trees,191.3157895,,,,,,200,
+wdbc,3,knn,171,0.9590643275,0.9830508475,0.90625,0.9430894309,"{""n_neighbors"": 5}",stored feature values of the k neighbours,150,5,30,,,,,
+wdbc,3,logreg,171,0.9824561404,1,0.953125,0.976,"{""alpha"": 1.0}",coefficients and intercept,31,,30,,,,,
+wdbc,3,svm_rbf,171,0.9532163743,0.9375,0.9375,0.9375,"{""C"": 10.0, ""gamma"": ""scale""}",support vectors,77,,30,77,,,,
+wdbc,3,decision_tree,171,0.9064327485,0.8870967742,0.859375,0.873015873,"{""max_depth"": 6, ""min_samples_leaf"": 1}",conditions on the decision path,5.046783626,,,,16,6,,
+wdbc,3,random_forest,171,0.9649122807,0.9677419355,0.9375,0.9523809524,"{""max_depth"": null, ""min_samples_leaf"": 1}",conditions on the decision paths of all trees,439.4444444,,,,,,100,16.67
+wdbc,3,xgboost,171,0.9649122807,0.9833333333,0.921875,0.9516129032,"{""learning_rate"": 0.3, ""max_depth"": 2}",conditions on the decision paths of all trees,248.3040936,,,,,,200,
+wdbc,4,knn,171,0.9707602339,0.9836065574,0.9375,0.96,"{""n_neighbors"": 5}",stored feature values of the k neighbours,150,5,30,,,,,
+wdbc,4,logreg,171,0.9766081871,0.96875,0.96875,0.96875,"{""alpha"": 1.0}",coefficients and intercept,31,,30,,,,,
+wdbc,4,svm_rbf,171,0.9766081871,0.96875,0.96875,0.96875,"{""C"": 1.0, ""gamma"": ""scale""}",support vectors,95,,30,95,,,,
+wdbc,4,decision_tree,171,0.9239766082,0.8695652174,0.9375,0.9022556391,"{""max_depth"": 4, ""min_samples_leaf"": 1}",conditions on the decision path,3.923976608,,,,11,4,,
+wdbc,4,random_forest,171,0.9473684211,0.8985507246,0.96875,0.9323308271,"{""max_depth"": null, ""min_samples_leaf"": 1}",conditions on the decision paths of all trees,425.9590643,,,,,,100,16.06
+wdbc,4,xgboost,171,0.9590643275,0.9384615385,0.953125,0.9457364341,"{""learning_rate"": 0.3, ""max_depth"": 2}",conditions on the decision paths of all trees,234.1695906,,,,,,200,
+wdbc,5,knn,171,0.9532163743,0.9666666667,0.90625,0.935483871,"{""n_neighbors"": 5}",stored feature values of the k neighbours,150,5,30,,,,,
+wdbc,5,logreg,171,0.9649122807,1,0.90625,0.9508196721,"{""alpha"": 1.0}",coefficients and intercept,31,,30,,,,,
+wdbc,5,svm_rbf,171,0.9766081871,1,0.9375,0.9677419355,"{""C"": 10.0, ""gamma"": ""scale""}",support vectors,70,,30,70,,,,
+wdbc,5,decision_tree,171,0.9298245614,0.9333333333,0.875,0.9032258065,"{""max_depth"": 3, ""min_samples_leaf"": 1}",conditions on the decision path,3,,,,8,3,,
+wdbc,5,random_forest,171,0.9473684211,0.9230769231,0.9375,0.9302325581,"{""max_depth"": null, ""min_samples_leaf"": 1}",conditions on the decision paths of all trees,406.0935673,,,,,,100,16.12
+wdbc,5,xgboost,171,0.9649122807,1,0.90625,0.9508196721,"{""learning_rate"": 0.3, ""max_depth"": 2}",conditions on the decision paths of all trees,198.4502924,,,,,,200,
+wdbc,6,knn,171,0.9590643275,0.9672131148,0.921875,0.944,"{""n_neighbors"": 9}",stored feature values of the k neighbours,270,9,30,,,,,
+wdbc,6,logreg,171,0.9766081871,1,0.9375,0.9677419355,"{""alpha"": 1.0}",coefficients and intercept,31,,30,,,,,
+wdbc,6,svm_rbf,171,0.9707602339,0.9682539683,0.953125,0.9606299213,"{""C"": 10.0, ""gamma"": ""scale""}",support vectors,69,,30,69,,,,
+wdbc,6,decision_tree,171,0.9298245614,0.9333333333,0.875,0.9032258065,"{""max_depth"": 3, ""min_samples_leaf"": 5}",conditions on the decision path,2.929824561,,,,6,3,,
+wdbc,6,random_forest,171,0.9473684211,0.9661016949,0.890625,0.9268292683,"{""max_depth"": 6, ""min_samples_leaf"": 5}",conditions on the decision paths of all trees,356.8947368,,,,,,100,9.82
+wdbc,6,xgboost,171,0.9590643275,0.9523809524,0.9375,0.9448818898,"{""learning_rate"": 0.05, ""max_depth"": 5}",conditions on the decision paths of all trees,481.8245614,,,,,,200,
+wdbc,7,knn,171,0.9415204678,0.921875,0.921875,0.921875,"{""n_neighbors"": 5}",stored feature values of the k neighbours,150,5,30,,,,,
+wdbc,7,logreg,171,0.9649122807,0.9833333333,0.921875,0.9516129032,"{""alpha"": 1.0}",coefficients and intercept,31,,30,,,,,
+wdbc,7,svm_rbf,171,0.9590643275,0.9384615385,0.953125,0.9457364341,"{""C"": 100.0, ""gamma"": ""scale""}",support vectors,59,,30,59,,,,
+wdbc,7,decision_tree,171,0.918128655,0.9166666667,0.859375,0.8870967742,"{""max_depth"": 4, ""min_samples_leaf"": 5}",conditions on the decision path,3.596491228,,,,10,4,,
+wdbc,7,random_forest,171,0.9473684211,0.9365079365,0.921875,0.9291338583,"{""max_depth"": null, ""min_samples_leaf"": 1}",conditions on the decision paths of all trees,394.9239766,,,,,,100,14.77
+wdbc,7,xgboost,171,0.9649122807,0.9677419355,0.9375,0.9523809524,"{""learning_rate"": 0.3, ""max_depth"": 2}",conditions on the decision paths of all trees,188.1929825,,,,,,200,
+wdbc,8,knn,171,0.9824561404,1,0.953125,0.976,"{""n_neighbors"": 9}",stored feature values of the k neighbours,270,9,30,,,,,
+wdbc,8,logreg,171,0.9766081871,0.9838709677,0.953125,0.9682539683,"{""alpha"": 1.0}",coefficients and intercept,31,,30,,,,,
+wdbc,8,svm_rbf,171,0.9649122807,0.953125,0.953125,0.953125,"{""C"": 10.0, ""gamma"": ""scale""}",support vectors,79,,30,79,,,,
+wdbc,8,decision_tree,171,0.9356725146,0.9206349206,0.90625,0.9133858268,"{""max_depth"": 3, ""min_samples_leaf"": 5}",conditions on the decision path,2.976608187,,,,7,3,,
+wdbc,8,random_forest,171,0.9707602339,0.9538461538,0.96875,0.9612403101,"{""max_depth"": null, ""min_samples_leaf"": 1}",conditions on the decision paths of all trees,437.6783626,,,,,,100,17.35
+wdbc,8,xgboost,171,0.9766081871,0.9545454545,0.984375,0.9692307692,"{""learning_rate"": 0.05, ""max_depth"": 3}",conditions on the decision paths of all trees,500.1169591,,,,,,200,
+wdbc,9,knn,171,0.9707602339,0.9682539683,0.953125,0.9606299213,"{""n_neighbors"": 3}",stored feature values of the k neighbours,90,3,30,,,,,
+wdbc,9,logreg,171,0.9824561404,0.9692307692,0.984375,0.976744186,"{""alpha"": 1.0}",coefficients and intercept,31,,30,,,,,
+wdbc,9,svm_rbf,171,0.9649122807,0.9264705882,0.984375,0.9545454545,"{""C"": 1.0, ""gamma"": ""scale""}",support vectors,100,,30,100,,,,
+wdbc,9,decision_tree,171,0.918128655,0.9166666667,0.859375,0.8870967742,"{""max_depth"": 3, ""min_samples_leaf"": 5}",conditions on the decision path,2.964912281,,,,7,3,,
+wdbc,9,random_forest,171,0.9649122807,0.9264705882,0.984375,0.9545454545,"{""max_depth"": 6, ""min_samples_leaf"": 1}",conditions on the decision paths of all trees,392.4678363,,,,,,100,14.57
+wdbc,9,xgboost,171,0.9649122807,0.9393939394,0.96875,0.9538461538,"{""learning_rate"": 0.3, ""max_depth"": 3}",conditions on the decision paths of all trees,185.8421053,,,,,,200,

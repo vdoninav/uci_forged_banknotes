@@ -1,0 +1,3 @@
+rule,n_splits,abstention_rate_mean,abstention_rate_std,accuracy_answered_mean,accuracy_answered_std,f1_answered_mean,f1_answered_std,f1_mean,f1_std,reference_error_on_abstained_mean,reference_error_on_abstained_std,reference_error_on_answered_mean,reference_error_on_answered_std
+classical,10,0.5288888889,0.03232210997,0.8187183796,0.02521841836,0.3201941107,0.07749658167,0.1447246479,0.03770178607,0.2825134696,0.03398385715,0.1772829875,0.0202423062
+accepted_share,10,0.1911111111,0.02031305067,0.7709451033,0.02631808536,0.4573508296,0.06633502198,0.4099987588,0.06128422818,0.1960136422,0.04428192387,0.2414689006,0.02206535918

@@ -1,0 +1,21 @@
+dataset,model,family,metric,strategy,k,f1_mean,f1_std,n_splits,f1_source,size_per_prediction,unit,rules_per_prediction,size_mean_over_splits,conditions_unit
+wdbc,qw_precision/shared/k=1,lazy,qw_precision,shared,1,0.9343416495,0.01813546178,10,lazy_grid_summary.csv,30,interval conditions of the retained candidates,1,,True
+wdbc,qw_precision/shared/k=3,lazy,qw_precision,shared,3,0.9578702266,0.01479198553,10,lazy_grid_summary.csv,90,interval conditions of the retained candidates,3,,True
+wdbc,qw_precision/shared/k=5,lazy,qw_precision,shared,5,0.9553721194,0.01557952421,10,lazy_grid_summary.csv,150,interval conditions of the retained candidates,5,,True
+wdbc,qw_precision/shared/k=10,lazy,qw_precision,shared,10,0.952142711,0.01806680881,10,lazy_grid_summary.csv,300,interval conditions of the retained candidates,10,,True
+wdbc,graded_hypothesis/shared/k=1,lazy,graded_hypothesis,shared,1,0.4896479603,0.07716200129,10,lazy_grid_summary.csv,30,interval conditions of the retained candidates,1,,True
+wdbc,graded_hypothesis/shared/k=3,lazy,graded_hypothesis,shared,3,0.7179395906,0.05453103686,10,lazy_grid_summary.csv,90,interval conditions of the retained candidates,3,,True
+wdbc,graded_hypothesis/shared/k=5,lazy,graded_hypothesis,shared,5,0.7769192076,0.06001864383,10,lazy_grid_summary.csv,150,interval conditions of the retained candidates,5,,True
+wdbc,graded_hypothesis/shared/k=10,lazy,graded_hypothesis,shared,10,0.8583256168,0.04946142347,10,lazy_grid_summary.csv,300,interval conditions of the retained candidates,10,,True
+wdbc,qw_precision/all,lazy,qw_precision,all,0,0.9088737308,0.0292737427,10,lazy_grid_summary.csv,11940,interval conditions of the retained candidates,398,,True
+wdbc,graded_hypothesis/all,lazy,graded_hypothesis,all,0,0.908026656,0.02707134661,10,lazy_grid_summary.csv,11940,interval conditions of the retained candidates,398,,True
+wdbc,locality/shared/k=3,lazy,locality,shared,3,0.9578702266,0.01479198553,10,lazy_grid_summary.csv,90,interval conditions of the retained candidates,3,,True
+wdbc,classical_rule,lazy,-,classical_rule,0,0.05080010047,0.02773380804,10,lazy_grid_summary.csv,34.03508772,interval conditions of the accepted candidates,1.134502924,,True
+wdbc,accepted_share,lazy,-,accepted_share,0,0.08497014975,0.04104719434,10,lazy_grid_summary.csv,34.03508772,interval conditions of the accepted candidates,1.134502924,,True
+wdbc,validated (split 0: locality/shared/k=3),lazy validated,locality,shared,3,0.9547077074,0.01426986034,10,lazy_validated_summary.csv (scope overall),90,interval conditions of the retained candidates,3,,True
+wdbc,knn,baseline,-,-,0,0.9510968919,0.01646164343,10,baselines_summary.csv,90,stored feature values of the k neighbours,,204,False
+wdbc,logreg,baseline,-,-,0,0.9664927586,0.01089646178,10,baselines_summary.csv,31,coefficients and intercept,,31,False
+wdbc,svm_rbf,baseline,-,-,0,0.9584772931,0.01145423393,10,baselines_summary.csv,75,support vectors,,79.8,False
+wdbc,decision_tree,baseline,-,-,0,0.8967353041,0.01726166386,10,baselines_summary.csv,2.730994152,conditions on the decision path,,3.51871345,True
+wdbc,random_forest,baseline,-,-,0,0.9450036678,0.01363800533,10,baselines_summary.csv,437.1637427,conditions on the decision paths of all trees,,405.0304094,True
+wdbc,xgboost,baseline,-,-,0,0.954025071,0.008985760293,10,baselines_summary.csv,244.4736842,conditions on the decision paths of all trees,,268.4444444,True

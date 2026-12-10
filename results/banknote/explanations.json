@@ -1,0 +1,8988 @@
+{
+ "dataset": "banknote",
+ "split": 0,
+ "n_train": 960,
+ "n_test": 412,
+ "metrics": [
+  "qw_precision",
+  "graded_hypothesis"
+ ],
+ "strategy": "shared",
+ "k": 5,
+ "min_support": 2,
+ "objects": [
+  {
+   "id": 358,
+   "rule": "confident_0",
+   "rule_text": "the correctly classified object of class 0 with the largest margin, then largest winner weight",
+   "fallback": "",
+   "true": 0,
+   "margin": 1.0,
+   "win_weight": 4.960943799404778,
+   "n_wrong": 0,
+   "explanations": {
+    "qw_precision": {
+     "query": {
+      "variance": 2.6917,
+      "skewness": 10.8161,
+      "curtosis": -3.3,
+      "entropy": -4.2888
+     },
+     "predicted": 0,
+     "abstained": false,
+     "reason": "",
+     "metric": "qw_precision",
+     "strategy": "shared",
+     "k": 5,
+     "vote": "weighted",
+     "class_weights": {
+      "0": 4.960943799404778,
+      "1": 0.0
+     },
+     "margin": 1.0,
+     "n_generated": 949,
+     "n_retained": 5,
+     "candidates": [
+      {
+       "rank": 1,
+       "source_id": 512,
+       "label": 0,
+       "box": {
+        "lo": [
+         2.6648,
+         10.754,
+         -3.3994,
+         -4.2888
+        ],
+        "hi": [
+         2.6917,
+         10.8161,
+         -3.3,
+         -4.1685
+        ]
+       },
+       "intervals": {
+        "variance": [
+         2.6648,
+         2.6917
+        ],
+        "skewness": [
+         10.754,
+         10.8161
+        ],
+        "curtosis": [
+         -3.3994,
+         -3.3
+        ],
+        "entropy": [
+         -4.2888,
+         -4.1685
+        ]
+       },
+       "description": "variance \u2208 [2.665, 2.692], skewness \u2208 [10.75, 10.82], curtosis \u2208 [-3.399, -3.3], entropy \u2208 [-4.289, -4.168]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 532,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.001876172607879925,
+       "lift": 1.8011257035647281,
+       "locality": 0.9950452753599417,
+       "proximity": 0.9950452753599417,
+       "score": 0.9950452753599417,
+       "decision_score": 0.9950452753599417,
+       "supporter_ids": [
+        512
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         2.6648,
+         10.754,
+         -3.3994,
+         -4.1685
+        ],
+        "hi": [
+         2.6648,
+         10.754,
+         -3.3994,
+         -4.1685
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.0019398712040903103,
+        "skewness": 0.0023236930629717428,
+        "curtosis": 0.004294979540514972,
+        "entropy": 0.011260354752655993
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 2,
+       "source_id": 655,
+       "label": 0,
+       "box": {
+        "lo": [
+         2.6562,
+         10.7044,
+         -3.3085,
+         -4.2888
+        ],
+        "hi": [
+         2.6917,
+         10.8161,
+         -3.3,
+         -4.0767
+        ]
+       },
+       "intervals": {
+        "variance": [
+         2.6562,
+         2.6917
+        ],
+        "skewness": [
+         10.7044,
+         10.8161
+        ],
+        "curtosis": [
+         -3.3085,
+         -3.3
+        ],
+        "entropy": [
+         -4.2888,
+         -4.0767
+        ]
+       },
+       "description": "variance \u2208 [2.656, 2.692], skewness \u2208 [10.7, 10.82], curtosis \u2208 [-3.308, -3.3], entropy \u2208 [-4.289, -4.077]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 532,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.001876172607879925,
+       "lift": 1.8011257035647281,
+       "locality": 0.9932599928898215,
+       "proximity": 0.9932599928898215,
+       "score": 0.9932599928898215,
+       "decision_score": 0.9932599928898215,
+       "supporter_ids": [
+        655
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         2.6562,
+         10.7044,
+         -3.3085,
+         -4.0767
+        ],
+        "hi": [
+         2.6562,
+         10.7044,
+         -3.3085,
+         -4.0767
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.002560053076029961,
+        "skewness": 0.004179654027921765,
+        "curtosis": 0.00036727692247865145,
+        "entropy": 0.01985304441428375
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 3,
+       "source_id": 109,
+       "label": 0,
+       "box": {
+        "lo": [
+         2.6917,
+         10.8161,
+         -3.3437,
+         -4.2888
+        ],
+        "hi": [
+         2.9163,
+         10.8306,
+         -3.3,
+         -4.122
+        ]
+       },
+       "intervals": {
+        "variance": [
+         2.6917,
+         2.9163
+        ],
+        "skewness": [
+         10.8161,
+         10.8306
+        ],
+        "curtosis": [
+         -3.3437,
+         -3.3
+        ],
+        "entropy": [
+         -4.2888,
+         -4.122
+        ]
+       },
+       "description": "variance \u2208 [2.692, 2.916], skewness \u2208 [10.82, 10.83], curtosis \u2208 [-3.344, -3.3], entropy \u2208 [-4.289, -4.122]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 532,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.001876172607879925,
+       "lift": 1.8011257035647281,
+       "locality": 0.9914398728747159,
+       "proximity": 0.9914398728747159,
+       "score": 0.9914398728747159,
+       "decision_score": 0.9914398728747159,
+       "supporter_ids": [
+        109
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         2.9163,
+         10.8306,
+         -3.3437,
+         -4.122
+        ],
+        "hi": [
+         2.9163,
+         10.8306,
+         -3.3437,
+         -4.122
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.01619684284158681,
+        "skewness": 0.0005425692337051476,
+        "curtosis": 0.0018882354720372763,
+        "entropy": 0.015612860953807301
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 4,
+       "source_id": 602,
+       "label": 0,
+       "box": {
+        "lo": [
+         2.6917,
+         10.8161,
+         -3.557,
+         -4.4039
+        ],
+        "hi": [
+         2.7831,
+         10.9796,
+         -3.3,
+         -4.2888
+        ]
+       },
+       "intervals": {
+        "variance": [
+         2.6917,
+         2.7831
+        ],
+        "skewness": [
+         10.8161,
+         10.9796
+        ],
+        "curtosis": [
+         -3.557,
+         -3.3
+        ],
+        "entropy": [
+         -4.4039,
+         -4.2888
+        ]
+       },
+       "description": "variance \u2208 [2.692, 2.783], skewness \u2208 [10.82, 10.98], curtosis \u2208 [-3.557, -3.3], entropy \u2208 [-4.404, -4.289]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 532,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.001876172607879925,
+       "lift": 1.8011257035647281,
+       "locality": 0.9913531200660186,
+       "proximity": 0.9913531200660186,
+       "score": 0.9913531200660186,
+       "decision_score": 0.9913531200660186,
+       "supporter_ids": [
+        602
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         2.7831,
+         10.9796,
+         -3.557,
+         -4.4039
+        ],
+        "hi": [
+         2.7831,
+         10.9796,
+         -3.557,
+         -4.4039
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.006591235243637738,
+        "skewness": 0.006117935842123545,
+        "curtosis": 0.011104725773766063,
+        "entropy": 0.010773622876398183
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 5,
+       "source_id": 493,
+       "label": 0,
+       "box": {
+        "lo": [
+         2.6917,
+         10.8161,
+         -3.3394,
+         -4.4194
+        ],
+        "hi": [
+         2.8084,
+         11.3045,
+         -3.3,
+         -4.2888
+        ]
+       },
+       "intervals": {
+        "variance": [
+         2.6917,
+         2.8084
+        ],
+        "skewness": [
+         10.8161,
+         11.3045
+        ],
+        "curtosis": [
+         -3.3394,
+         -3.3
+        ],
+        "entropy": [
+         -4.4194,
+         -4.2888
+        ]
+       },
+       "description": "variance \u2208 [2.692, 2.808], skewness \u2208 [10.82, 11.3], curtosis \u2208 [-3.339, -3.3], entropy \u2208 [-4.419, -4.289]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 532,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.001876172607879925,
+       "lift": 1.8011257035647281,
+       "locality": 0.9898455382142808,
+       "proximity": 0.9898455382142808,
+       "score": 0.9898455382142808,
+       "decision_score": 0.9898455382142808,
+       "supporter_ids": [
+        493
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         2.8084,
+         11.3045,
+         -3.3394,
+         -4.4194
+        ],
+        "hi": [
+         2.8084,
+         11.3045,
+         -3.3394,
+         -4.4194
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.00841572377387879,
+        "skewness": 0.01827522853390311,
+        "curtosis": 0.0017024365583127774,
+        "entropy": 0.01222445827678198
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      }
+     ],
+     "feature_ranges": {
+      "variance": [
+       -7.0421,
+       6.8248
+      ],
+      "skewness": [
+       -13.7731,
+       12.9516
+      ],
+      "curtosis": [
+       -5.2159,
+       17.9274
+      ],
+      "entropy": [
+       -8.5482,
+       2.1353
+      ]
+     },
+     "class_sizes": {
+      "0": 533,
+      "1": 427
+     },
+     "n_train": 960,
+     "min_support": 2
+    },
+    "graded_hypothesis": {
+     "query": {
+      "variance": 2.6917,
+      "skewness": 10.8161,
+      "curtosis": -3.3,
+      "entropy": -4.2888
+     },
+     "predicted": 0,
+     "abstained": false,
+     "reason": "",
+     "metric": "graded_hypothesis",
+     "strategy": "shared",
+     "k": 5,
+     "vote": "weighted",
+     "class_weights": {
+      "0": 4.835818492144552,
+      "1": 0.0
+     },
+     "margin": 1.0,
+     "n_generated": 949,
+     "n_retained": 5,
+     "candidates": [
+      {
+       "rank": 1,
+       "source_id": 213,
+       "label": 0,
+       "box": {
+        "lo": [
+         0.68087,
+         2.3259,
+         -3.3,
+         -4.2888
+        ],
+        "hi": [
+         2.6917,
+         10.8161,
+         4.9085,
+         0.54998
+        ]
+       },
+       "intervals": {
+        "variance": [
+         0.68087,
+         2.6917
+        ],
+        "skewness": [
+         2.3259,
+         10.8161
+        ],
+        "curtosis": [
+         -3.3,
+         4.9085
+        ],
+        "entropy": [
+         -4.2888,
+         0.54998
+        ]
+       },
+       "description": "variance \u2208 [0.6809, 2.692], skewness \u2208 [2.326, 10.82], curtosis \u2208 [-3.3, 4.909], entropy \u2208 [-4.289, 0.55]",
+       "tp": 86,
+       "fp": 0,
+       "fn": 447,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.16135084427767354,
+       "lift": 1.8011257035647281,
+       "locality": 0.6824242981914659,
+       "proximity": 0.9938447339844354,
+       "score": 0.9712573536666074,
+       "decision_score": 0.9712573536666074,
+       "supporter_ids": [
+        9,
+        10,
+        12,
+        23,
+        31,
+        43,
+        46,
+        49,
+        53,
+        56,
+        65,
+        67,
+        68,
+        75,
+        83,
+        90,
+        111,
+        114,
+        115,
+        117,
+        154,
+        167,
+        174,
+        179,
+        180,
+        204,
+        208,
+        213,
+        221,
+        239,
+        244,
+        249,
+        264,
+        265,
+        278,
+        287,
+        290,
+        299,
+        302,
+        304,
+        305,
+        314,
+        329,
+        338,
+        353,
+        370,
+        382,
+        395,
+        430,
+        431,
+        433,
+        444,
+        446,
+        470,
+        479,
+        483,
+        490,
+        499,
+        501,
+        506,
+        521,
+        525,
+        526,
+        527,
+        548,
+        579,
+        586,
+        587,
+        589,
+        598,
+        601,
+        618,
+        626,
+        641,
+        648,
+        659,
+        674,
+        679,
+        688,
+        703,
+        714,
+        731,
+        745,
+        751,
+        757,
+        761
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         0.68087,
+         2.3259,
+         -3.2477,
+         -4.1814
+        ],
+        "hi": [
+         2.6606,
+         10.5471,
+         4.9085,
+         0.54998
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.14500933878516467,
+        "skewness": 0.3176911246898937,
+        "curtosis": 0.35468148449011166,
+        "entropy": 0.4529208592689662
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 2,
+       "source_id": 17,
+       "label": 0,
+       "box": {
+        "lo": [
+         0.80355,
+         2.8473,
+         -3.3,
+         -4.2888
+        ],
+        "hi": [
+         2.6917,
+         10.8161,
+         4.3439,
+         0.6017
+        ]
+       },
+       "intervals": {
+        "variance": [
+         0.80355,
+         2.6917
+        ],
+        "skewness": [
+         2.8473,
+         10.8161
+        ],
+        "curtosis": [
+         -3.3,
+         4.3439
+        ],
+        "entropy": [
+         -4.2888,
+         0.6017
+        ]
+       },
+       "description": "variance \u2208 [0.8035, 2.692], skewness \u2208 [2.847, 10.82], curtosis \u2208 [-3.3, 4.344], entropy \u2208 [-4.289, 0.6017]",
+       "tp": 80,
+       "fp": 0,
+       "fn": 453,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.150093808630394,
+       "lift": 1.8011257035647281,
+       "locality": 0.6944022299738426,
+       "proximity": 0.994192684860262,
+       "score": 0.9699440827904995,
+       "decision_score": 0.9699440827904995,
+       "supporter_ids": [
+        9,
+        10,
+        12,
+        16,
+        17,
+        23,
+        31,
+        43,
+        46,
+        49,
+        53,
+        56,
+        67,
+        68,
+        75,
+        83,
+        90,
+        111,
+        114,
+        115,
+        117,
+        132,
+        154,
+        167,
+        179,
+        180,
+        204,
+        208,
+        221,
+        239,
+        244,
+        249,
+        264,
+        265,
+        278,
+        287,
+        290,
+        299,
+        302,
+        304,
+        305,
+        314,
+        329,
+        338,
+        353,
+        370,
+        395,
+        396,
+        424,
+        430,
+        431,
+        433,
+        444,
+        446,
+        470,
+        483,
+        490,
+        499,
+        506,
+        521,
+        525,
+        526,
+        527,
+        548,
+        579,
+        586,
+        587,
+        589,
+        598,
+        618,
+        626,
+        641,
+        674,
+        688,
+        703,
+        714,
+        731,
+        751,
+        757,
+        761
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         0.80355,
+         2.8473,
+         -3.2477,
+         -4.1814
+        ],
+        "hi": [
+         2.6799,
+         10.5471,
+         4.3439,
+         0.6017
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.13616237226777433,
+        "skewness": 0.2981810834172133,
+        "curtosis": 0.33028565502758894,
+        "entropy": 0.45776196939205327
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 3,
+       "source_id": 457,
+       "label": 0,
+       "box": {
+        "lo": [
+         0.64215,
+         3.1287,
+         -3.3,
+         -4.2888
+        ],
+        "hi": [
+         2.6917,
+         10.8161,
+         4.2933,
+         0.64696
+        ]
+       },
+       "intervals": {
+        "variance": [
+         0.64215,
+         2.6917
+        ],
+        "skewness": [
+         3.1287,
+         10.8161
+        ],
+        "curtosis": [
+         -3.3,
+         4.2933
+        ],
+        "entropy": [
+         -4.2888,
+         0.64696
+        ]
+       },
+       "description": "variance \u2208 [0.6421, 2.692], skewness \u2208 [3.129, 10.82], curtosis \u2208 [-3.3, 4.293], entropy \u2208 [-4.289, 0.647]",
+       "tp": 80,
+       "fp": 0,
+       "fn": 453,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.150093808630394,
+       "lift": 1.8011257035647281,
+       "locality": 0.6936123040518406,
+       "proximity": 0.994192684860262,
+       "score": 0.9699440827904995,
+       "decision_score": 0.9699440827904995,
+       "supporter_ids": [
+        9,
+        10,
+        12,
+        23,
+        31,
+        43,
+        46,
+        49,
+        53,
+        56,
+        67,
+        68,
+        75,
+        83,
+        90,
+        111,
+        114,
+        117,
+        132,
+        154,
+        167,
+        179,
+        204,
+        208,
+        221,
+        239,
+        244,
+        249,
+        264,
+        265,
+        278,
+        287,
+        290,
+        299,
+        302,
+        304,
+        305,
+        314,
+        338,
+        353,
+        362,
+        370,
+        395,
+        396,
+        409,
+        424,
+        430,
+        431,
+        433,
+        444,
+        457,
+        470,
+        483,
+        490,
+        499,
+        506,
+        521,
+        525,
+        526,
+        527,
+        548,
+        579,
+        586,
+        587,
+        589,
+        598,
+        618,
+        626,
+        641,
+        648,
+        674,
+        679,
+        688,
+        703,
+        714,
+        731,
+        742,
+        751,
+        757,
+        761
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         0.64215,
+         3.1287,
+         -3.2477,
+         -4.1814
+        ],
+        "hi": [
+         2.6799,
+         10.5471,
+         4.2933,
+         0.64696
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.14780159949231625,
+        "skewness": 0.28765149842654925,
+        "curtosis": 0.32809927711259845,
+        "entropy": 0.4619984087611738
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 4,
+       "source_id": 382,
+       "label": 0,
+       "box": {
+        "lo": [
+         0.86202,
+         2.6963,
+         -3.3,
+         -4.2888
+        ],
+        "hi": [
+         2.6917,
+         10.8161,
+         4.2908,
+         0.54739
+        ]
+       },
+       "intervals": {
+        "variance": [
+         0.86202,
+         2.6917
+        ],
+        "skewness": [
+         2.6963,
+         10.8161
+        ],
+        "curtosis": [
+         -3.3,
+         4.2908
+        ],
+        "entropy": [
+         -4.2888,
+         0.54739
+        ]
+       },
+       "description": "variance \u2208 [0.862, 2.692], skewness \u2208 [2.696, 10.82], curtosis \u2208 [-3.3, 4.291], entropy \u2208 [-4.289, 0.5474]",
+       "tp": 75,
+       "fp": 0,
+       "fn": 458,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.14071294559099437,
+       "lift": 1.8011257035647281,
+       "locality": 0.6958882930790931,
+       "proximity": 0.9903650690806117,
+       "score": 0.9646413010525439,
+       "decision_score": 0.9646413010525439,
+       "supporter_ids": [
+        9,
+        10,
+        12,
+        23,
+        31,
+        43,
+        46,
+        49,
+        53,
+        56,
+        67,
+        68,
+        75,
+        83,
+        90,
+        111,
+        114,
+        115,
+        117,
+        154,
+        167,
+        179,
+        180,
+        208,
+        221,
+        239,
+        244,
+        249,
+        264,
+        265,
+        278,
+        287,
+        290,
+        299,
+        302,
+        304,
+        305,
+        314,
+        329,
+        338,
+        353,
+        370,
+        382,
+        395,
+        430,
+        431,
+        433,
+        444,
+        446,
+        470,
+        483,
+        490,
+        499,
+        506,
+        525,
+        526,
+        527,
+        548,
+        579,
+        586,
+        587,
+        589,
+        598,
+        618,
+        626,
+        641,
+        659,
+        674,
+        688,
+        703,
+        714,
+        731,
+        751,
+        757,
+        761
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         0.86202,
+         2.6963,
+         -3.2477,
+         -4.0327
+        ],
+        "hi": [
+         2.6606,
+         10.5471,
+         4.2908,
+         0.54739
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.13194585668029624,
+        "skewness": 0.30383128716131524,
+        "curtosis": 0.32799125448834004,
+        "entropy": 0.4526784293536763
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 5,
+       "source_id": 745,
+       "label": 0,
+       "box": {
+        "lo": [
+         0.75736,
+         3.0294,
+         -3.3,
+         -4.2888
+        ],
+        "hi": [
+         2.6917,
+         10.8161,
+         2.9164,
+         -0.068117
+        ]
+       },
+       "intervals": {
+        "variance": [
+         0.75736,
+         2.6917
+        ],
+        "skewness": [
+         3.0294,
+         10.8161
+        ],
+        "curtosis": [
+         -3.3,
+         2.9164
+        ],
+        "entropy": [
+         -4.2888,
+         -0.068117
+        ]
+       },
+       "description": "variance \u2208 [0.7574, 2.692], skewness \u2208 [3.029, 10.82], curtosis \u2208 [-3.3, 2.916], entropy \u2208 [-4.289, -0.06812]",
+       "tp": 58,
+       "fp": 0,
+       "fn": 475,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.10881801125703565,
+       "lift": 1.8011257035647281,
+       "locality": 0.7263673017443524,
+       "proximity": 0.9931362122528299,
+       "score": 0.9600316718444022,
+       "decision_score": 0.9600316718444022,
+       "supporter_ids": [
+        9,
+        10,
+        12,
+        23,
+        46,
+        53,
+        67,
+        68,
+        83,
+        90,
+        114,
+        154,
+        167,
+        179,
+        204,
+        208,
+        239,
+        244,
+        249,
+        264,
+        278,
+        287,
+        290,
+        299,
+        302,
+        304,
+        305,
+        314,
+        338,
+        353,
+        370,
+        395,
+        430,
+        433,
+        470,
+        483,
+        490,
+        499,
+        506,
+        521,
+        525,
+        526,
+        527,
+        548,
+        579,
+        586,
+        587,
+        589,
+        598,
+        618,
+        641,
+        648,
+        674,
+        679,
+        688,
+        731,
+        745,
+        751
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         0.75736,
+         3.0294,
+         -3.2477,
+         -4.1814
+        ],
+        "hi": [
+         2.6213,
+         10.5471,
+         2.9164,
+         -0.068117
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.13949332583345952,
+        "skewness": 0.2913671622132335,
+        "curtosis": 0.2686047365760285,
+        "entropy": 0.395065568399869
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      }
+     ],
+     "feature_ranges": {
+      "variance": [
+       -7.0421,
+       6.8248
+      ],
+      "skewness": [
+       -13.7731,
+       12.9516
+      ],
+      "curtosis": [
+       -5.2159,
+       17.9274
+      ],
+      "entropy": [
+       -8.5482,
+       2.1353
+      ]
+     },
+     "class_sizes": {
+      "0": 533,
+      "1": 427
+     },
+     "n_train": 960,
+     "min_support": 2
+    }
+   },
+   "k_comparison": {
+    "qw_precision": [
+     {
+      "k": 1,
+      "predicted": 0,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.9950452753599417,
+       "1": 0.0
+      },
+      "retained_classes": [
+       0
+      ],
+      "retained_sources": [
+       512
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 3,
+      "predicted": 0,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 2.979745141124479,
+       "1": 0.0
+      },
+      "retained_classes": [
+       0,
+       0,
+       0
+      ],
+      "retained_sources": [
+       512,
+       655,
+       109
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 5,
+      "predicted": 0,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 4.960943799404778,
+       "1": 0.0
+      },
+      "retained_classes": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "retained_sources": [
+       512,
+       655,
+       109,
+       602,
+       493
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 10,
+      "predicted": 0,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 9.830117802037943,
+       "1": 0.0
+      },
+      "retained_classes": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "retained_sources": [
+       512,
+       655,
+       109,
+       602,
+       493,
+       542,
+       120,
+       448,
+       692,
+       144
+      ],
+      "unanimous": true
+     }
+    ],
+    "graded_hypothesis": [
+     {
+      "k": 1,
+      "predicted": 0,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.9712573536666074,
+       "1": 0.0
+      },
+      "retained_classes": [
+       0
+      ],
+      "retained_sources": [
+       213
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 3,
+      "predicted": 0,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 2.911145519247606,
+       "1": 0.0
+      },
+      "retained_classes": [
+       0,
+       0,
+       0
+      ],
+      "retained_sources": [
+       213,
+       17,
+       457
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 5,
+      "predicted": 0,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 4.835818492144552,
+       "1": 0.0
+      },
+      "retained_classes": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "retained_sources": [
+       213,
+       17,
+       457,
+       382,
+       745
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 10,
+      "predicted": 0,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 9.624930610024522,
+       "1": 0.0
+      },
+      "retained_classes": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "retained_sources": [
+       213,
+       17,
+       457,
+       382,
+       745,
+       133,
+       77,
+       326,
+       61,
+       248
+      ],
+      "unanimous": true
+     }
+    ]
+   }
+  },
+  {
+   "id": 804,
+   "rule": "confident_1",
+   "rule_text": "the correctly classified object of class 1 with the largest margin, then largest winner weight",
+   "fallback": "",
+   "true": 1,
+   "margin": 1.0,
+   "win_weight": 4.958896474416781,
+   "n_wrong": 0,
+   "explanations": {
+    "qw_precision": {
+     "query": {
+      "variance": -0.28015,
+      "skewness": 3.0729,
+      "curtosis": -3.3857,
+      "entropy": -2.9155
+     },
+     "predicted": 1,
+     "abstained": false,
+     "reason": "",
+     "metric": "qw_precision",
+     "strategy": "shared",
+     "k": 5,
+     "vote": "weighted",
+     "class_weights": {
+      "0": 0.0,
+      "1": 4.958896474416781
+     },
+     "margin": 1.0,
+     "n_generated": 949,
+     "n_retained": 5,
+     "candidates": [
+      {
+       "rank": 1,
+       "source_id": 958,
+       "label": 1,
+       "box": {
+        "lo": [
+         -0.36372,
+         3.0439,
+         -3.4816,
+         -2.9155
+        ],
+        "hi": [
+         -0.28015,
+         3.0729,
+         -3.3857,
+         -2.7836
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -0.36372,
+         -0.28015
+        ],
+        "skewness": [
+         3.0439,
+         3.0729
+        ],
+        "curtosis": [
+         -3.4816,
+         -3.3857
+        ],
+        "entropy": [
+         -2.9155,
+         -2.7836
+        ]
+       },
+       "description": "variance \u2208 [-0.3637, -0.2802], skewness \u2208 [3.044, 3.073], curtosis \u2208 [-3.482, -3.386], entropy \u2208 [-2.916, -2.784]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 426,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.00234192037470726,
+       "lift": 2.24824355971897,
+       "locality": 0.9940995977841756,
+       "proximity": 0.9940995977841756,
+       "score": 0.9940995977841756,
+       "decision_score": 0.9940995977841756,
+       "supporter_ids": [
+        958
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -0.36372,
+         3.0439,
+         -3.4816,
+         -2.7836
+        ],
+        "hi": [
+         -0.36372,
+         3.0439,
+         -3.4816,
+         -2.7836
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.0060265812834880165,
+        "skewness": 0.0010851384674103119,
+        "curtosis": 0.004143747866553166,
+        "entropy": 0.012346141245846433
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 2,
+       "source_id": 1080,
+       "label": 1,
+       "box": {
+        "lo": [
+         -0.28015,
+         3.0729,
+         -3.5562,
+         -3.0888
+        ],
+        "hi": [
+         -0.27068,
+         3.2674,
+         -3.3857,
+         -2.9155
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -0.28015,
+         -0.27068
+        ],
+        "skewness": [
+         3.0729,
+         3.2674
+        ],
+        "curtosis": [
+         -3.5562,
+         -3.3857
+        ],
+        "entropy": [
+         -3.0888,
+         -2.9155
+        ]
+       },
+       "description": "variance \u2208 [-0.2802, -0.2707], skewness \u2208 [3.073, 3.267], curtosis \u2208 [-3.556, -3.386], entropy \u2208 [-3.089, -2.916]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 426,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.00234192037470726,
+       "lift": 2.24824355971897,
+       "locality": 0.9921126871450958,
+       "proximity": 0.9921126871450958,
+       "score": 0.9921126871450958,
+       "decision_score": 0.9921126871450958,
+       "supporter_ids": [
+        1080
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -0.27068,
+         3.2674,
+         -3.5562,
+         -3.0888
+        ],
+        "hi": [
+         -0.27068,
+         3.2674,
+         -3.5562,
+         -3.0888
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.0006829212008451806,
+        "skewness": 0.007277911445217334,
+        "curtosis": 0.007367142974424567,
+        "entropy": 0.01622127579912948
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 3,
+       "source_id": 1170,
+       "label": 1,
+       "box": {
+        "lo": [
+         -0.3489,
+         3.0729,
+         -3.4054,
+         -3.1832
+        ],
+        "hi": [
+         -0.28015,
+         3.1929,
+         -3.3857,
+         -2.9155
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -0.3489,
+         -0.28015
+        ],
+        "skewness": [
+         3.0729,
+         3.1929
+        ],
+        "curtosis": [
+         -3.4054,
+         -3.3857
+        ],
+        "entropy": [
+         -3.1832,
+         -2.9155
+        ]
+       },
+       "description": "variance \u2208 [-0.3489, -0.2802], skewness \u2208 [3.073, 3.193], curtosis \u2208 [-3.405, -3.386], entropy \u2208 [-3.183, -2.916]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 426,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.00234192037470726,
+       "lift": 2.24824355971897,
+       "locality": 0.9911608432284975,
+       "proximity": 0.9911608432284975,
+       "score": 0.9911608432284975,
+       "decision_score": 0.9911608432284975,
+       "supporter_ids": [
+        1170
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -0.3489,
+         3.1929,
+         -3.4054,
+         -3.1832
+        ],
+        "hi": [
+         -0.3489,
+         3.1929,
+         -3.4054,
+         -3.1832
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.004957849266959449,
+        "skewness": 0.004490228141008119,
+        "curtosis": 0.0008512182791563983,
+        "entropy": 0.0250573313988861
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 4,
+       "source_id": 926,
+       "label": 1,
+       "box": {
+        "lo": [
+         -0.28015,
+         3.0729,
+         -3.3857,
+         -2.9155
+        ],
+        "hi": [
+         -0.23356,
+         3.2405,
+         -3.0669,
+         -2.7784
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -0.28015,
+         -0.23356
+        ],
+        "skewness": [
+         3.0729,
+         3.2405
+        ],
+        "curtosis": [
+         -3.3857,
+         -3.0669
+        ],
+        "entropy": [
+         -2.9155,
+         -2.7784
+        ]
+       },
+       "description": "variance \u2208 [-0.2802, -0.2336], skewness \u2208 [3.073, 3.24], curtosis \u2208 [-3.386, -3.067], entropy \u2208 [-2.916, -2.778]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 426,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.00234192037470726,
+       "lift": 2.24824355971897,
+       "locality": 0.9909402326570098,
+       "proximity": 0.9909402326570098,
+       "score": 0.9909402326570098,
+       "decision_score": 0.9909402326570098,
+       "supporter_ids": [
+        926
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -0.23356,
+         3.2405,
+         -3.0669,
+         -2.7784
+        ],
+        "hi": [
+         -0.23356,
+         3.2405,
+         -3.0669,
+         -2.7784
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.003359799234147504,
+        "skewness": 0.006271351970274681,
+        "curtosis": 0.013775045045434314,
+        "entropy": 0.012832873122104202
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 5,
+       "source_id": 775,
+       "label": 1,
+       "box": {
+        "lo": [
+         -0.36506,
+         2.8928,
+         -3.6461,
+         -3.0603
+        ],
+        "hi": [
+         -0.28015,
+         3.0729,
+         -3.3857,
+         -2.9155
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -0.36506,
+         -0.28015
+        ],
+        "skewness": [
+         2.8928,
+         3.0729
+        ],
+        "curtosis": [
+         -3.6461,
+         -3.3857
+        ],
+        "entropy": [
+         -3.0603,
+         -2.9155
+        ]
+       },
+       "description": "variance \u2208 [-0.3651, -0.2802], skewness \u2208 [2.893, 3.073], curtosis \u2208 [-3.646, -3.386], entropy \u2208 [-3.06, -2.916]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 426,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.00234192037470726,
+       "lift": 2.24824355971897,
+       "locality": 0.990583113602002,
+       "proximity": 0.990583113602002,
+       "score": 0.990583113602002,
+       "decision_score": 0.990583113602002,
+       "supporter_ids": [
+        775
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -0.36506,
+         2.8928,
+         -3.6461,
+         -3.0603
+        ],
+        "hi": [
+         -0.36506,
+         2.8928,
+         -3.6461,
+         -3.0603
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.006123214272836754,
+        "skewness": 0.006739084068296384,
+        "curtosis": 0.011251636542757524,
+        "entropy": 0.013553610708101241
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      }
+     ],
+     "feature_ranges": {
+      "variance": [
+       -7.0421,
+       6.8248
+      ],
+      "skewness": [
+       -13.7731,
+       12.9516
+      ],
+      "curtosis": [
+       -5.2159,
+       17.9274
+      ],
+      "entropy": [
+       -8.5482,
+       2.1353
+      ]
+     },
+     "class_sizes": {
+      "0": 533,
+      "1": 427
+     },
+     "n_train": 960,
+     "min_support": 2
+    },
+    "graded_hypothesis": {
+     "query": {
+      "variance": -0.28015,
+      "skewness": 3.0729,
+      "curtosis": -3.3857,
+      "entropy": -2.9155
+     },
+     "predicted": 1,
+     "abstained": false,
+     "reason": "",
+     "metric": "graded_hypothesis",
+     "strategy": "shared",
+     "k": 5,
+     "vote": "weighted",
+     "class_weights": {
+      "0": 0.0,
+      "1": 4.861697689156949
+     },
+     "margin": 1.0,
+     "n_generated": 949,
+     "n_retained": 5,
+     "candidates": [
+      {
+       "rank": 1,
+       "source_id": 976,
+       "label": 1,
+       "box": {
+        "lo": [
+         -2.2987,
+         -5.227,
+         -3.3857,
+         -2.9155
+        ],
+        "hi": [
+         -0.28015,
+         3.0729,
+         5.63,
+         0.91722
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.2987,
+         -0.28015
+        ],
+        "skewness": [
+         -5.227,
+         3.0729
+        ],
+        "curtosis": [
+         -3.3857,
+         5.63
+        ],
+        "entropy": [
+         -2.9155,
+         0.91722
+        ]
+       },
+       "description": "variance \u2208 [-2.299, -0.2802], skewness \u2208 [-5.227, 3.073], curtosis \u2208 [-3.386, 5.63], entropy \u2208 [-2.916, 0.9172]",
+       "tp": 92,
+       "fp": 0,
+       "fn": 335,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.2154566744730679,
+       "lift": 2.24824355971897,
+       "locality": 0.6988880984100996,
+       "proximity": 0.9950250412234481,
+       "score": 0.9738542956655024,
+       "decision_score": 0.9738542956655024,
+       "supporter_ids": [
+        774,
+        777,
+        782,
+        785,
+        788,
+        810,
+        811,
+        813,
+        824,
+        835,
+        843,
+        846,
+        849,
+        871,
+        875,
+        884,
+        891,
+        916,
+        922,
+        930,
+        931,
+        935,
+        936,
+        951,
+        957,
+        961,
+        968,
+        976,
+        983,
+        993,
+        995,
+        1006,
+        1013,
+        1021,
+        1029,
+        1044,
+        1053,
+        1054,
+        1055,
+        1056,
+        1057,
+        1058,
+        1067,
+        1074,
+        1082,
+        1090,
+        1105,
+        1114,
+        1115,
+        1116,
+        1117,
+        1118,
+        1119,
+        1129,
+        1134,
+        1136,
+        1144,
+        1167,
+        1175,
+        1176,
+        1177,
+        1178,
+        1180,
+        1184,
+        1190,
+        1195,
+        1197,
+        1205,
+        1209,
+        1228,
+        1236,
+        1237,
+        1241,
+        1245,
+        1251,
+        1256,
+        1262,
+        1266,
+        1276,
+        1289,
+        1297,
+        1298,
+        1306,
+        1317,
+        1318,
+        1326,
+        1334,
+        1341,
+        1349,
+        1358,
+        1361,
+        1362
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -2.2987,
+         -5.227,
+         -3.1432,
+         -2.834
+        ],
+        "hi": [
+         -0.29858,
+         3.0605,
+         5.63,
+         0.91722
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.14556606018648727,
+        "skewness": 0.3105703712296116,
+        "curtosis": 0.38955982941067174,
+        "entropy": 0.35875134553283106
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 2,
+       "source_id": 793,
+       "label": 1,
+       "box": {
+        "lo": [
+         -2.286,
+         -5.4484,
+         -3.3857,
+         -2.9155
+        ],
+        "hi": [
+         -0.28015,
+         3.0729,
+         5.8039,
+         0.88231
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.286,
+         -0.28015
+        ],
+        "skewness": [
+         -5.4484,
+         3.0729
+        ],
+        "curtosis": [
+         -3.3857,
+         5.8039
+        ],
+        "entropy": [
+         -2.9155,
+         0.88231
+        ]
+       },
+       "description": "variance \u2208 [-2.286, -0.2802], skewness \u2208 [-5.448, 3.073], curtosis \u2208 [-3.386, 5.804], entropy \u2208 [-2.916, 0.8823]",
+       "tp": 90,
+       "fp": 0,
+       "fn": 337,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.2107728337236534,
+       "lift": 2.24824355971897,
+       "locality": 0.6959843436703251,
+       "proximity": 0.9950250412234481,
+       "score": 0.9733940620664167,
+       "decision_score": 0.9733940620664167,
+       "supporter_ids": [
+        774,
+        777,
+        782,
+        785,
+        788,
+        793,
+        810,
+        811,
+        813,
+        824,
+        835,
+        843,
+        846,
+        849,
+        871,
+        875,
+        884,
+        891,
+        916,
+        922,
+        930,
+        931,
+        935,
+        936,
+        951,
+        957,
+        961,
+        968,
+        983,
+        993,
+        995,
+        1006,
+        1013,
+        1021,
+        1029,
+        1053,
+        1054,
+        1055,
+        1056,
+        1057,
+        1058,
+        1067,
+        1074,
+        1082,
+        1090,
+        1105,
+        1114,
+        1115,
+        1116,
+        1117,
+        1118,
+        1119,
+        1129,
+        1134,
+        1136,
+        1144,
+        1167,
+        1175,
+        1176,
+        1177,
+        1178,
+        1180,
+        1184,
+        1190,
+        1195,
+        1197,
+        1205,
+        1209,
+        1228,
+        1236,
+        1237,
+        1241,
+        1245,
+        1251,
+        1256,
+        1262,
+        1266,
+        1276,
+        1289,
+        1297,
+        1298,
+        1306,
+        1317,
+        1318,
+        1326,
+        1334,
+        1341,
+        1358,
+        1361,
+        1362
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -2.286,
+         -5.4484,
+         -3.1432,
+         -2.834
+        ],
+        "hi": [
+         -0.29858,
+         3.0605,
+         5.8039,
+         0.88231
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.14465021021280894,
+        "skewness": 0.31885484214977156,
+        "curtosis": 0.39707388315408776,
+        "entropy": 0.3554836898020312
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 3,
+       "source_id": 1310,
+       "label": 1,
+       "box": {
+        "lo": [
+         -3.3458,
+         -0.50491,
+         -3.3857,
+         -2.9155
+        ],
+        "hi": [
+         -0.28015,
+         3.0729,
+         2.6328,
+         0.53705
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -3.3458,
+         -0.28015
+        ],
+        "skewness": [
+         -0.50491,
+         3.0729
+        ],
+        "curtosis": [
+         -3.3857,
+         2.6328
+        ],
+        "entropy": [
+         -2.9155,
+         0.53705
+        ]
+       },
+       "description": "variance \u2208 [-3.346, -0.2802], skewness \u2208 [-0.5049, 3.073], curtosis \u2208 [-3.386, 2.633], entropy \u2208 [-2.916, 0.5371]",
+       "tp": 81,
+       "fp": 0,
+       "fn": 346,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.18969555035128804,
+       "lift": 2.24824355971897,
+       "locality": 0.7654566085206355,
+       "proximity": 0.9955702745271408,
+       "score": 0.9715806293578121,
+       "decision_score": 0.9715806293578121,
+       "supporter_ids": [
+        774,
+        777,
+        785,
+        799,
+        810,
+        811,
+        813,
+        824,
+        835,
+        843,
+        846,
+        853,
+        869,
+        871,
+        884,
+        891,
+        921,
+        930,
+        931,
+        935,
+        951,
+        968,
+        991,
+        993,
+        995,
+        996,
+        1006,
+        1013,
+        1021,
+        1052,
+        1053,
+        1054,
+        1055,
+        1056,
+        1057,
+        1067,
+        1074,
+        1082,
+        1104,
+        1113,
+        1114,
+        1115,
+        1116,
+        1117,
+        1118,
+        1129,
+        1134,
+        1136,
+        1143,
+        1174,
+        1175,
+        1176,
+        1177,
+        1178,
+        1179,
+        1184,
+        1190,
+        1195,
+        1197,
+        1209,
+        1212,
+        1236,
+        1237,
+        1245,
+        1251,
+        1256,
+        1262,
+        1273,
+        1297,
+        1298,
+        1300,
+        1306,
+        1310,
+        1317,
+        1318,
+        1326,
+        1334,
+        1357,
+        1358,
+        1361,
+        1362
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -3.3458,
+         -0.50491,
+         -3.1432,
+         -2.8573
+        ],
+        "hi": [
+         -0.29858,
+         3.0605,
+         2.6328,
+         0.53705
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.22107680880369804,
+        "skewness": 0.13387652620983587,
+        "curtosis": 0.2600536656397316,
+        "entropy": 0.3231665652641925
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 4,
+       "source_id": 1005,
+       "label": 1,
+       "box": {
+        "lo": [
+         -2.899,
+         -0.60424,
+         -3.3857,
+         -2.9155
+        ],
+        "hi": [
+         -0.28015,
+         3.0729,
+         2.6045,
+         1.3776
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.899,
+         -0.28015
+        ],
+        "skewness": [
+         -0.60424,
+         3.0729
+        ],
+        "curtosis": [
+         -3.3857,
+         2.6045
+        ],
+        "entropy": [
+         -2.9155,
+         1.3776
+        ]
+       },
+       "description": "variance \u2208 [-2.899, -0.2802], skewness \u2208 [-0.6042, 3.073], curtosis \u2208 [-3.386, 2.604], entropy \u2208 [-2.916, 1.378]",
+       "tp": 81,
+       "fp": 0,
+       "fn": 346,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.18969555035128804,
+       "lift": 2.24824355971897,
+       "locality": 0.7532189189473186,
+       "proximity": 0.9955702745271408,
+       "score": 0.9715806293578121,
+       "decision_score": 0.9715806293578121,
+       "supporter_ids": [
+        774,
+        777,
+        782,
+        785,
+        810,
+        811,
+        813,
+        824,
+        835,
+        843,
+        846,
+        871,
+        884,
+        891,
+        921,
+        930,
+        931,
+        935,
+        951,
+        957,
+        968,
+        993,
+        995,
+        996,
+        1005,
+        1006,
+        1013,
+        1021,
+        1052,
+        1053,
+        1054,
+        1055,
+        1056,
+        1057,
+        1066,
+        1067,
+        1074,
+        1082,
+        1113,
+        1114,
+        1115,
+        1116,
+        1117,
+        1118,
+        1127,
+        1129,
+        1134,
+        1136,
+        1140,
+        1143,
+        1175,
+        1176,
+        1177,
+        1178,
+        1184,
+        1190,
+        1194,
+        1195,
+        1197,
+        1209,
+        1212,
+        1236,
+        1237,
+        1245,
+        1251,
+        1255,
+        1256,
+        1262,
+        1273,
+        1297,
+        1298,
+        1300,
+        1306,
+        1317,
+        1318,
+        1326,
+        1334,
+        1357,
+        1358,
+        1361,
+        1362
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -2.899,
+         -0.60424,
+         -3.1432,
+         -2.8573
+        ],
+        "hi": [
+         -0.29858,
+         3.0605,
+         2.6045,
+         1.3776
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.18885619713129828,
+        "skewness": 0.13759331255355534,
+        "curtosis": 0.2588308495331262,
+        "entropy": 0.4018439649927459
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 5,
+       "source_id": 1097,
+       "label": 1,
+       "box": {
+        "lo": [
+         -2.5919,
+         -1.0553,
+         -3.3857,
+         -2.9155
+        ],
+        "hi": [
+         -0.28015,
+         3.0729,
+         3.8949,
+         0.77757
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.5919,
+         -0.28015
+        ],
+        "skewness": [
+         -1.0553,
+         3.0729
+        ],
+        "curtosis": [
+         -3.3857,
+         3.8949
+        ],
+        "entropy": [
+         -2.9155,
+         0.77757
+        ]
+       },
+       "description": "variance \u2208 [-2.592, -0.2802], skewness \u2208 [-1.055, 3.073], curtosis \u2208 [-3.386, 3.895], entropy \u2208 [-2.916, 0.7776]",
+       "tp": 80,
+       "fp": 0,
+       "fn": 347,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.1873536299765808,
+       "lift": 2.24824355971897,
+       "locality": 0.7546377848023111,
+       "proximity": 0.9955702745271408,
+       "score": 0.9712880727094055,
+       "decision_score": 0.9712880727094055,
+       "supporter_ids": [
+        774,
+        777,
+        782,
+        785,
+        810,
+        811,
+        813,
+        824,
+        835,
+        843,
+        846,
+        871,
+        875,
+        884,
+        891,
+        914,
+        930,
+        931,
+        935,
+        951,
+        957,
+        968,
+        993,
+        995,
+        996,
+        1006,
+        1013,
+        1021,
+        1052,
+        1053,
+        1054,
+        1055,
+        1056,
+        1057,
+        1067,
+        1074,
+        1082,
+        1097,
+        1114,
+        1115,
+        1116,
+        1117,
+        1118,
+        1129,
+        1134,
+        1136,
+        1143,
+        1151,
+        1175,
+        1176,
+        1177,
+        1178,
+        1184,
+        1190,
+        1195,
+        1197,
+        1209,
+        1212,
+        1236,
+        1237,
+        1241,
+        1245,
+        1251,
+        1256,
+        1262,
+        1273,
+        1297,
+        1298,
+        1300,
+        1302,
+        1306,
+        1317,
+        1318,
+        1326,
+        1334,
+        1341,
+        1357,
+        1358,
+        1361,
+        1362
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -2.5919,
+         -1.0553,
+         -3.1432,
+         -2.8573
+        ],
+        "hi": [
+         -0.29858,
+         3.0605,
+         3.8949,
+         0.77757
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.16670993516936014,
+        "skewness": 0.15447133176424804,
+        "curtosis": 0.3145878072703547,
+        "entropy": 0.34567978658679277
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      }
+     ],
+     "feature_ranges": {
+      "variance": [
+       -7.0421,
+       6.8248
+      ],
+      "skewness": [
+       -13.7731,
+       12.9516
+      ],
+      "curtosis": [
+       -5.2159,
+       17.9274
+      ],
+      "entropy": [
+       -8.5482,
+       2.1353
+      ]
+     },
+     "class_sizes": {
+      "0": 533,
+      "1": 427
+     },
+     "n_train": 960,
+     "min_support": 2
+    }
+   },
+   "k_comparison": {
+    "qw_precision": [
+     {
+      "k": 1,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 0.9940995977841756
+      },
+      "retained_classes": [
+       1
+      ],
+      "retained_sources": [
+       958
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 3,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 2.977373128157769
+      },
+      "retained_classes": [
+       1,
+       1,
+       1
+      ],
+      "retained_sources": [
+       958,
+       1080,
+       1170
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 5,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 4.958896474416781
+      },
+      "retained_classes": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "retained_sources": [
+       958,
+       1080,
+       1170,
+       926,
+       775
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 10,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 9.89781340294686
+      },
+      "retained_classes": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "retained_sources": [
+       958,
+       1080,
+       1170,
+       926,
+       775,
+       897,
+       1353,
+       1109,
+       1141,
+       1048
+      ],
+      "unanimous": true
+     }
+    ],
+    "graded_hypothesis": [
+     {
+      "k": 1,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 0.9738542956655024
+      },
+      "retained_classes": [
+       1
+      ],
+      "retained_sources": [
+       976
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 3,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 2.9188289870897313
+      },
+      "retained_classes": [
+       1,
+       1,
+       1
+      ],
+      "retained_sources": [
+       976,
+       793,
+       1310
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 5,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 4.861697689156949
+      },
+      "retained_classes": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "retained_sources": [
+       976,
+       793,
+       1310,
+       1005,
+       1097
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 10,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 9.7122072917481
+      },
+      "retained_classes": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "retained_sources": [
+       976,
+       793,
+       1310,
+       1005,
+       1097,
+       1220,
+       1188,
+       883,
+       1342,
+       1194
+      ],
+      "unanimous": true
+     }
+    ]
+   }
+  },
+  {
+   "id": 95,
+   "rule": "weakest_correct",
+   "rule_text": "the correctly classified object with the smallest margin, then smallest winner weight",
+   "fallback": "",
+   "true": 0,
+   "margin": 1.0,
+   "win_weight": 4.739245608111187,
+   "n_wrong": 0,
+   "explanations": {
+    "qw_precision": {
+     "query": {
+      "variance": -0.64472,
+      "skewness": -4.6062,
+      "curtosis": 8.347,
+      "entropy": -2.7099
+     },
+     "predicted": 0,
+     "abstained": false,
+     "reason": "",
+     "metric": "qw_precision",
+     "strategy": "shared",
+     "k": 5,
+     "vote": "weighted",
+     "class_weights": {
+      "0": 4.739245608111187,
+      "1": 0.0
+     },
+     "margin": 1.0,
+     "n_generated": 949,
+     "n_retained": 5,
+     "candidates": [
+      {
+       "rank": 1,
+       "source_id": 25,
+       "label": 0,
+       "box": {
+        "lo": [
+         -0.64472,
+         -5.4981,
+         8.3368,
+         -2.8715
+        ],
+        "hi": [
+         0.7057,
+         -4.6062,
+         8.347,
+         -2.7099
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -0.64472,
+         0.7057
+        ],
+        "skewness": [
+         -5.4981,
+         -4.6062
+        ],
+        "curtosis": [
+         8.3368,
+         8.347
+        ],
+        "entropy": [
+         -2.8715,
+         -2.7099
+        ]
+       },
+       "description": "variance \u2208 [-0.6447, 0.7057], skewness \u2208 [-5.498, -4.606], curtosis \u2208 [8.337, 8.347], entropy \u2208 [-2.872, -2.71]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 532,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.001876172607879925,
+       "lift": 1.8011257035647281,
+       "locality": 0.9634187747363133,
+       "proximity": 0.9634187747363133,
+       "score": 0.9634187747363133,
+       "decision_score": 0.9634187747363133,
+       "supporter_ids": [
+        25
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         0.7057,
+         -5.4981,
+         8.3368,
+         -2.8715
+        ],
+        "hi": [
+         0.7057,
+         -5.4981,
+         8.3368,
+         -2.8715
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.09738441901218009,
+        "skewness": 0.033373620658042925,
+        "curtosis": 0.00044073230697434335,
+        "entropy": 0.015126129077549491
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 2,
+       "source_id": 326,
+       "label": 0,
+       "box": {
+        "lo": [
+         -0.64472,
+         -6.4624,
+         8.347,
+         -2.7099
+        ],
+        "hi": [
+         -0.16108,
+         -4.6062,
+         8.3573,
+         -1.5216
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -0.64472,
+         -0.16108
+        ],
+        "skewness": [
+         -6.4624,
+         -4.6062
+        ],
+        "curtosis": [
+         8.347,
+         8.3573
+        ],
+        "entropy": [
+         -2.7099,
+         -1.5216
+        ]
+       },
+       "description": "variance \u2208 [-0.6447, -0.1611], skewness \u2208 [-6.462, -4.606], curtosis \u2208 [8.347, 8.357], entropy \u2208 [-2.71, -1.522]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 532,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.001876172607879925,
+       "lift": 1.8011257035647281,
+       "locality": 0.9459984273672892,
+       "proximity": 0.9459984273672892,
+       "score": 0.9459984273672892,
+       "decision_score": 0.9459984273672892,
+       "supporter_ids": [
+        326
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -0.16108,
+         -6.4624,
+         8.3573,
+         -1.5216
+        ],
+        "hi": [
+         -0.16108,
+         -6.4624,
+         8.3573,
+         -1.5216
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.03487729773777845,
+        "skewness": 0.06945634562782742,
+        "curtosis": 0.000445053211944747,
+        "entropy": 0.11122759395329249
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 3,
+       "source_id": 18,
+       "label": 0,
+       "box": {
+        "lo": [
+         -0.64472,
+         -4.8794,
+         8.3428,
+         -2.7099
+        ],
+        "hi": [
+         1.4479,
+         -4.6062,
+         8.347,
+         -2.1086
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -0.64472,
+         1.4479
+        ],
+        "skewness": [
+         -4.8794,
+         -4.6062
+        ],
+        "curtosis": [
+         8.3428,
+         8.347
+        ],
+        "entropy": [
+         -2.7099,
+         -2.1086
+        ]
+       },
+       "description": "variance \u2208 [-0.6447, 1.448], skewness \u2208 [-4.879, -4.606], curtosis \u2208 [8.343, 8.347], entropy \u2208 [-2.71, -2.109]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 532,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.001876172607879925,
+       "lift": 1.8011257035647281,
+       "locality": 0.945601289776597,
+       "proximity": 0.945601289776597,
+       "score": 0.945601289776597,
+       "decision_score": 0.945601289776597,
+       "supporter_ids": [
+        18
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         1.4479,
+         -4.8794,
+         8.3428,
+         -2.1086
+        ],
+        "hi": [
+         1.4479,
+         -4.8794,
+         8.3428,
+         -2.1086
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.15090755684399543,
+        "skewness": 0.010222752734361849,
+        "curtosis": 0.0001814780087541143,
+        "entropy": 0.0562830533065007
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 4,
+       "source_id": 307,
+       "label": 0,
+       "box": {
+        "lo": [
+         -0.64472,
+         -4.7863,
+         8.347,
+         -2.7099
+        ],
+        "hi": [
+         1.6032,
+         -4.6062,
+         8.5193,
+         -2.1203
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -0.64472,
+         1.6032
+        ],
+        "skewness": [
+         -4.7863,
+         -4.6062
+        ],
+        "curtosis": [
+         8.347,
+         8.5193
+        ],
+        "entropy": [
+         -2.7099,
+         -2.1203
+        ]
+       },
+       "description": "variance \u2208 [-0.6447, 1.603], skewness \u2208 [-4.786, -4.606], curtosis \u2208 [8.347, 8.519], entropy \u2208 [-2.71, -2.12]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 532,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.001876172607879925,
+       "lift": 1.8011257035647281,
+       "locality": 0.9421303006146013,
+       "proximity": 0.9421303006146013,
+       "score": 0.9421303006146013,
+       "decision_score": 0.9421303006146013,
+       "supporter_ids": [
+        307
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         1.6032,
+         -4.7863,
+         8.5193,
+         -2.1203
+        ],
+        "hi": [
+         1.6032,
+         -4.7863,
+         8.5193,
+         -2.1203
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.16210688762448708,
+        "skewness": 0.006739084068296351,
+        "curtosis": 0.007444919263890625,
+        "entropy": 0.05518790658492071
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 5,
+       "source_id": 277,
+       "label": 0,
+       "box": {
+        "lo": [
+         -0.64472,
+         -4.7759,
+         8.347,
+         -2.7099
+        ],
+        "hi": [
+         1.3638,
+         -4.6062,
+         8.4182,
+         -1.8836
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -0.64472,
+         1.3638
+        ],
+        "skewness": [
+         -4.7759,
+         -4.6062
+        ],
+        "curtosis": [
+         8.347,
+         8.4182
+        ],
+        "entropy": [
+         -2.7099,
+         -1.8836
+        ]
+       },
+       "description": "variance \u2208 [-0.6447, 1.364], skewness \u2208 [-4.776, -4.606], curtosis \u2208 [8.347, 8.418], entropy \u2208 [-2.71, -1.884]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 532,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.001876172607879925,
+       "lift": 1.8011257035647281,
+       "locality": 0.9420968156163859,
+       "proximity": 0.9420968156163859,
+       "score": 0.9420968156163859,
+       "decision_score": 0.9420968156163859,
+       "supporter_ids": [
+        277
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         1.3638,
+         -4.7759,
+         8.4182,
+         -1.8836
+        ],
+        "hi": [
+         1.3638,
+         -4.7759,
+         8.4182,
+         -1.8836
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.14484275504979482,
+        "skewness": 0.006349930962742323,
+        "curtosis": 0.00307648433887998,
+        "entropy": 0.0773435671830393
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      }
+     ],
+     "feature_ranges": {
+      "variance": [
+       -7.0421,
+       6.8248
+      ],
+      "skewness": [
+       -13.7731,
+       12.9516
+      ],
+      "curtosis": [
+       -5.2159,
+       17.9274
+      ],
+      "entropy": [
+       -8.5482,
+       2.1353
+      ]
+     },
+     "class_sizes": {
+      "0": 533,
+      "1": 427
+     },
+     "n_train": 960,
+     "min_support": 2
+    },
+    "graded_hypothesis": {
+     "query": {
+      "variance": -0.64472,
+      "skewness": -4.6062,
+      "curtosis": 8.347,
+      "entropy": -2.7099
+     },
+     "predicted": 0,
+     "abstained": false,
+     "reason": "",
+     "metric": "graded_hypothesis",
+     "strategy": "shared",
+     "k": 5,
+     "vote": "weighted",
+     "class_weights": {
+      "0": 4.692478579358263,
+      "1": 0.0
+     },
+     "margin": 1.0,
+     "n_generated": 949,
+     "n_retained": 5,
+     "candidates": [
+      {
+       "rank": 1,
+       "source_id": 680,
+       "label": 0,
+       "box": {
+        "lo": [
+         -0.64472,
+         -4.6062,
+         1.0271,
+         -2.7099
+        ],
+        "hi": [
+         3.4465,
+         2.9508,
+         8.347,
+         0.5461
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -0.64472,
+         3.4465
+        ],
+        "skewness": [
+         -4.6062,
+         2.9508
+        ],
+        "curtosis": [
+         1.0271,
+         8.347
+        ],
+        "entropy": [
+         -2.7099,
+         0.5461
+        ]
+       },
+       "description": "variance \u2208 [-0.6447, 3.446], skewness \u2208 [-4.606, 2.951], curtosis \u2208 [1.027, 8.347], entropy \u2208 [-2.71, 0.5461]",
+       "tp": 67,
+       "fp": 0,
+       "fn": 466,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.12570356472795496,
+       "lift": 1.8011257035647281,
+       "locality": 0.7002844960539759,
+       "proximity": 0.9711929663227385,
+       "score": 0.9430424455597606,
+       "decision_score": 0.9430424455597606,
+       "supporter_ids": [
+        26,
+        30,
+        60,
+        63,
+        65,
+        119,
+        141,
+        145,
+        155,
+        158,
+        174,
+        178,
+        181,
+        190,
+        209,
+        222,
+        226,
+        228,
+        235,
+        247,
+        256,
+        259,
+        268,
+        286,
+        294,
+        298,
+        300,
+        312,
+        319,
+        320,
+        329,
+        351,
+        352,
+        360,
+        380,
+        403,
+        417,
+        445,
+        456,
+        479,
+        480,
+        494,
+        501,
+        514,
+        522,
+        523,
+        536,
+        538,
+        578,
+        601,
+        627,
+        635,
+        644,
+        649,
+        653,
+        659,
+        666,
+        667,
+        668,
+        671,
+        680,
+        689,
+        694,
+        698,
+        734,
+        748,
+        749
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -0.38388,
+         -4.4862,
+         1.0271,
+         -1.7349
+        ],
+        "hi": [
+         3.4465,
+         2.9508,
+         8.3316,
+         0.5461
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.29503493931592495,
+        "skewness": 0.28277211717998707,
+        "curtosis": 0.3162859229236971,
+        "entropy": 0.3047690363644874
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 2,
+       "source_id": 477,
+       "label": 0,
+       "box": {
+        "lo": [
+         -0.64472,
+         -4.6062,
+         -1.2042,
+         -2.7099
+        ],
+        "hi": [
+         3.4893,
+         6.69,
+         8.347,
+         -0.38751
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -0.64472,
+         3.4893
+        ],
+        "skewness": [
+         -4.6062,
+         6.69
+        ],
+        "curtosis": [
+         -1.2042,
+         8.347
+        ],
+        "entropy": [
+         -2.7099,
+         -0.38751
+        ]
+       },
+       "description": "variance \u2208 [-0.6447, 3.489], skewness \u2208 [-4.606, 6.69], curtosis \u2208 [-1.204, 8.347], entropy \u2208 [-2.71, -0.3875]",
+       "tp": 49,
+       "fp": 0,
+       "fn": 484,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.09193245778611632,
+       "lift": 1.8011257035647281,
+       "locality": 0.6622779161203458,
+       "proximity": 0.9804652496302908,
+       "score": 0.9420156319977304,
+       "decision_score": 0.9420156319977304,
+       "supporter_ids": [
+        26,
+        46,
+        53,
+        61,
+        77,
+        133,
+        141,
+        145,
+        158,
+        209,
+        222,
+        226,
+        248,
+        264,
+        286,
+        289,
+        290,
+        298,
+        300,
+        320,
+        351,
+        352,
+        399,
+        404,
+        407,
+        417,
+        430,
+        436,
+        437,
+        469,
+        477,
+        480,
+        490,
+        499,
+        522,
+        538,
+        548,
+        578,
+        635,
+        668,
+        671,
+        675,
+        679,
+        688,
+        689,
+        728,
+        748,
+        749,
+        752
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -0.16682,
+         -4.4862,
+         -1.2042,
+         -2.4099
+        ],
+        "hi": [
+         3.4893,
+         6.69,
+         8.09,
+         -0.38751
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.29812142584139206,
+        "skewness": 0.42268762605380045,
+        "curtosis": 0.4126982755268263,
+        "entropy": 0.21738100809659763
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 3,
+       "source_id": 621,
+       "label": 0,
+       "box": {
+        "lo": [
+         -0.64472,
+         -4.6062,
+         2.1401,
+         -2.7099
+        ],
+        "hi": [
+         3.3951,
+         1.1484,
+         8.347,
+         2.0862
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -0.64472,
+         3.3951
+        ],
+        "skewness": [
+         -4.6062,
+         1.1484
+        ],
+        "curtosis": [
+         2.1401,
+         8.347
+        ],
+        "entropy": [
+         -2.7099,
+         2.0862
+        ]
+       },
+       "description": "variance \u2208 [-0.6447, 3.395], skewness \u2208 [-4.606, 1.148], curtosis \u2208 [2.14, 8.347], entropy \u2208 [-2.71, 2.086]",
+       "tp": 58,
+       "fp": 0,
+       "fn": 475,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.10881801125703565,
+       "lift": 1.8011257035647281,
+       "locality": 0.6940556685458235,
+       "proximity": 0.9721995257976812,
+       "score": 0.9397928749377585,
+       "decision_score": 0.9397928749377585,
+       "supporter_ids": [
+        26,
+        30,
+        60,
+        118,
+        119,
+        140,
+        141,
+        145,
+        155,
+        158,
+        178,
+        181,
+        190,
+        192,
+        209,
+        222,
+        247,
+        256,
+        268,
+        280,
+        283,
+        286,
+        298,
+        300,
+        320,
+        351,
+        352,
+        360,
+        380,
+        403,
+        445,
+        480,
+        494,
+        522,
+        523,
+        536,
+        537,
+        538,
+        559,
+        578,
+        621,
+        627,
+        631,
+        635,
+        644,
+        649,
+        651,
+        653,
+        666,
+        667,
+        671,
+        689,
+        694,
+        698,
+        719,
+        748,
+        749,
+        754
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -0.38388,
+         -4.5938,
+         2.1401,
+         -1.7349
+        ],
+        "hi": [
+         3.3951,
+         1.1484,
+         8.3316,
+         2.0862
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.2913282709185182,
+        "skewness": 0.21532889050204493,
+        "curtosis": 0.26819425060384644,
+        "entropy": 0.44892591379229657
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 4,
+       "source_id": 94,
+       "label": 0,
+       "box": {
+        "lo": [
+         -0.64472,
+         -4.6062,
+         2.1161,
+         -2.7099
+        ],
+        "hi": [
+         3.2718,
+         1.7837,
+         8.347,
+         0.61334
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -0.64472,
+         3.2718
+        ],
+        "skewness": [
+         -4.6062,
+         1.7837
+        ],
+        "curtosis": [
+         2.1161,
+         8.347
+        ],
+        "entropy": [
+         -2.7099,
+         0.61334
+        ]
+       },
+       "description": "variance \u2208 [-0.6447, 3.272], skewness \u2208 [-4.606, 1.784], curtosis \u2208 [2.116, 8.347], entropy \u2208 [-2.71, 0.6133]",
+       "tp": 50,
+       "fp": 0,
+       "fn": 483,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.09380863039399624,
+       "lift": 1.8011257035647281,
+       "locality": 0.7245420945006816,
+       "proximity": 0.9721995257976812,
+       "score": 0.9348072363439243,
+       "decision_score": 0.9348072363439243,
+       "supporter_ids": [
+        26,
+        30,
+        60,
+        94,
+        119,
+        141,
+        145,
+        155,
+        158,
+        178,
+        181,
+        190,
+        192,
+        209,
+        222,
+        247,
+        256,
+        268,
+        286,
+        294,
+        298,
+        300,
+        320,
+        351,
+        352,
+        360,
+        380,
+        403,
+        417,
+        445,
+        480,
+        494,
+        522,
+        523,
+        536,
+        538,
+        578,
+        627,
+        635,
+        644,
+        649,
+        651,
+        666,
+        667,
+        671,
+        689,
+        694,
+        698,
+        748,
+        749
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -0.38388,
+         -4.5938,
+         2.1161,
+         -1.7349
+        ],
+        "hi": [
+         3.2718,
+         1.7837,
+         8.3316,
+         0.61334
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.2824365936150113,
+        "skewness": 0.23910090665189884,
+        "curtosis": 0.26923126779672735,
+        "entropy": 0.31106285393363603
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 5,
+       "source_id": 361,
+       "label": 0,
+       "box": {
+        "lo": [
+         -0.64472,
+         -4.6062,
+         0.90967,
+         -2.7099
+        ],
+        "hi": [
+         3.3848,
+         3.2674,
+         8.347,
+         0.25128
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -0.64472,
+         3.3848
+        ],
+        "skewness": [
+         -4.6062,
+         3.2674
+        ],
+        "curtosis": [
+         0.90967,
+         8.347
+        ],
+        "entropy": [
+         -2.7099,
+         0.25128
+        ]
+       },
+       "description": "variance \u2208 [-0.6447, 3.385], skewness \u2208 [-4.606, 3.267], curtosis \u2208 [0.9097, 8.347], entropy \u2208 [-2.71, 0.2513]",
+       "tp": 56,
+       "fp": 0,
+       "fn": 477,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.1050656660412758,
+       "lift": 1.8011257035647281,
+       "locality": 0.7040656241572483,
+       "proximity": 0.9661354044662002,
+       "score": 0.9328203905190898,
+       "decision_score": 0.9328203905190898,
+       "supporter_ids": [
+        26,
+        30,
+        60,
+        63,
+        65,
+        119,
+        141,
+        145,
+        155,
+        158,
+        181,
+        190,
+        209,
+        222,
+        226,
+        228,
+        235,
+        247,
+        256,
+        268,
+        286,
+        294,
+        298,
+        300,
+        312,
+        319,
+        320,
+        329,
+        351,
+        352,
+        360,
+        361,
+        380,
+        417,
+        445,
+        479,
+        480,
+        494,
+        501,
+        522,
+        523,
+        536,
+        538,
+        578,
+        627,
+        635,
+        653,
+        659,
+        666,
+        668,
+        671,
+        689,
+        745,
+        748,
+        749,
+        757
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -0.24811,
+         -4.4862,
+         0.90967,
+         -1.7349
+        ],
+        "hi": [
+         3.3848,
+         3.2674,
+         8.09,
+         0.25128
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.2905854949556137,
+        "skewness": 0.2946188357586802,
+        "curtosis": 0.32135996163036384,
+        "entropy": 0.27717321102634906
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      }
+     ],
+     "feature_ranges": {
+      "variance": [
+       -7.0421,
+       6.8248
+      ],
+      "skewness": [
+       -13.7731,
+       12.9516
+      ],
+      "curtosis": [
+       -5.2159,
+       17.9274
+      ],
+      "entropy": [
+       -8.5482,
+       2.1353
+      ]
+     },
+     "class_sizes": {
+      "0": 533,
+      "1": 427
+     },
+     "n_train": 960,
+     "min_support": 2
+    }
+   },
+   "k_comparison": {
+    "qw_precision": [
+     {
+      "k": 1,
+      "predicted": 0,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.9634187747363133,
+       "1": 0.0
+      },
+      "retained_classes": [
+       0
+      ],
+      "retained_sources": [
+       25
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 3,
+      "predicted": 0,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 2.8550184918801995,
+       "1": 0.0
+      },
+      "retained_classes": [
+       0,
+       0,
+       0
+      ],
+      "retained_sources": [
+       25,
+       326,
+       18
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 5,
+      "predicted": 0,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 4.739245608111187,
+       "1": 0.0
+      },
+      "retained_classes": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "retained_sources": [
+       25,
+       326,
+       18,
+       307,
+       277
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 10,
+      "predicted": 0,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 9.387353588700806,
+       "1": 0.0
+      },
+      "retained_classes": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "retained_sources": [
+       25,
+       326,
+       18,
+       307,
+       277,
+       425,
+       286,
+       535,
+       318,
+       419
+      ],
+      "unanimous": true
+     }
+    ],
+    "graded_hypothesis": [
+     {
+      "k": 1,
+      "predicted": 0,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.9430424455597606,
+       "1": 0.0
+      },
+      "retained_classes": [
+       0
+      ],
+      "retained_sources": [
+       680
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 3,
+      "predicted": 0,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 2.8248509524952494,
+       "1": 0.0
+      },
+      "retained_classes": [
+       0,
+       0,
+       0
+      ],
+      "retained_sources": [
+       680,
+       477,
+       621
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 5,
+      "predicted": 0,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 4.692478579358263,
+       "1": 0.0
+      },
+      "retained_classes": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "retained_sources": [
+       680,
+       477,
+       621,
+       94,
+       361
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 10,
+      "predicted": 0,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 9.32931714786724,
+       "1": 0.0
+      },
+      "retained_classes": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "retained_sources": [
+       680,
+       477,
+       621,
+       94,
+       361,
+       328,
+       118,
+       532,
+       517,
+       761
+      ],
+      "unanimous": true
+     }
+    ]
+   }
+  },
+  {
+   "id": 817,
+   "rule": "misclassified",
+   "rule_text": "the object misclassified by the most of the configurations qw_precision and graded_hypothesis x k in 1, 3, 5, 10",
+   "fallback": "",
+   "true": 1,
+   "margin": 1.0,
+   "win_weight": 4.901623036846782,
+   "n_wrong": 4,
+   "explanations": {
+    "qw_precision": {
+     "query": {
+      "variance": -2.588,
+      "skewness": 3.8654,
+      "curtosis": -0.3336,
+      "entropy": -1.2797
+     },
+     "predicted": 1,
+     "abstained": false,
+     "reason": "",
+     "metric": "qw_precision",
+     "strategy": "shared",
+     "k": 5,
+     "vote": "weighted",
+     "class_weights": {
+      "0": 0.0,
+      "1": 4.901623036846782
+     },
+     "margin": 1.0,
+     "n_generated": 949,
+     "n_retained": 5,
+     "candidates": [
+      {
+       "rank": 1,
+       "source_id": 1366,
+       "label": 1,
+       "box": {
+        "lo": [
+         -2.588,
+         3.7433,
+         -0.40215,
+         -1.2953
+        ],
+        "hi": [
+         -2.41,
+         3.8654,
+         -0.3336,
+         -1.2797
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.588,
+         -2.41
+        ],
+        "skewness": [
+         3.7433,
+         3.8654
+        ],
+        "curtosis": [
+         -0.40215,
+         -0.3336
+        ],
+        "entropy": [
+         -1.2953,
+         -1.2797
+        ]
+       },
+       "description": "variance \u2208 [-2.588, -2.41], skewness \u2208 [3.743, 3.865], curtosis \u2208 [-0.4022, -0.3336], entropy \u2208 [-1.295, -1.28]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 426,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.00234192037470726,
+       "lift": 2.24824355971897,
+       "locality": 0.9945431736037142,
+       "proximity": 0.9945431736037142,
+       "score": 0.9945431736037142,
+       "decision_score": 0.9945431736037142,
+       "supporter_ids": [
+        1366
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -2.41,
+         3.7433,
+         -0.40215,
+         -1.2953
+        ],
+        "hi": [
+         -2.41,
+         3.7433,
+         -0.40215,
+         -1.2953
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.012836322465727737,
+        "skewness": 0.0045688071334757776,
+        "curtosis": 0.002961980357166005,
+        "entropy": 0.0014601956287733269
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 2,
+       "source_id": 1122,
+       "label": 1,
+       "box": {
+        "lo": [
+         -2.588,
+         3.8468,
+         -0.63435,
+         -1.2797
+        ],
+        "hi": [
+         -2.0285,
+         3.8654,
+         -0.3336,
+         -1.175
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.588,
+         -2.0285
+        ],
+        "skewness": [
+         3.8468,
+         3.8654
+        ],
+        "curtosis": [
+         -0.63435,
+         -0.3336
+        ],
+        "entropy": [
+         -1.2797,
+         -1.175
+        ]
+       },
+       "description": "variance \u2208 [-2.588, -2.029], skewness \u2208 [3.847, 3.865], curtosis \u2208 [-0.6343, -0.3336], entropy \u2208 [-1.28, -1.175]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 426,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.00234192037470726,
+       "lift": 2.24824355971897,
+       "locality": 0.9840402137635793,
+       "proximity": 0.9840402137635793,
+       "score": 0.9840402137635793,
+       "decision_score": 0.9840402137635793,
+       "supporter_ids": [
+        1122
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -2.0285,
+         3.8468,
+         -0.63435,
+         -1.175
+        ],
+        "hi": [
+         -2.0285,
+         3.8468,
+         -0.63435,
+         -1.175
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.040347878761655444,
+        "skewness": 0.0006959853618562668,
+        "curtosis": 0.012995121698288488,
+        "entropy": 0.009800159123882626
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 3,
+       "source_id": 939,
+       "label": 1,
+       "box": {
+        "lo": [
+         -2.588,
+         3.8385,
+         -0.79544,
+         -1.2797
+        ],
+        "hi": [
+         -2.0529,
+         3.8654,
+         -0.3336,
+         -1.2138
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.588,
+         -2.0529
+        ],
+        "skewness": [
+         3.8385,
+         3.8654
+        ],
+        "curtosis": [
+         -0.79544,
+         -0.3336
+        ],
+        "entropy": [
+         -1.2797,
+         -1.2138
+        ]
+       },
+       "description": "variance \u2208 [-2.588, -2.053], skewness \u2208 [3.838, 3.865], curtosis \u2208 [-0.7954, -0.3336], entropy \u2208 [-1.28, -1.214]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 426,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.00234192037470726,
+       "lift": 2.24824355971897,
+       "locality": 0.9835702723789675,
+       "proximity": 0.9835702723789675,
+       "score": 0.9835702723789675,
+       "decision_score": 0.9835702723789675,
+       "supporter_ids": [
+        939
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -2.0529,
+         3.8385,
+         -0.79544,
+         -1.2138
+        ],
+        "hi": [
+         -2.0529,
+         3.8385,
+         -0.79544,
+         -1.2138
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.03858829298545457,
+        "skewness": 0.0010065594749426698,
+        "curtosis": 0.019955667515004345,
+        "entropy": 0.006168390508728421
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 4,
+       "source_id": 878,
+       "label": 1,
+       "box": {
+        "lo": [
+         -3.2854,
+         3.8654,
+         -0.45356,
+         -1.8228
+        ],
+        "hi": [
+         -2.588,
+         4.0372,
+         -0.3336,
+         -1.2797
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -3.2854,
+         -2.588
+        ],
+        "skewness": [
+         3.8654,
+         4.0372
+        ],
+        "curtosis": [
+         -0.45356,
+         -0.3336
+        ],
+        "entropy": [
+         -1.8228,
+         -1.2797
+        ]
+       },
+       "description": "variance \u2208 [-3.285, -2.588], skewness \u2208 [3.865, 4.037], curtosis \u2208 [-0.4536, -0.3336], entropy \u2208 [-1.823, -1.28]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 426,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.00234192037470726,
+       "lift": 2.24824355971897,
+       "locality": 0.9718150772736419,
+       "proximity": 0.9718150772736419,
+       "score": 0.9718150772736419,
+       "decision_score": 0.9718150772736419,
+       "supporter_ids": [
+        878
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -3.2854,
+         4.0372,
+         -0.45356,
+         -1.8228
+        ],
+        "hi": [
+         -3.2854,
+         4.0372,
+         -0.45356,
+         -1.8228
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.050292422964036666,
+        "skewness": 0.006428509955209981,
+        "curtosis": 0.00518335760241625,
+        "entropy": 0.05083540038376936
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 5,
+       "source_id": 996,
+       "label": 1,
+       "box": {
+        "lo": [
+         -2.588,
+         2.0838,
+         -0.46813,
+         -1.6767
+        ],
+        "hi": [
+         -2.3142,
+         3.8654,
+         -0.3336,
+         -1.2797
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.588,
+         -2.3142
+        ],
+        "skewness": [
+         2.0838,
+         3.8654
+        ],
+        "curtosis": [
+         -0.46813,
+         -0.3336
+        ],
+        "entropy": [
+         -1.6767,
+         -1.2797
+        ]
+       },
+       "description": "variance \u2208 [-2.588, -2.314], skewness \u2208 [2.084, 3.865], curtosis \u2208 [-0.4681, -0.3336], entropy \u2208 [-1.677, -1.28]",
+       "tp": 2,
+       "fp": 0,
+       "fn": 425,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.00468384074941452,
+       "lift": 2.24824355971897,
+       "locality": 0.9676542998268792,
+       "proximity": 0.9945431736037142,
+       "score": 0.9676542998268792,
+       "decision_score": 0.9676542998268792,
+       "supporter_ids": [
+        996,
+        1366
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -2.41,
+         2.0838,
+         -0.46813,
+         -1.6767
+        ],
+        "hi": [
+         -2.3142,
+         3.7433,
+         -0.40215,
+         -1.2953
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.019744860062450877,
+        "skewness": 0.06666492046683406,
+        "curtosis": 0.0058129134565943485,
+        "entropy": 0.03716010670660365
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      }
+     ],
+     "feature_ranges": {
+      "variance": [
+       -7.0421,
+       6.8248
+      ],
+      "skewness": [
+       -13.7731,
+       12.9516
+      ],
+      "curtosis": [
+       -5.2159,
+       17.9274
+      ],
+      "entropy": [
+       -8.5482,
+       2.1353
+      ]
+     },
+     "class_sizes": {
+      "0": 533,
+      "1": 427
+     },
+     "n_train": 960,
+     "min_support": 2
+    },
+    "graded_hypothesis": {
+     "query": {
+      "variance": -2.588,
+      "skewness": 3.8654,
+      "curtosis": -0.3336,
+      "entropy": -1.2797
+     },
+     "predicted": 0,
+     "abstained": false,
+     "reason": "",
+     "metric": "graded_hypothesis",
+     "strategy": "shared",
+     "k": 5,
+     "vote": "weighted",
+     "class_weights": {
+      "0": 4.76620042365193,
+      "1": 0.0
+     },
+     "margin": 1.0,
+     "n_generated": 949,
+     "n_retained": 5,
+     "candidates": [
+      {
+       "rank": 1,
+       "source_id": 701,
+       "label": 0,
+       "box": {
+        "lo": [
+         -2.588,
+         3.8654,
+         -4.3839,
+         -4.3379
+        ],
+        "hi": [
+         5.591,
+         10.4643,
+         -0.3336,
+         -1.2797
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.588,
+         5.591
+        ],
+        "skewness": [
+         3.8654,
+         10.4643
+        ],
+        "curtosis": [
+         -4.3839,
+         -0.3336
+        ],
+        "entropy": [
+         -4.3379,
+         -1.2797
+        ]
+       },
+       "description": "variance \u2208 [-2.588, 5.591], skewness \u2208 [3.865, 10.46], curtosis \u2208 [-4.384, -0.3336], entropy \u2208 [-4.338, -1.28]",
+       "tp": 76,
+       "fp": 0,
+       "fn": 457,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.1425891181988743,
+       "lift": 1.8011257035647281,
+       "locality": 0.6754981720406583,
+       "proximity": 0.9810501683817763,
+       "score": 0.9558950358591666,
+       "decision_score": 0.9558950358591666,
+       "supporter_ids": [
+        3,
+        5,
+        22,
+        23,
+        39,
+        42,
+        67,
+        69,
+        72,
+        76,
+        82,
+        92,
+        107,
+        108,
+        114,
+        131,
+        144,
+        163,
+        167,
+        169,
+        179,
+        195,
+        203,
+        207,
+        208,
+        212,
+        239,
+        244,
+        249,
+        271,
+        278,
+        296,
+        299,
+        302,
+        305,
+        321,
+        323,
+        354,
+        367,
+        370,
+        381,
+        390,
+        393,
+        395,
+        412,
+        422,
+        432,
+        433,
+        442,
+        453,
+        468,
+        470,
+        473,
+        521,
+        525,
+        526,
+        527,
+        531,
+        567,
+        576,
+        587,
+        588,
+        589,
+        595,
+        611,
+        617,
+        657,
+        662,
+        701,
+        713,
+        717,
+        722,
+        724,
+        730,
+        731,
+        756
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -1.8584,
+         4.4303,
+         -4.3839,
+         -4.3379
+        ],
+        "hi": [
+         5.591,
+         10.4643,
+         -0.37816,
+         -1.281
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.5898218058830741,
+        "skewness": 0.2469213873308213,
+        "curtosis": 0.175009614013559,
+        "entropy": 0.28625450460991253
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 2,
+       "source_id": 19,
+       "label": 0,
+       "box": {
+        "lo": [
+         -2.588,
+         3.8654,
+         -4.353,
+         -4.1013
+        ],
+        "hi": [
+         5.2423,
+         11.0272,
+         -0.3336,
+         -1.2797
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.588,
+         5.2423
+        ],
+        "skewness": [
+         3.8654,
+         11.0272
+        ],
+        "curtosis": [
+         -4.353,
+         -0.3336
+        ],
+        "entropy": [
+         -4.1013,
+         -1.2797
+        ]
+       },
+       "description": "variance \u2208 [-2.588, 5.242], skewness \u2208 [3.865, 11.03], curtosis \u2208 [-4.353, -0.3336], entropy \u2208 [-4.101, -1.28]",
+       "tp": 71,
+       "fp": 0,
+       "fn": 462,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.13320825515947468,
+       "lift": 1.8011257035647281,
+       "locality": 0.6823893619530256,
+       "proximity": 0.9810501683817763,
+       "score": 0.9541720815767961,
+       "decision_score": 0.9541720815767961,
+       "supporter_ids": [
+        3,
+        5,
+        19,
+        22,
+        23,
+        39,
+        42,
+        67,
+        69,
+        72,
+        76,
+        82,
+        92,
+        107,
+        108,
+        114,
+        131,
+        163,
+        167,
+        169,
+        179,
+        195,
+        207,
+        208,
+        212,
+        239,
+        244,
+        249,
+        278,
+        287,
+        296,
+        299,
+        302,
+        304,
+        305,
+        321,
+        323,
+        354,
+        367,
+        370,
+        390,
+        393,
+        395,
+        412,
+        432,
+        433,
+        442,
+        453,
+        468,
+        470,
+        473,
+        525,
+        526,
+        527,
+        531,
+        542,
+        567,
+        587,
+        588,
+        589,
+        595,
+        617,
+        655,
+        657,
+        662,
+        717,
+        722,
+        724,
+        730,
+        731,
+        756
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -1.8584,
+         4.4303,
+         -4.353,
+         -4.1013
+        ],
+        "hi": [
+         5.2423,
+         11.0272,
+         -0.37816,
+         -1.281
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.5646755944010557,
+        "skewness": 0.2679842991689336,
+        "curtosis": 0.17367445437772489,
+        "entropy": 0.2641082042401835
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 3,
+       "source_id": 572,
+       "label": 0,
+       "box": {
+        "lo": [
+         -2.588,
+         3.8654,
+         -4.413,
+         -4.0211
+        ],
+        "hi": [
+         5.504,
+         10.3671,
+         -0.3336,
+         -1.2797
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.588,
+         5.504
+        ],
+        "skewness": [
+         3.8654,
+         10.3671
+        ],
+        "curtosis": [
+         -4.413,
+         -0.3336
+        ],
+        "entropy": [
+         -4.0211,
+         -1.2797
+        ]
+       },
+       "description": "variance \u2208 [-2.588, 5.504], skewness \u2208 [3.865, 10.37], curtosis \u2208 [-4.413, -0.3336], entropy \u2208 [-4.021, -1.28]",
+       "tp": 67,
+       "fp": 0,
+       "fn": 466,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.12570356472795496,
+       "lift": 1.8011257035647281,
+       "locality": 0.6850748815098001,
+       "proximity": 0.9810501683817763,
+       "score": 0.9526139316170871,
+       "decision_score": 0.9526139316170871,
+       "supporter_ids": [
+        3,
+        5,
+        22,
+        23,
+        39,
+        42,
+        67,
+        69,
+        72,
+        76,
+        82,
+        92,
+        107,
+        108,
+        114,
+        131,
+        163,
+        167,
+        169,
+        179,
+        195,
+        207,
+        208,
+        212,
+        239,
+        244,
+        249,
+        271,
+        278,
+        296,
+        299,
+        302,
+        305,
+        321,
+        354,
+        367,
+        370,
+        381,
+        390,
+        393,
+        395,
+        412,
+        432,
+        433,
+        442,
+        453,
+        468,
+        470,
+        473,
+        525,
+        526,
+        527,
+        531,
+        567,
+        572,
+        587,
+        588,
+        589,
+        595,
+        617,
+        657,
+        662,
+        717,
+        722,
+        724,
+        730,
+        731
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -1.8584,
+         4.4303,
+         -4.413,
+         -4.0211
+        ],
+        "hi": [
+         5.504,
+         10.3671,
+         -0.37816,
+         -1.281
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.5835478729925216,
+        "skewness": 0.24328430253660474,
+        "curtosis": 0.1762669973599271,
+        "entropy": 0.25660130107174617
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 4,
+       "source_id": 416,
+       "label": 0,
+       "box": {
+        "lo": [
+         -2.588,
+         3.8654,
+         -4.0857,
+         -4.2539
+        ],
+        "hi": [
+         4.3483,
+         11.1079,
+         -0.3336,
+         -1.2797
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.588,
+         4.3483
+        ],
+        "skewness": [
+         3.8654,
+         11.1079
+        ],
+        "curtosis": [
+         -4.0857,
+         -0.3336
+        ],
+        "entropy": [
+         -4.2539,
+         -1.2797
+        ]
+       },
+       "description": "variance \u2208 [-2.588, 4.348], skewness \u2208 [3.865, 11.11], curtosis \u2208 [-4.086, -0.3336], entropy \u2208 [-4.254, -1.28]",
+       "tp": 68,
+       "fp": 0,
+       "fn": 465,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.1275797373358349,
+       "lift": 1.8011257035647281,
+       "locality": 0.6970684772159397,
+       "proximity": 0.9806266180471481,
+       "score": 0.9526087146743725,
+       "decision_score": 0.9526087146743725,
+       "supporter_ids": [
+        3,
+        22,
+        23,
+        39,
+        42,
+        67,
+        69,
+        76,
+        92,
+        107,
+        109,
+        114,
+        120,
+        144,
+        163,
+        167,
+        169,
+        179,
+        195,
+        207,
+        208,
+        212,
+        239,
+        244,
+        249,
+        278,
+        287,
+        296,
+        299,
+        302,
+        304,
+        305,
+        321,
+        323,
+        354,
+        367,
+        370,
+        390,
+        393,
+        395,
+        412,
+        416,
+        433,
+        442,
+        453,
+        470,
+        473,
+        512,
+        521,
+        525,
+        526,
+        527,
+        531,
+        542,
+        576,
+        587,
+        588,
+        589,
+        595,
+        617,
+        655,
+        657,
+        662,
+        713,
+        717,
+        730,
+        731,
+        756
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -1.8584,
+         4.4303,
+         -4.0857,
+         -4.2539
+        ],
+        "hi": [
+         4.3483,
+         11.1079,
+         -0.37816,
+         -1.2991
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.500205525387794,
+        "skewness": 0.2710039775937616,
+        "curtosis": 0.1621246753920141,
+        "entropy": 0.27839191276267145
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 5,
+       "source_id": 254,
+       "label": 0,
+       "box": {
+        "lo": [
+         -2.588,
+         3.8654,
+         -4.1388,
+         -5.0646
+        ],
+        "hi": [
+         4.0102,
+         10.6568,
+         -0.3336,
+         -1.2797
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.588,
+         4.0102
+        ],
+        "skewness": [
+         3.8654,
+         10.6568
+        ],
+        "curtosis": [
+         -4.1388,
+         -0.3336
+        ],
+        "entropy": [
+         -5.0646,
+         -1.2797
+        ]
+       },
+       "description": "variance \u2208 [-2.588, 4.01], skewness \u2208 [3.865, 10.66], curtosis \u2208 [-4.139, -0.3336], entropy \u2208 [-5.065, -1.28]",
+       "tp": 64,
+       "fp": 0,
+       "fn": 469,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.1200750469043152,
+       "lift": 1.8011257035647281,
+       "locality": 0.6878393634978544,
+       "proximity": 0.9806266180471481,
+       "score": 0.9509106599245073,
+       "decision_score": 0.9509106599245073,
+       "supporter_ids": [
+        3,
+        22,
+        23,
+        39,
+        42,
+        67,
+        69,
+        76,
+        107,
+        114,
+        144,
+        163,
+        167,
+        169,
+        179,
+        195,
+        207,
+        208,
+        212,
+        239,
+        244,
+        249,
+        254,
+        278,
+        287,
+        296,
+        299,
+        302,
+        304,
+        305,
+        306,
+        321,
+        323,
+        354,
+        367,
+        370,
+        383,
+        390,
+        393,
+        395,
+        412,
+        433,
+        442,
+        448,
+        453,
+        470,
+        473,
+        521,
+        525,
+        526,
+        527,
+        531,
+        552,
+        576,
+        587,
+        588,
+        589,
+        595,
+        617,
+        657,
+        662,
+        717,
+        730,
+        731
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -1.8584,
+         4.4303,
+         -4.1388,
+         -5.0646
+        ],
+        "hi": [
+         4.0102,
+         10.6568,
+         -0.37816,
+         -1.2991
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.4758237241200269,
+        "skewness": 0.2541244616403552,
+        "curtosis": 0.16441907593126304,
+        "entropy": 0.3542752843169374
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      }
+     ],
+     "feature_ranges": {
+      "variance": [
+       -7.0421,
+       6.8248
+      ],
+      "skewness": [
+       -13.7731,
+       12.9516
+      ],
+      "curtosis": [
+       -5.2159,
+       17.9274
+      ],
+      "entropy": [
+       -8.5482,
+       2.1353
+      ]
+     },
+     "class_sizes": {
+      "0": 533,
+      "1": 427
+     },
+     "n_train": 960,
+     "min_support": 2
+    }
+   },
+   "k_comparison": {
+    "qw_precision": [
+     {
+      "k": 1,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 0.9945431736037142
+      },
+      "retained_classes": [
+       1
+      ],
+      "retained_sources": [
+       1366
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 3,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 2.962153659746261
+      },
+      "retained_classes": [
+       1,
+       1,
+       1
+      ],
+      "retained_sources": [
+       1366,
+       1122,
+       939
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 5,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 4.901623036846782
+      },
+      "retained_classes": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "retained_sources": [
+       1366,
+       1122,
+       939,
+       878,
+       996
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 10,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 9.722215737884449
+      },
+      "retained_classes": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "retained_sources": [
+       1366,
+       1122,
+       939,
+       878,
+       996,
+       1300,
+       982,
+       1178,
+       860,
+       799
+      ],
+      "unanimous": true
+     }
+    ],
+    "graded_hypothesis": [
+     {
+      "k": 1,
+      "predicted": 0,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.9558950358591666,
+       "1": 0.0
+      },
+      "retained_classes": [
+       0
+      ],
+      "retained_sources": [
+       701
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 3,
+      "predicted": 0,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 2.86268104905305,
+       "1": 0.0
+      },
+      "retained_classes": [
+       0,
+       0,
+       0
+      ],
+      "retained_sources": [
+       701,
+       19,
+       572
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 5,
+      "predicted": 0,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 4.76620042365193,
+       "1": 0.0
+      },
+      "retained_classes": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "retained_sources": [
+       701,
+       19,
+       572,
+       416,
+       254
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 10,
+      "predicted": 0,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 9.509641167526752,
+       "1": 0.0
+      },
+      "retained_classes": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "retained_sources": [
+       701,
+       19,
+       572,
+       416,
+       254,
+       692,
+       434,
+       381,
+       153,
+       422
+      ],
+      "unanimous": true
+     }
+    ]
+   }
+  },
+  {
+   "id": 1061,
+   "rule": "disagreement",
+   "rule_text": "the object with the smallest margin whose retained candidates vote for both classes",
+   "fallback": "none under qw_precision; margin and winner weight are those of graded_hypothesis at k = 5",
+   "true": 1,
+   "margin": 0.20122758538315247,
+   "win_weight": 2.83262468196837,
+   "n_wrong": 4,
+   "explanations": {
+    "qw_precision": {
+     "query": {
+      "variance": -2.3147,
+      "skewness": 3.6668,
+      "curtosis": -0.6969,
+      "entropy": -1.2474
+     },
+     "predicted": 1,
+     "abstained": false,
+     "reason": "",
+     "metric": "qw_precision",
+     "strategy": "shared",
+     "k": 5,
+     "vote": "weighted",
+     "class_weights": {
+      "0": 0.0,
+      "1": 4.925203541539251
+     },
+     "margin": 1.0,
+     "n_generated": 949,
+     "n_retained": 5,
+     "candidates": [
+      {
+       "rank": 1,
+       "source_id": 1366,
+       "label": 1,
+       "box": {
+        "lo": [
+         -2.41,
+         3.6668,
+         -0.6969,
+         -1.2953
+        ],
+        "hi": [
+         -2.3147,
+         3.7433,
+         -0.40215,
+         -1.2474
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.41,
+         -2.3147
+        ],
+        "skewness": [
+         3.6668,
+         3.7433
+        ],
+        "curtosis": [
+         -0.6969,
+         -0.40215
+        ],
+        "entropy": [
+         -1.2953,
+         -1.2474
+        ]
+       },
+       "description": "variance \u2208 [-2.41, -2.315], skewness \u2208 [3.667, 3.743], curtosis \u2208 [-0.6969, -0.4022], entropy \u2208 [-1.295, -1.247]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 426,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.00234192037470726,
+       "lift": 2.24824355971897,
+       "locality": 0.9932613955625721,
+       "proximity": 0.9932613955625721,
+       "score": 0.9932613955625721,
+       "decision_score": 0.9932613955625721,
+       "supporter_ids": [
+        1366
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -2.41,
+         3.7433,
+         -0.40215,
+         -1.2953
+        ],
+        "hi": [
+         -2.41,
+         3.7433,
+         -0.40215,
+         -1.2953
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.006872480511145241,
+        "skewness": 0.0028625204398926925,
+        "curtosis": 0.012735867400068268,
+        "entropy": 0.004483549398605311
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 2,
+       "source_id": 939,
+       "label": 1,
+       "box": {
+        "lo": [
+         -2.3147,
+         3.6668,
+         -0.79544,
+         -1.2474
+        ],
+        "hi": [
+         -2.0529,
+         3.8385,
+         -0.6969,
+         -1.2138
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.3147,
+         -2.0529
+        ],
+        "skewness": [
+         3.6668,
+         3.8385
+        ],
+        "curtosis": [
+         -0.79544,
+         -0.6969
+        ],
+        "entropy": [
+         -1.2474,
+         -1.2138
+        ]
+       },
+       "description": "variance \u2208 [-2.315, -2.053], skewness \u2208 [3.667, 3.838], curtosis \u2208 [-0.7954, -0.6969], entropy \u2208 [-1.247, -1.214]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 426,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.00234192037470726,
+       "lift": 2.24824355971897,
+       "locality": 0.9918232213490815,
+       "proximity": 0.9918232213490815,
+       "score": 0.9918232213490815,
+       "decision_score": 0.9918232213490815,
+       "supporter_ids": [
+        939
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -2.0529,
+         3.8385,
+         -0.79544,
+         -1.2138
+        ],
+        "hi": [
+         -2.0529,
+         3.8385,
+         -0.79544,
+         -1.2138
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.01887949000858159,
+        "skewness": 0.0064247680984258,
+        "curtosis": 0.00425781975777007,
+        "entropy": 0.0031450367388964366
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 3,
+       "source_id": 1122,
+       "label": 1,
+       "box": {
+        "lo": [
+         -2.3147,
+         3.6668,
+         -0.6969,
+         -1.2474
+        ],
+        "hi": [
+         -2.0285,
+         3.8468,
+         -0.63435,
+         -1.175
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.3147,
+         -2.0285
+        ],
+        "skewness": [
+         3.6668,
+         3.8468
+        ],
+        "curtosis": [
+         -0.6969,
+         -0.63435
+        ],
+        "entropy": [
+         -1.2474,
+         -1.175
+        ]
+       },
+       "description": "variance \u2208 [-2.315, -2.029], skewness \u2208 [3.667, 3.847], curtosis \u2208 [-0.6969, -0.6343], entropy \u2208 [-1.247, -1.175]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 426,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.00234192037470726,
+       "lift": 2.24824355971897,
+       "locality": 0.9907865126476773,
+       "proximity": 0.9907865126476773,
+       "score": 0.9907865126476773,
+       "decision_score": 0.9907865126476773,
+       "supporter_ids": [
+        1122
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -2.0285,
+         3.8468,
+         -0.63435,
+         -1.175
+        ],
+        "hi": [
+         -2.0285,
+         3.8468,
+         -0.63435,
+         -1.175
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.020639075784782468,
+        "skewness": 0.006735342211512203,
+        "curtosis": 0.0027027260589457852,
+        "entropy": 0.0067768053540506416
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 4,
+       "source_id": 1300,
+       "label": 1,
+       "box": {
+        "lo": [
+         -2.3277,
+         1.4381,
+         -0.82114,
+         -1.2862
+        ],
+        "hi": [
+         -2.3147,
+         3.6668,
+         -0.6969,
+         -1.2474
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.3277,
+         -2.3147
+        ],
+        "skewness": [
+         1.4381,
+         3.6668
+        ],
+        "curtosis": [
+         -0.82114,
+         -0.6969
+        ],
+        "entropy": [
+         -1.2862,
+         -1.2474
+        ]
+       },
+       "description": "variance \u2208 [-2.328, -2.315], skewness \u2208 [1.438, 3.667], curtosis \u2208 [-0.8211, -0.6969], entropy \u2208 [-1.286, -1.247]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 426,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.00234192037470726,
+       "lift": 2.24824355971897,
+       "locality": 0.9766669231689501,
+       "proximity": 0.9766669231689501,
+       "score": 0.9766669231689501,
+       "decision_score": 0.9766669231689501,
+       "supporter_ids": [
+        1300
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -2.3277,
+         1.4381,
+         -0.82114,
+         -1.2862
+        ],
+        "hi": [
+         -2.3277,
+         1.4381,
+         -0.82114,
+         -1.2862
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.0009374842250250526,
+        "skewness": 0.08339476214887351,
+        "curtosis": 0.005368292335146674,
+        "entropy": 0.003631768615154205
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 5,
+       "source_id": 996,
+       "label": 1,
+       "box": {
+        "lo": [
+         -2.3147,
+         2.0838,
+         -0.6969,
+         -1.6767
+        ],
+        "hi": [
+         -2.3142,
+         3.6668,
+         -0.46813,
+         -1.2474
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.3147,
+         -2.3142
+        ],
+        "skewness": [
+         2.0838,
+         3.6668
+        ],
+        "curtosis": [
+         -0.6969,
+         -0.46813
+        ],
+        "entropy": [
+         -1.6767,
+         -1.2474
+        ]
+       },
+       "description": "variance \u2208 [-2.315, -2.314], skewness \u2208 [2.084, 3.667], curtosis \u2208 [-0.6969, -0.4681], entropy \u2208 [-1.677, -1.247]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 426,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.00234192037470726,
+       "lift": 2.24824355971897,
+       "locality": 0.9726654888109703,
+       "proximity": 0.9726654888109703,
+       "score": 0.9726654888109703,
+       "decision_score": 0.9726654888109703,
+       "supporter_ids": [
+        996
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -2.3142,
+         2.0838,
+         -0.46813,
+         -1.6767
+        ],
+        "hi": [
+         -2.3142,
+         2.0838,
+         -0.46813,
+         -1.6767
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 3.605708557789895e-05,
+        "skewness": 0.05923359289346559,
+        "curtosis": 0.009884934300639924,
+        "entropy": 0.04018346047643563
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      }
+     ],
+     "feature_ranges": {
+      "variance": [
+       -7.0421,
+       6.8248
+      ],
+      "skewness": [
+       -13.7731,
+       12.9516
+      ],
+      "curtosis": [
+       -5.2159,
+       17.9274
+      ],
+      "entropy": [
+       -8.5482,
+       2.1353
+      ]
+     },
+     "class_sizes": {
+      "0": 533,
+      "1": 427
+     },
+     "n_train": 960,
+     "min_support": 2
+    },
+    "graded_hypothesis": {
+     "query": {
+      "variance": -2.3147,
+      "skewness": 3.6668,
+      "curtosis": -0.6969,
+      "entropy": -1.2474
+     },
+     "predicted": 0,
+     "abstained": false,
+     "reason": "",
+     "metric": "graded_hypothesis",
+     "strategy": "shared",
+     "k": 5,
+     "vote": "weighted",
+     "class_weights": {
+      "0": 2.83262468196837,
+      "1": 1.8835918226078436
+     },
+     "margin": 0.20122758538315247,
+     "n_generated": 949,
+     "n_retained": 5,
+     "candidates": [
+      {
+       "rank": 1,
+       "source_id": 692,
+       "label": 0,
+       "box": {
+        "lo": [
+         -2.3147,
+         3.6668,
+         -3.9272,
+         -4.3444
+        ],
+        "hi": [
+         3.9771,
+         11.1513,
+         -0.6969,
+         -1.2474
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.3147,
+         3.9771
+        ],
+        "skewness": [
+         3.6668,
+         11.1513
+        ],
+        "curtosis": [
+         -3.9272,
+         -0.6969
+        ],
+        "entropy": [
+         -4.3444,
+         -1.2474
+        ]
+       },
+       "description": "variance \u2208 [-2.315, 3.977], skewness \u2208 [3.667, 11.15], curtosis \u2208 [-3.927, -0.6969], entropy \u2208 [-4.344, -1.247]",
+       "tp": 57,
+       "fp": 0,
+       "fn": 476,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.10694183864915573,
+       "lift": 1.8011257035647281,
+       "locality": 0.7091870801071946,
+       "proximity": 0.9824773795332431,
+       "score": 0.9491730615829637,
+       "decision_score": 0.9491730615829637,
+       "supporter_ids": [
+        22,
+        23,
+        39,
+        67,
+        69,
+        76,
+        107,
+        109,
+        114,
+        120,
+        144,
+        163,
+        167,
+        169,
+        179,
+        195,
+        207,
+        212,
+        239,
+        244,
+        249,
+        278,
+        287,
+        296,
+        299,
+        302,
+        304,
+        305,
+        321,
+        370,
+        375,
+        390,
+        393,
+        395,
+        412,
+        433,
+        442,
+        448,
+        470,
+        473,
+        512,
+        521,
+        525,
+        526,
+        531,
+        542,
+        576,
+        587,
+        588,
+        589,
+        595,
+        617,
+        655,
+        657,
+        662,
+        692,
+        730
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -1.8584,
+         4.4303,
+         -3.9272,
+         -4.3444
+        ],
+        "hi": [
+         3.9771,
+         11.1513,
+         -0.7843,
+         -1.2991
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.4537279420778978,
+        "skewness": 0.28005927101146133,
+        "curtosis": 0.1395781932567957,
+        "entropy": 0.28988627322506677
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 2,
+       "source_id": 713,
+       "label": 0,
+       "box": {
+        "lo": [
+         -2.3147,
+         3.6668,
+         -3.9323,
+         -4.1827
+        ],
+        "hi": [
+         4.0962,
+         10.1891,
+         -0.6969,
+         -1.2474
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.3147,
+         4.0962
+        ],
+        "skewness": [
+         3.6668,
+         10.1891
+        ],
+        "curtosis": [
+         -3.9323,
+         -0.6969
+        ],
+        "entropy": [
+         -4.1827,
+         -1.2474
+        ]
+       },
+       "description": "variance \u2208 [-2.315, 4.096], skewness \u2208 [3.667, 10.19], curtosis \u2208 [-3.932, -0.6969], entropy \u2208 [-4.183, -1.247]",
+       "tp": 47,
+       "fp": 0,
+       "fn": 486,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.08818011257035648,
+       "lift": 1.8011257035647281,
+       "locality": 0.7197696979434737,
+       "proximity": 0.9824773795332431,
+       "score": 0.942376262001274,
+       "decision_score": 0.942376262001274,
+       "supporter_ids": [
+        22,
+        23,
+        39,
+        67,
+        69,
+        76,
+        107,
+        114,
+        163,
+        167,
+        169,
+        179,
+        195,
+        207,
+        212,
+        239,
+        244,
+        249,
+        278,
+        296,
+        299,
+        302,
+        305,
+        321,
+        323,
+        370,
+        390,
+        393,
+        395,
+        412,
+        433,
+        442,
+        470,
+        473,
+        521,
+        525,
+        526,
+        576,
+        587,
+        588,
+        589,
+        595,
+        617,
+        657,
+        662,
+        713,
+        730
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -1.8584,
+         4.4303,
+         -3.9323,
+         -4.1827
+        ],
+        "hi": [
+         4.0962,
+         10.1891,
+         -0.7843,
+         -1.2991
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.4623167398625504,
+        "skewness": 0.24405512503414445,
+        "curtosis": 0.1397985594102829,
+        "entropy": 0.27475078391912766
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 3,
+       "source_id": 1078,
+       "label": 1,
+       "box": {
+        "lo": [
+         -2.3147,
+         -5.554,
+         -0.6969,
+         -1.2474
+        ],
+        "hi": [
+         -0.37013,
+         3.6668,
+         4.7749,
+         1.547
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.3147,
+         -0.37013
+        ],
+        "skewness": [
+         -5.554,
+         3.6668
+        ],
+        "curtosis": [
+         -0.6969,
+         4.7749
+        ],
+        "entropy": [
+         -1.2474,
+         1.547
+        ]
+       },
+       "description": "variance \u2208 [-2.315, -0.3701], skewness \u2208 [-5.554, 3.667], curtosis \u2208 [-0.6969, 4.775], entropy \u2208 [-1.247, 1.547]",
+       "tp": 56,
+       "fp": 0,
+       "fn": 371,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.13114754098360656,
+       "lift": 2.24824355971897,
+       "locality": 0.7541865788888582,
+       "proximity": 0.9759201297892479,
+       "score": 0.9422677115206533,
+       "decision_score": 0.9422677115206533,
+       "supporter_ids": [
+        774,
+        778,
+        785,
+        788,
+        824,
+        835,
+        843,
+        846,
+        849,
+        875,
+        900,
+        916,
+        922,
+        930,
+        935,
+        936,
+        957,
+        961,
+        968,
+        983,
+        995,
+        1011,
+        1017,
+        1022,
+        1029,
+        1044,
+        1056,
+        1057,
+        1058,
+        1078,
+        1090,
+        1105,
+        1117,
+        1118,
+        1119,
+        1129,
+        1136,
+        1140,
+        1144,
+        1151,
+        1167,
+        1180,
+        1190,
+        1197,
+        1205,
+        1209,
+        1228,
+        1241,
+        1251,
+        1262,
+        1266,
+        1276,
+        1289,
+        1334,
+        1341,
+        1349
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -2.3142,
+         -5.554,
+         -0.55552,
+         -1.122
+        ],
+        "hi": [
+         -0.37013,
+         1.5706,
+         4.7749,
+         1.547
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.1402310538043831,
+        "skewness": 0.34502913035506483,
+        "curtosis": 0.23643127816689927,
+        "entropy": 0.2615622221182197
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 4,
+       "source_id": 1337,
+       "label": 1,
+       "box": {
+        "lo": [
+         -2.3147,
+         -4.5152,
+         -0.6969,
+         -1.2474
+        ],
+        "hi": [
+         0.2346,
+         3.6668,
+         2.1195,
+         1.4448
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.3147,
+         0.2346
+        ],
+        "skewness": [
+         -4.5152,
+         3.6668
+        ],
+        "curtosis": [
+         -0.6969,
+         2.1195
+        ],
+        "entropy": [
+         -1.2474,
+         1.4448
+        ]
+       },
+       "description": "variance \u2208 [-2.315, 0.2346], skewness \u2208 [-4.515, 3.667], curtosis \u2208 [-0.6969, 2.119], entropy \u2208 [-1.247, 1.445]",
+       "tp": 53,
+       "fp": 0,
+       "fn": 374,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.12412177985948478,
+       "lift": 2.24824355971897,
+       "locality": 0.7840776462757169,
+       "proximity": 0.9768457756565184,
+       "score": 0.9413241110871905,
+       "decision_score": 0.9413241110871905,
+       "supporter_ids": [
+        774,
+        782,
+        785,
+        788,
+        824,
+        835,
+        843,
+        846,
+        849,
+        885,
+        892,
+        896,
+        922,
+        930,
+        935,
+        940,
+        946,
+        957,
+        965,
+        968,
+        971,
+        983,
+        995,
+        1007,
+        1011,
+        1032,
+        1044,
+        1056,
+        1057,
+        1062,
+        1105,
+        1117,
+        1118,
+        1129,
+        1136,
+        1140,
+        1151,
+        1154,
+        1167,
+        1190,
+        1197,
+        1205,
+        1209,
+        1228,
+        1251,
+        1262,
+        1266,
+        1289,
+        1331,
+        1334,
+        1337,
+        1349,
+        1350
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -2.3142,
+         -4.5152,
+         -0.64121,
+         -1.122
+        ],
+        "hi": [
+         0.2346,
+         1.5706,
+         2.1195,
+         1.4448
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.18384065652741421,
+        "skewness": 0.3061587220810711,
+        "curtosis": 0.1216939675845709,
+        "entropy": 0.2519960687040764
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 5,
+       "source_id": 271,
+       "label": 0,
+       "box": {
+        "lo": [
+         -2.3147,
+         3.6668,
+         -3.8081,
+         -3.3642
+        ],
+        "hi": [
+         5.3915,
+         9.9946,
+         -0.6969,
+         -1.2474
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -2.3147,
+         5.3915
+        ],
+        "skewness": [
+         3.6668,
+         9.9946
+        ],
+        "curtosis": [
+         -3.8081,
+         -0.6969
+        ],
+        "entropy": [
+         -3.3642,
+         -1.2474
+        ]
+       },
+       "description": "variance \u2208 [-2.315, 5.391], skewness \u2208 [3.667, 9.995], curtosis \u2208 [-3.808, -0.6969], entropy \u2208 [-3.364, -1.247]",
+       "tp": 45,
+       "fp": 0,
+       "fn": 488,
+       "tn": 427,
+       "precision": 1.0,
+       "support": 0.08442776735459662,
+       "lift": 1.8011257035647281,
+       "locality": 0.7187318126657123,
+       "proximity": 0.9829009298678713,
+       "score": 0.9410753583841321,
+       "decision_score": 0.9410753583841321,
+       "supporter_ids": [
+        23,
+        67,
+        69,
+        76,
+        82,
+        92,
+        107,
+        114,
+        131,
+        163,
+        167,
+        169,
+        179,
+        195,
+        207,
+        212,
+        239,
+        244,
+        249,
+        271,
+        278,
+        296,
+        299,
+        302,
+        305,
+        370,
+        390,
+        395,
+        432,
+        433,
+        468,
+        470,
+        473,
+        525,
+        526,
+        567,
+        587,
+        588,
+        589,
+        595,
+        617,
+        657,
+        662,
+        722,
+        724
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -1.8584,
+         4.4303,
+         -3.8081,
+         -3.3642
+        ],
+        "hi": [
+         5.3915,
+         9.9946,
+         -0.7843,
+         -1.281
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.5557262257606242,
+        "skewness": 0.23677721358892712,
+        "curtosis": 0.13443199543712436,
+        "entropy": 0.198137314550475
+       },
+       "accepted": true,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": null
+      }
+     ],
+     "feature_ranges": {
+      "variance": [
+       -7.0421,
+       6.8248
+      ],
+      "skewness": [
+       -13.7731,
+       12.9516
+      ],
+      "curtosis": [
+       -5.2159,
+       17.9274
+      ],
+      "entropy": [
+       -8.5482,
+       2.1353
+      ]
+     },
+     "class_sizes": {
+      "0": 533,
+      "1": 427
+     },
+     "n_train": 960,
+     "min_support": 2
+    }
+   },
+   "k_comparison": {
+    "qw_precision": [
+     {
+      "k": 1,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 0.9932613955625721
+      },
+      "retained_classes": [
+       1
+      ],
+      "retained_sources": [
+       1366
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 3,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 2.975871129559331
+      },
+      "retained_classes": [
+       1,
+       1,
+       1
+      ],
+      "retained_sources": [
+       1366,
+       939,
+       1122
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 5,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 4.925203541539251
+      },
+      "retained_classes": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "retained_sources": [
+       1366,
+       939,
+       1122,
+       1300,
+       996
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 10,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 9.747062660581367
+      },
+      "retained_classes": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "retained_sources": [
+       1366,
+       939,
+       1122,
+       1300,
+       996,
+       1178,
+       878,
+       1118,
+       1082,
+       995
+      ],
+      "unanimous": true
+     }
+    ],
+    "graded_hypothesis": [
+     {
+      "k": 1,
+      "predicted": 0,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.9491730615829637,
+       "1": 0.0
+      },
+      "retained_classes": [
+       0
+      ],
+      "retained_sources": [
+       692
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 3,
+      "predicted": 0,
+      "margin": 0.33498338117930987,
+      "class_weights": {
+       "0": 1.8915493235842376,
+       "1": 0.9422677115206533
+      },
+      "retained_classes": [
+       0,
+       0,
+       1
+      ],
+      "retained_sources": [
+       692,
+       713,
+       1078
+      ],
+      "unanimous": false
+     },
+     {
+      "k": 5,
+      "predicted": 0,
+      "margin": 0.20122758538315247,
+      "class_weights": {
+       "0": 2.83262468196837,
+       "1": 1.8835918226078436
+      },
+      "retained_classes": [
+       0,
+       0,
+       1,
+       1,
+       0
+      ],
+      "retained_sources": [
+       692,
+       713,
+       1078,
+       1337,
+       271
+      ],
+      "unanimous": false
+     },
+     {
+      "k": 10,
+      "predicted": 0,
+      "margin": 0.5996293189647472,
+      "class_weights": {
+       "0": 7.525647723791503,
+       "1": 1.8835918226078436
+      },
+      "retained_classes": [
+       0,
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "retained_sources": [
+       692,
+       713,
+       1078,
+       1337,
+       271,
+       72,
+       756,
+       203,
+       323,
+       144
+      ],
+      "unanimous": false
+     }
+    ]
+   }
+  },
+  {
+   "id": 1121,
+   "rule": "opposers",
+   "rule_text": "the object whose retained candidates have the most opposers under graded_hypothesis at k = 5",
+   "fallback": "15 opposers in the retained candidates; margin and winner weight are those of graded_hypothesis at k = 5",
+   "true": 1,
+   "margin": 1.0,
+   "win_weight": 4.6651293894251,
+   "n_wrong": 0,
+   "explanations": {
+    "qw_precision": {
+     "query": {
+      "variance": -4.6765,
+      "skewness": -5.6636,
+      "curtosis": 10.969,
+      "entropy": -0.33449
+     },
+     "predicted": 1,
+     "abstained": false,
+     "reason": "",
+     "metric": "qw_precision",
+     "strategy": "shared",
+     "k": 5,
+     "vote": "weighted",
+     "class_weights": {
+      "0": 0.0,
+      "1": 4.932027150328558
+     },
+     "margin": 1.0,
+     "n_generated": 949,
+     "n_retained": 5,
+     "candidates": [
+      {
+       "rank": 1,
+       "source_id": 938,
+       "label": 1,
+       "box": {
+        "lo": [
+         -4.6765,
+         -5.6636,
+         10.939,
+         -0.4082
+        ],
+        "hi": [
+         -4.3773,
+         -5.5167,
+         10.969,
+         -0.33449
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -4.6765,
+         -4.3773
+        ],
+        "skewness": [
+         -5.6636,
+         -5.5167
+        ],
+        "curtosis": [
+         10.939,
+         10.969
+        ],
+        "entropy": [
+         -0.4082,
+         -0.33449
+        ]
+       },
+       "description": "variance \u2208 [-4.676, -4.377], skewness \u2208 [-5.664, -5.517], curtosis \u2208 [10.94, 10.97], entropy \u2208 [-0.4082, -0.3345]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 426,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.00234192037470726,
+       "lift": 2.24824355971897,
+       "locality": 0.9911827391342967,
+       "proximity": 0.9911827391342967,
+       "score": 0.9911827391342967,
+       "decision_score": 0.9911827391342967,
+       "supporter_ids": [
+        938
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -4.3773,
+         -5.5167,
+         10.939,
+         -0.4082
+        ],
+        "hi": [
+         -4.3773,
+         -5.5167,
+         10.939,
+         -0.4082
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.02157656000980752,
+        "skewness": 0.005496787615950772,
+        "curtosis": 0.0012962714911010685,
+        "entropy": 0.006899424345954042
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 2,
+       "source_id": 1365,
+       "label": 1,
+       "box": {
+        "lo": [
+         -4.6765,
+         -5.8126,
+         10.8867,
+         -0.52846
+        ],
+        "hi": [
+         -4.5046,
+         -5.6636,
+         10.969,
+         -0.33449
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -4.6765,
+         -4.5046
+        ],
+        "skewness": [
+         -5.8126,
+         -5.6636
+        ],
+        "curtosis": [
+         10.8867,
+         10.969
+        ],
+        "entropy": [
+         -0.52846,
+         -0.33449
+        ]
+       },
+       "description": "variance \u2208 [-4.676, -4.505], skewness \u2208 [-5.813, -5.664], curtosis \u2208 [10.89, 10.97], entropy \u2208 [-0.5285, -0.3345]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 426,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.00234192037470726,
+       "lift": 2.24824355971897,
+       "locality": 0.9900790168930156,
+       "proximity": 0.9900790168930156,
+       "score": 0.9900790168930156,
+       "decision_score": 0.9900790168930156,
+       "supporter_ids": [
+        1365
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -4.5046,
+         -5.8126,
+         10.8867,
+         -0.52846
+        ],
+        "hi": [
+         -4.5046,
+         -5.8126,
+         10.8867,
+         -0.52846
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.012396426021677516,
+        "skewness": 0.00557536660841843,
+        "curtosis": 0.003556104790587342,
+        "entropy": 0.01815603500725418
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 3,
+       "source_id": 1182,
+       "label": 1,
+       "box": {
+        "lo": [
+         -5.0477,
+         -5.8023,
+         10.969,
+         -0.3901
+        ],
+        "hi": [
+         -4.6765,
+         -5.6636,
+         11.244,
+         -0.33449
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -5.0477,
+         -4.6765
+        ],
+        "skewness": [
+         -5.8023,
+         -5.6636
+        ],
+        "curtosis": [
+         10.969,
+         11.244
+        ],
+        "entropy": [
+         -0.3901,
+         -0.33449
+        ]
+       },
+       "description": "variance \u2208 [-5.048, -4.676], skewness \u2208 [-5.802, -5.664], curtosis \u2208 [10.97, 11.24], entropy \u2208 [-0.3901, -0.3345]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 426,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.00234192037470726,
+       "lift": 2.24824355971897,
+       "locality": 0.987738388157865,
+       "proximity": 0.987738388157865,
+       "score": 0.987738388157865,
+       "decision_score": 0.987738388157865,
+       "supporter_ids": [
+        1182
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -5.0477,
+         -5.8023,
+         11.244,
+         -0.3901
+        ],
+        "hi": [
+         -5.0477,
+         -5.8023,
+         11.244,
+         -0.3901
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.026768780333023243,
+        "skewness": 0.005189955359648567,
+        "curtosis": 0.01188248866842673,
+        "entropy": 0.005205223007441382
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 4,
+       "source_id": 816,
+       "label": 1,
+       "box": {
+        "lo": [
+         -4.8554,
+         -5.9037,
+         10.969,
+         -0.82199
+        ],
+        "hi": [
+         -4.6765,
+         -5.6636,
+         10.9818,
+         -0.33449
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -4.8554,
+         -4.6765
+        ],
+        "skewness": [
+         -5.9037,
+         -5.6636
+        ],
+        "curtosis": [
+         10.969,
+         10.9818
+        ],
+        "entropy": [
+         -0.82199,
+         -0.33449
+        ]
+       },
+       "description": "variance \u2208 [-4.855, -4.676], skewness \u2208 [-5.904, -5.664], curtosis \u2208 [10.97, 10.98], entropy \u2208 [-0.822, -0.3345]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 426,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.00234192037470726,
+       "lift": 2.24824355971897,
+       "locality": 0.9829825968515153,
+       "proximity": 0.9829825968515153,
+       "score": 0.9829825968515153,
+       "decision_score": 0.9829825968515153,
+       "supporter_ids": [
+        816
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -4.8554,
+         -5.9037,
+         10.9818,
+         -0.82199
+        ],
+        "hi": [
+         -4.8554,
+         -5.9037,
+         10.9818,
+         -0.82199
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.012901225219767973,
+        "skewness": 0.008984198138800435,
+        "curtosis": 0.0005530758362031502,
+        "entropy": 0.045631113399166943
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      },
+      {
+       "rank": 5,
+       "source_id": 1060,
+       "label": 1,
+       "box": {
+        "lo": [
+         -4.8426,
+         -5.6636,
+         10.4052,
+         -0.53104
+        ],
+        "hi": [
+         -4.6765,
+         -4.9932,
+         10.969,
+         -0.33449
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -4.8426,
+         -4.6765
+        ],
+        "skewness": [
+         -5.6636,
+         -4.9932
+        ],
+        "curtosis": [
+         10.4052,
+         10.969
+        ],
+        "entropy": [
+         -0.53104,
+         -0.33449
+        ]
+       },
+       "description": "variance \u2208 [-4.843, -4.676], skewness \u2208 [-5.664, -4.993], curtosis \u2208 [10.41, 10.97], entropy \u2208 [-0.531, -0.3345]",
+       "tp": 1,
+       "fp": 0,
+       "fn": 426,
+       "tn": 533,
+       "precision": 1.0,
+       "support": 0.00234192037470726,
+       "lift": 2.24824355971897,
+       "locality": 0.9800444092918655,
+       "proximity": 0.9800444092918655,
+       "score": 0.9800444092918655,
+       "decision_score": 0.9800444092918655,
+       "supporter_ids": [
+        1060
+       ],
+       "opposer_ids": [],
+       "closure": {
+        "lo": [
+         -4.8426,
+         -4.9932,
+         10.4052,
+         -0.53104
+        ],
+        "hi": [
+         -4.8426,
+         -4.9932,
+         10.4052,
+         -0.53104
+        ]
+       },
+       "unfalsified": true,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.011978163828974042,
+        "skewness": 0.025085407881098757,
+        "curtosis": 0.02436126222275988,
+        "entropy": 0.01839752889970515
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": true,
+       "closure_contains_query": false,
+       "contrast": null
+      }
+     ],
+     "feature_ranges": {
+      "variance": [
+       -7.0421,
+       6.8248
+      ],
+      "skewness": [
+       -13.7731,
+       12.9516
+      ],
+      "curtosis": [
+       -5.2159,
+       17.9274
+      ],
+      "entropy": [
+       -8.5482,
+       2.1353
+      ]
+     },
+     "class_sizes": {
+      "0": 533,
+      "1": 427
+     },
+     "n_train": 960,
+     "min_support": 2
+    },
+    "graded_hypothesis": {
+     "query": {
+      "variance": -4.6765,
+      "skewness": -5.6636,
+      "curtosis": 10.969,
+      "entropy": -0.33449
+     },
+     "predicted": 1,
+     "abstained": false,
+     "reason": "",
+     "metric": "graded_hypothesis",
+     "strategy": "shared",
+     "k": 5,
+     "vote": "weighted",
+     "class_weights": {
+      "0": 0.0,
+      "1": 4.6651293894251
+     },
+     "margin": 1.0,
+     "n_generated": 949,
+     "n_retained": 5,
+     "candidates": [
+      {
+       "rank": 1,
+       "source_id": 1224,
+       "label": 1,
+       "box": {
+        "lo": [
+         -4.6765,
+         -5.6636,
+         -5.1508,
+         -6.3913
+        ],
+        "hi": [
+         0.26877,
+         4.987,
+         10.969,
+         -0.33449
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -4.6765,
+         0.26877
+        ],
+        "skewness": [
+         -5.6636,
+         4.987
+        ],
+        "curtosis": [
+         -5.1508,
+         10.969
+        ],
+        "entropy": [
+         -6.3913,
+         -0.33449
+        ]
+       },
+       "description": "variance \u2208 [-4.676, 0.2688], skewness \u2208 [-5.664, 4.987], curtosis \u2208 [-5.151, 10.97], entropy \u2208 [-6.391, -0.3345]",
+       "tp": 129,
+       "fp": 3,
+       "fn": 298,
+       "tn": 530,
+       "precision": 0.9772727272727273,
+       "support": 0.30210772833723654,
+       "lift": 2.1971471151799022,
+       "locality": 0.4953483164056123,
+       "proximity": 0.9924536241438909,
+       "score": 0.9376214715736494,
+       "decision_score": 0.9376214715736494,
+       "supporter_ids": [
+        762,
+        775,
+        777,
+        784,
+        799,
+        805,
+        810,
+        811,
+        813,
+        818,
+        829,
+        838,
+        845,
+        860,
+        863,
+        865,
+        866,
+        871,
+        878,
+        884,
+        890,
+        891,
+        897,
+        921,
+        926,
+        929,
+        931,
+        932,
+        933,
+        935,
+        938,
+        939,
+        951,
+        952,
+        958,
+        960,
+        968,
+        982,
+        988,
+        993,
+        995,
+        996,
+        1001,
+        1006,
+        1012,
+        1013,
+        1019,
+        1021,
+        1027,
+        1028,
+        1048,
+        1049,
+        1054,
+        1055,
+        1056,
+        1057,
+        1067,
+        1074,
+        1080,
+        1082,
+        1089,
+        1104,
+        1109,
+        1110,
+        1112,
+        1114,
+        1115,
+        1116,
+        1117,
+        1118,
+        1122,
+        1128,
+        1134,
+        1136,
+        1141,
+        1143,
+        1150,
+        1151,
+        1158,
+        1165,
+        1170,
+        1175,
+        1176,
+        1177,
+        1178,
+        1179,
+        1183,
+        1184,
+        1189,
+        1195,
+        1197,
+        1212,
+        1219,
+        1224,
+        1226,
+        1229,
+        1232,
+        1236,
+        1237,
+        1240,
+        1244,
+        1245,
+        1250,
+        1251,
+        1256,
+        1257,
+        1263,
+        1265,
+        1271,
+        1273,
+        1280,
+        1290,
+        1292,
+        1293,
+        1297,
+        1298,
+        1300,
+        1301,
+        1306,
+        1317,
+        1318,
+        1326,
+        1333,
+        1353,
+        1356,
+        1360,
+        1361,
+        1362,
+        1366
+       ],
+       "opposer_ids": [
+        374,
+        593,
+        729
+       ],
+       "closure": {
+        "lo": [
+         -4.3773,
+         -5.5167,
+         -5.1508,
+         -6.3913
+        ],
+        "hi": [
+         0.26877,
+         4.987,
+         10.939,
+         -0.35389
+        ]
+       },
+       "unfalsified": false,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.3566240471915136,
+        "skewness": 0.3985301986551767,
+        "curtosis": 0.6965212394083816,
+        "entropy": 0.5669312491224787
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": {
+        "feature": "curtosis",
+        "supporter_mean": -1.185980759689923,
+        "opposer_mean": 6.621366666666667,
+        "relative_gap": 0.3373480629969188
+       }
+      },
+      {
+       "rank": 2,
+       "source_id": 1041,
+       "label": 1,
+       "box": {
+        "lo": [
+         -4.6765,
+         -5.6636,
+         -4.9194,
+         -5.8198
+        ],
+        "hi": [
+         0.27331,
+         4.8773,
+         10.969,
+         -0.33449
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -4.6765,
+         0.27331
+        ],
+        "skewness": [
+         -5.6636,
+         4.8773
+        ],
+        "curtosis": [
+         -4.9194,
+         10.969
+        ],
+        "entropy": [
+         -5.8198,
+         -0.33449
+        ]
+       },
+       "description": "variance \u2208 [-4.676, 0.2733], skewness \u2208 [-5.664, 4.877], curtosis \u2208 [-4.919, 10.97], entropy \u2208 [-5.82, -0.3345]",
+       "tp": 128,
+       "fp": 3,
+       "fn": 299,
+       "tn": 530,
+       "precision": 0.9770992366412213,
+       "support": 0.2997658079625293,
+       "lift": 2.1967570659849476,
+       "locality": 0.512165740881352,
+       "proximity": 0.9924536241438909,
+       "score": 0.9372091997498129,
+       "decision_score": 0.9372091997498129,
+       "supporter_ids": [
+        762,
+        775,
+        777,
+        784,
+        799,
+        805,
+        810,
+        811,
+        813,
+        818,
+        829,
+        838,
+        860,
+        863,
+        865,
+        866,
+        871,
+        878,
+        884,
+        890,
+        891,
+        897,
+        921,
+        926,
+        929,
+        931,
+        932,
+        933,
+        935,
+        938,
+        939,
+        951,
+        952,
+        958,
+        960,
+        968,
+        982,
+        988,
+        993,
+        995,
+        996,
+        1001,
+        1006,
+        1012,
+        1013,
+        1019,
+        1021,
+        1027,
+        1028,
+        1041,
+        1048,
+        1049,
+        1054,
+        1055,
+        1056,
+        1057,
+        1067,
+        1074,
+        1080,
+        1082,
+        1089,
+        1104,
+        1109,
+        1110,
+        1112,
+        1114,
+        1115,
+        1116,
+        1117,
+        1118,
+        1122,
+        1128,
+        1134,
+        1136,
+        1141,
+        1143,
+        1150,
+        1151,
+        1158,
+        1165,
+        1170,
+        1175,
+        1176,
+        1177,
+        1178,
+        1179,
+        1183,
+        1184,
+        1189,
+        1195,
+        1197,
+        1212,
+        1219,
+        1226,
+        1229,
+        1232,
+        1236,
+        1237,
+        1240,
+        1244,
+        1245,
+        1250,
+        1251,
+        1256,
+        1257,
+        1263,
+        1265,
+        1271,
+        1273,
+        1280,
+        1290,
+        1292,
+        1293,
+        1297,
+        1298,
+        1300,
+        1301,
+        1306,
+        1317,
+        1318,
+        1326,
+        1333,
+        1353,
+        1356,
+        1360,
+        1361,
+        1362,
+        1366
+       ],
+       "opposer_ids": [
+        374,
+        593,
+        729
+       ],
+       "closure": {
+        "lo": [
+         -4.3773,
+         -5.5167,
+         -4.9194,
+         -5.8198
+        ],
+        "hi": [
+         0.27331,
+         4.8773,
+         10.939,
+         -0.35389
+        ]
+       },
+       "unfalsified": false,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.35695144552856084,
+        "skewness": 0.39442538176293845,
+        "curtosis": 0.6865226653070219,
+        "entropy": 0.5134375438760707
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": {
+        "feature": "curtosis",
+        "supporter_mean": -1.1862266250000004,
+        "opposer_mean": 6.621366666666667,
+        "relative_gap": 0.33735868660332224
+       }
+      },
+      {
+       "rank": 3,
+       "source_id": 858,
+       "label": 1,
+       "box": {
+        "lo": [
+         -4.6765,
+         -5.6636,
+         -5.0394,
+         -6.3862
+        ],
+        "hi": [
+         0.25943,
+         5.0097,
+         10.969,
+         -0.33449
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -4.6765,
+         0.25943
+        ],
+        "skewness": [
+         -5.6636,
+         5.0097
+        ],
+        "curtosis": [
+         -5.0394,
+         10.969
+        ],
+        "entropy": [
+         -6.3862,
+         -0.33449
+        ]
+       },
+       "description": "variance \u2208 [-4.676, 0.2594], skewness \u2208 [-5.664, 5.01], curtosis \u2208 [-5.039, 10.97], entropy \u2208 [-6.386, -0.3345]",
+       "tp": 128,
+       "fp": 3,
+       "fn": 299,
+       "tn": 530,
+       "precision": 0.9770992366412213,
+       "support": 0.2997658079625293,
+       "lift": 2.1967570659849476,
+       "locality": 0.49662706756896513,
+       "proximity": 0.9924536241438909,
+       "score": 0.9372091997498129,
+       "decision_score": 0.9372091997498129,
+       "supporter_ids": [
+        762,
+        775,
+        777,
+        784,
+        799,
+        805,
+        810,
+        811,
+        813,
+        818,
+        829,
+        838,
+        845,
+        858,
+        860,
+        863,
+        865,
+        866,
+        871,
+        878,
+        884,
+        890,
+        891,
+        897,
+        921,
+        926,
+        929,
+        931,
+        933,
+        935,
+        938,
+        939,
+        951,
+        952,
+        958,
+        960,
+        968,
+        982,
+        988,
+        993,
+        995,
+        996,
+        1001,
+        1006,
+        1012,
+        1013,
+        1019,
+        1021,
+        1027,
+        1028,
+        1048,
+        1049,
+        1054,
+        1055,
+        1056,
+        1057,
+        1067,
+        1074,
+        1080,
+        1082,
+        1089,
+        1104,
+        1109,
+        1110,
+        1112,
+        1114,
+        1115,
+        1116,
+        1117,
+        1118,
+        1122,
+        1128,
+        1134,
+        1136,
+        1141,
+        1143,
+        1150,
+        1151,
+        1158,
+        1165,
+        1170,
+        1175,
+        1176,
+        1177,
+        1178,
+        1179,
+        1183,
+        1184,
+        1189,
+        1195,
+        1197,
+        1212,
+        1219,
+        1226,
+        1229,
+        1232,
+        1236,
+        1237,
+        1240,
+        1244,
+        1245,
+        1250,
+        1251,
+        1256,
+        1257,
+        1263,
+        1265,
+        1271,
+        1273,
+        1280,
+        1290,
+        1292,
+        1293,
+        1297,
+        1298,
+        1300,
+        1301,
+        1306,
+        1317,
+        1318,
+        1326,
+        1333,
+        1353,
+        1356,
+        1360,
+        1361,
+        1362,
+        1366
+       ],
+       "opposer_ids": [
+        374,
+        593,
+        729
+       ],
+       "closure": {
+        "lo": [
+         -4.3773,
+         -5.5167,
+         -5.0394,
+         -6.3862
+        ],
+        "hi": [
+         0.25943,
+         5.0097,
+         10.939,
+         -0.35389
+        ]
+       },
+       "unfalsified": false,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.3559505008329187,
+        "skewness": 0.39937960014518403,
+        "curtosis": 0.6917077512714263,
+        "entropy": 0.5664538774746104
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": {
+        "feature": "curtosis",
+        "supporter_mean": -1.1721759218750007,
+        "opposer_mean": 6.621366666666667,
+        "relative_gap": 0.3367515690736268
+       }
+      },
+      {
+       "rank": 4,
+       "source_id": 1027,
+       "label": 1,
+       "box": {
+        "lo": [
+         -4.6765,
+         -5.6636,
+         -4.4379,
+         -4.3741
+        ],
+        "hi": [
+         0.11686,
+         3.735,
+         10.969,
+         -0.33449
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -4.6765,
+         0.11686
+        ],
+        "skewness": [
+         -5.6636,
+         3.735
+        ],
+        "curtosis": [
+         -4.4379,
+         10.969
+        ],
+        "entropy": [
+         -4.3741,
+         -0.33449
+        ]
+       },
+       "description": "variance \u2208 [-4.676, 0.1169], skewness \u2208 [-5.664, 3.735], curtosis \u2208 [-4.438, 10.97], entropy \u2208 [-4.374, -0.3345]",
+       "tp": 108,
+       "fp": 3,
+       "fn": 319,
+       "tn": 530,
+       "precision": 0.972972972972973,
+       "support": 0.2529274004683841,
+       "lift": 2.1874802202671058,
+       "locality": 0.5647036087271419,
+       "proximity": 0.9924536241438909,
+       "score": 0.9274314255207726,
+       "decision_score": 0.9274314255207726,
+       "supporter_ids": [
+        762,
+        775,
+        777,
+        799,
+        805,
+        810,
+        811,
+        813,
+        829,
+        838,
+        860,
+        865,
+        866,
+        871,
+        884,
+        890,
+        891,
+        897,
+        921,
+        926,
+        929,
+        931,
+        933,
+        935,
+        938,
+        951,
+        952,
+        958,
+        960,
+        968,
+        982,
+        988,
+        993,
+        995,
+        996,
+        1001,
+        1006,
+        1012,
+        1013,
+        1019,
+        1021,
+        1027,
+        1048,
+        1054,
+        1055,
+        1056,
+        1057,
+        1067,
+        1074,
+        1080,
+        1082,
+        1104,
+        1109,
+        1112,
+        1114,
+        1115,
+        1116,
+        1117,
+        1118,
+        1128,
+        1134,
+        1136,
+        1141,
+        1143,
+        1151,
+        1158,
+        1165,
+        1170,
+        1175,
+        1176,
+        1177,
+        1178,
+        1179,
+        1184,
+        1189,
+        1195,
+        1197,
+        1212,
+        1219,
+        1226,
+        1236,
+        1237,
+        1240,
+        1245,
+        1250,
+        1251,
+        1256,
+        1257,
+        1263,
+        1265,
+        1273,
+        1280,
+        1290,
+        1292,
+        1293,
+        1297,
+        1298,
+        1300,
+        1301,
+        1306,
+        1317,
+        1318,
+        1326,
+        1353,
+        1356,
+        1360,
+        1361,
+        1362
+       ],
+       "opposer_ids": [
+        374,
+        593,
+        729
+       ],
+       "closure": {
+        "lo": [
+         -4.3773,
+         -5.5167,
+         -4.4379,
+         -4.3741
+        ],
+        "hi": [
+         0.11686,
+         3.735,
+         10.939,
+         -0.35389
+        ]
+       },
+       "unfalsified": false,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.34566918345124,
+        "skewness": 0.3516821517173252,
+        "curtosis": 0.6657175078748493,
+        "entropy": 0.37811672204801805
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": {
+        "feature": "curtosis",
+        "supporter_mean": -1.1539900740740745,
+        "opposer_mean": 6.621366666666667,
+        "relative_gap": 0.3359657758720987
+       }
+      },
+      {
+       "rank": 5,
+       "source_id": 1271,
+       "label": 1,
+       "box": {
+        "lo": [
+         -4.6765,
+         -5.6636,
+         -4.5415,
+         -4.2526
+        ],
+        "hi": [
+         -0.071503,
+         3.7412,
+         10.969,
+         -0.33449
+        ]
+       },
+       "intervals": {
+        "variance": [
+         -4.6765,
+         -0.071503
+        ],
+        "skewness": [
+         -5.6636,
+         3.7412
+        ],
+        "curtosis": [
+         -4.5415,
+         10.969
+        ],
+        "entropy": [
+         -4.2526,
+         -0.33449
+        ]
+       },
+       "description": "variance \u2208 [-4.676, -0.0715], skewness \u2208 [-5.664, 3.741], curtosis \u2208 [-4.542, 10.97], entropy \u2208 [-4.253, -0.3345]",
+       "tp": 105,
+       "fp": 3,
+       "fn": 322,
+       "tn": 530,
+       "precision": 0.9722222222222222,
+       "support": 0.2459016393442623,
+       "lift": 2.185792349726776,
+       "locality": 0.5697655753383564,
+       "proximity": 0.9924536241438909,
+       "score": 0.9256580928310513,
+       "decision_score": 0.9256580928310513,
+       "supporter_ids": [
+        762,
+        775,
+        777,
+        799,
+        805,
+        810,
+        811,
+        813,
+        829,
+        838,
+        860,
+        865,
+        866,
+        871,
+        884,
+        890,
+        891,
+        897,
+        921,
+        926,
+        929,
+        931,
+        933,
+        935,
+        938,
+        951,
+        952,
+        958,
+        960,
+        968,
+        982,
+        988,
+        993,
+        995,
+        996,
+        1006,
+        1012,
+        1013,
+        1019,
+        1021,
+        1048,
+        1054,
+        1055,
+        1056,
+        1057,
+        1067,
+        1074,
+        1080,
+        1082,
+        1104,
+        1109,
+        1112,
+        1114,
+        1115,
+        1116,
+        1117,
+        1118,
+        1128,
+        1134,
+        1136,
+        1141,
+        1143,
+        1151,
+        1158,
+        1165,
+        1170,
+        1175,
+        1176,
+        1177,
+        1178,
+        1179,
+        1184,
+        1189,
+        1195,
+        1197,
+        1212,
+        1219,
+        1226,
+        1236,
+        1237,
+        1240,
+        1245,
+        1250,
+        1251,
+        1256,
+        1257,
+        1263,
+        1265,
+        1271,
+        1273,
+        1280,
+        1292,
+        1293,
+        1297,
+        1298,
+        1300,
+        1301,
+        1306,
+        1317,
+        1318,
+        1326,
+        1356,
+        1360,
+        1361,
+        1362
+       ],
+       "opposer_ids": [
+        374,
+        593,
+        729
+       ],
+       "closure": {
+        "lo": [
+         -4.3773,
+         -5.5167,
+         -4.5415,
+         -4.2526
+        ],
+        "hi": [
+         -0.071503,
+         3.7412,
+         10.939,
+         -0.35389
+        ]
+       },
+       "unfalsified": false,
+       "closed": false,
+       "strict_hypothesis": false,
+       "relative_widths": {
+        "variance": 0.33208554182982497,
+        "skewness": 0.3519141468379439,
+        "curtosis": 0.6701939654241185,
+        "entropy": 0.3667440445546872
+       },
+       "accepted": false,
+       "multiplicity": 1,
+       "covers_only_source": false,
+       "closure_contains_query": false,
+       "contrast": {
+        "feature": "curtosis",
+        "supporter_mean": -1.1097964571428576,
+        "opposer_mean": 6.621366666666667,
+        "relative_gap": 0.33405621168154603
+       }
+      }
+     ],
+     "feature_ranges": {
+      "variance": [
+       -7.0421,
+       6.8248
+      ],
+      "skewness": [
+       -13.7731,
+       12.9516
+      ],
+      "curtosis": [
+       -5.2159,
+       17.9274
+      ],
+      "entropy": [
+       -8.5482,
+       2.1353
+      ]
+     },
+     "class_sizes": {
+      "0": 533,
+      "1": 427
+     },
+     "n_train": 960,
+     "min_support": 2
+    }
+   },
+   "k_comparison": {
+    "qw_precision": [
+     {
+      "k": 1,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 0.9911827391342967
+      },
+      "retained_classes": [
+       1
+      ],
+      "retained_sources": [
+       938
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 3,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 2.969000144185177
+      },
+      "retained_classes": [
+       1,
+       1,
+       1
+      ],
+      "retained_sources": [
+       938,
+       1365,
+       1182
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 5,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 4.932027150328558
+      },
+      "retained_classes": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "retained_sources": [
+       938,
+       1365,
+       1182,
+       816,
+       1060
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 10,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 9.766987317070583
+      },
+      "retained_classes": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "retained_sources": [
+       938,
+       1365,
+       1182,
+       816,
+       1060,
+       999,
+       1243,
+       877,
+       1065,
+       1181
+      ],
+      "unanimous": true
+     }
+    ],
+    "graded_hypothesis": [
+     {
+      "k": 1,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 0.9376214715736494
+      },
+      "retained_classes": [
+       1
+      ],
+      "retained_sources": [
+       1224
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 3,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 2.8120398710732752
+      },
+      "retained_classes": [
+       1,
+       1,
+       1
+      ],
+      "retained_sources": [
+       1224,
+       1041,
+       858
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 5,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 4.6651293894251
+      },
+      "retained_classes": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "retained_sources": [
+       1224,
+       1041,
+       858,
+       1027,
+       1271
+      ],
+      "unanimous": true
+     },
+     {
+      "k": 10,
+      "predicted": 1,
+      "margin": 1.0,
+      "class_weights": {
+       "0": 0.0,
+       "1": 9.217497524598521
+      },
+      "retained_classes": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "retained_sources": [
+       1224,
+       1041,
+       858,
+       1027,
+       1271,
+       1333,
+       1089,
+       1257,
+       1353,
+       1080
+      ],
+      "unanimous": true
+     }
+    ]
+   }
+  }
+ ]
+}

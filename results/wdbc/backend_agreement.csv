@@ -1,0 +1,3 @@
+dataset,backends,queries,n_queries,n_candidates,n_cells,tp_equal,fp_equal,mask_equal_cells
+wdbc,naive=numpy=bitset,naive subset,20,7960,3168080,7960,7960,3168080
+wdbc,numpy=bitset,all test,171,68058,27087084,68058,68058,27087084

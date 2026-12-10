@@ -1,0 +1,11 @@
+{
+  "dataset": "Blood Transfusion Service Center",
+  "uci_id": 176,
+  "doi": "https://doi.org/10.24432/C5GS39",
+  "url": "https://archive.ics.uci.edu/static/public/176/blood+transfusion+service+center.zip",
+  "license": "CC BY 4.0 (UCI Machine Learning Repository)",
+  "file": "transfusion.data",
+  "archive_sha256": "95c39e2e05972bdc8a9c6fe521184cc8284578885d5b3e0c553d3f7dd9543221",
+  "file_sha256": "96c8e1091b9c037bcaf25a19b24b49d07771cd88689ffd273e056e9e8845ffe7",
+  "retrieved_utc": "2026-12-10T17:07:31Z"
+}

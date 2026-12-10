@@ -1,0 +1,14 @@
+dataset,model,metric,strategy,k,n_queries,n_features,rules_mean,rules_median,rules_max,conditions_mean,supporters_per_rule_mean,opposers_per_rule_mean,evidence_objects_mean,frac_empty_explanation,f1_split0,abstention_rate_split0
+transfusion,qw_precision/shared/k=1,qw_precision,shared,1,225,3,1,1,1,3,7.946666667,0.7377777778,8.684444444,0,0.3461538462,0
+transfusion,qw_precision/shared/k=3,qw_precision,shared,3,225,3,3,3,3,9,7.343703704,0.7762962963,24.36,0,0.4375,0
+transfusion,qw_precision/shared/k=5,qw_precision,shared,5,225,3,5,5,5,15,8.986666667,0.9457777778,49.66222222,0,0.4565217391,0
+transfusion,qw_precision/shared/k=10,qw_precision,shared,10,225,3,10,10,10,30,9.841777778,1.197777778,110.3955556,0,0.4367816092,0
+transfusion,graded_hypothesis/shared/k=1,graded_hypothesis,shared,1,225,3,1,1,1,3,27.75111111,1.622222222,29.37333333,0,0.4,0
+transfusion,graded_hypothesis/shared/k=3,graded_hypothesis,shared,3,225,3,3,3,3,9,27.65185185,1.828148148,88.44,0,0.4235294118,0
+transfusion,graded_hypothesis/shared/k=5,graded_hypothesis,shared,5,225,3,5,5,5,15,27.71733333,1.880888889,147.9911111,0,0.4418604651,0
+transfusion,graded_hypothesis/shared/k=10,graded_hypothesis,shared,10,225,3,10,10,10,30,27.96222222,2.399111111,303.6133333,0,0.4470588235,0
+transfusion,qw_precision/all,qw_precision,all,0,225,3,399,399,399,1197,35.528978,20.81757728,22482.27556,0,0.2258064516,0
+transfusion,graded_hypothesis/all,graded_hypothesis,all,0,225,3,399,399,399,1197,35.528978,20.81757728,22482.27556,0,0.5390070922,0
+transfusion,wracc/per_class/k=10,wracc,per_class,10,225,3,20,20,20,60,75.50377778,51.25422222,2535.16,0,0.4366812227,0
+transfusion,classical_rule,-,classical_rule,0,225,3,23.47555556,15,96,70.42666667,6.09891357,0,152.1466667,0.2044444444,0.1538461538,0.5333333333
+transfusion,accepted_share,-,accepted_share,0,225,3,23.47555556,15,96,70.42666667,6.09891357,0,152.1466667,0.2044444444,0.4421052632,0.2044444444

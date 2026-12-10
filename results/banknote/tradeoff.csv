@@ -1,0 +1,21 @@
+dataset,model,family,metric,strategy,k,f1_mean,f1_std,n_splits,f1_source,size_per_prediction,unit,rules_per_prediction,size_mean_over_splits,conditions_unit
+banknote,qw_precision/shared/k=1,lazy,qw_precision,shared,1,0.9986405639,0.00230982372,10,lazy_grid_summary.csv,4,interval conditions of the retained candidates,1,,True
+banknote,qw_precision/shared/k=3,lazy,qw_precision,shared,3,0.9986405639,0.00230982372,10,lazy_grid_summary.csv,12,interval conditions of the retained candidates,3,,True
+banknote,qw_precision/shared/k=5,lazy,qw_precision,shared,5,0.9986405639,0.00230982372,10,lazy_grid_summary.csv,20,interval conditions of the retained candidates,5,,True
+banknote,qw_precision/shared/k=10,lazy,qw_precision,shared,10,0.9975550762,0.002985975471,10,lazy_grid_summary.csv,40,interval conditions of the retained candidates,10,,True
+banknote,graded_hypothesis/shared/k=1,lazy,graded_hypothesis,shared,1,0.9908952798,0.00472442093,10,lazy_grid_summary.csv,4,interval conditions of the retained candidates,1,,True
+banknote,graded_hypothesis/shared/k=3,lazy,graded_hypothesis,shared,3,0.9917324389,0.004323349085,10,lazy_grid_summary.csv,12,interval conditions of the retained candidates,3,,True
+banknote,graded_hypothesis/shared/k=5,lazy,graded_hypothesis,shared,5,0.9920124995,0.003997873442,10,lazy_grid_summary.csv,20,interval conditions of the retained candidates,5,,True
+banknote,graded_hypothesis/shared/k=10,lazy,graded_hypothesis,shared,10,0.9920094347,0.004411408027,10,lazy_grid_summary.csv,40,interval conditions of the retained candidates,10,,True
+banknote,qw_precision/all,lazy,qw_precision,all,0,0.9717279404,0.008551864905,10,lazy_grid_summary.csv,3796,interval conditions of the retained candidates,949,,True
+banknote,graded_hypothesis/all,lazy,graded_hypothesis,all,0,0.9951335715,0.005505497289,10,lazy_grid_summary.csv,3796,interval conditions of the retained candidates,949,,True
+banknote,locality/shared/k=1,lazy,locality,shared,1,0.9986405639,0.00230982372,10,lazy_grid_summary.csv,4,interval conditions of the retained candidates,1,,True
+banknote,classical_rule,lazy,-,classical_rule,0,0.03112616103,0.01266543695,10,lazy_grid_summary.csv,1557.213592,interval conditions of the accepted candidates,389.3033981,,True
+banknote,accepted_share,lazy,-,accepted_share,0,0.9896128929,0.005713538669,10,lazy_grid_summary.csv,1557.213592,interval conditions of the accepted candidates,389.3033981,,True
+banknote,validated (split 0: locality/shared/k=1),lazy validated,locality,shared,1,0.9986405639,0.00230982372,10,lazy_validated_summary.csv (scope overall),4,interval conditions of the retained candidates,1,,True
+banknote,knn,baseline,-,-,0,0.9983680844,0.002292288029,10,baselines_summary.csv,12,stored feature values of the k neighbours,,18.4,False
+banknote,logreg,baseline,-,-,0,0.9894263316,0.003472263528,10,baselines_summary.csv,5,coefficients and intercept,,5,False
+banknote,svm_rbf,baseline,-,-,0,1,0,10,baselines_summary.csv,37,support vectors,,66.7,False
+banknote,decision_tree,baseline,-,-,0,0.9803109498,0.005750980828,10,baselines_summary.csv,4.65776699,conditions on the decision path,,4.557281553,True
+banknote,random_forest,baseline,-,-,0,0.9921128371,0.006203652779,10,baselines_summary.csv,450.1407767,conditions on the decision paths of all trees,,446.9643204,True
+banknote,xgboost,baseline,-,-,0,0.996727243,0.003354396172,10,baselines_summary.csv,310.381068,conditions on the decision paths of all trees,,302.6575243,True

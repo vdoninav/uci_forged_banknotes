@@ -1,0 +1,14 @@
+dataset,model,metric,strategy,k,n_queries,n_features,rules_mean,rules_median,rules_max,conditions_mean,supporters_per_rule_mean,opposers_per_rule_mean,evidence_objects_mean,frac_empty_explanation,f1_split0,abstention_rate_split0
+wdbc,qw_precision/shared/k=1,qw_precision,shared,1,171,30,1,1,1,30,1,0,1,0,0.953125,0
+wdbc,qw_precision/shared/k=3,qw_precision,shared,3,171,30,3,3,3,90,1,0,3,0,0.9677419355,0
+wdbc,qw_precision/shared/k=5,qw_precision,shared,5,171,30,5,5,5,150,1,0,5,0,0.9516129032,0
+wdbc,qw_precision/shared/k=10,qw_precision,shared,10,171,30,10,10,10,300,1,0,10,0,0.9593495935,0
+wdbc,graded_hypothesis/shared/k=1,graded_hypothesis,shared,1,171,30,1,1,1,30,2.081871345,0.04678362573,2.128654971,0,0.347826087,0
+wdbc,graded_hypothesis/shared/k=3,graded_hypothesis,shared,3,171,30,3,3,3,90,1.625730994,0.03313840156,4.976608187,0,0.6341463415,0
+wdbc,graded_hypothesis/shared/k=5,graded_hypothesis,shared,5,171,30,5,5,5,150,1.430409357,0.02339181287,7.269005848,0,0.6821705426,0
+wdbc,graded_hypothesis/shared/k=10,graded_hypothesis,shared,10,171,30,10,10,10,300,1.250292398,0.0269005848,12.77192982,0,0.8372093023,0
+wdbc,qw_precision/all,qw_precision,all,0,171,30,398,398,398,11940,1.007052808,0.003805577596,402.3216374,0,0.8869565217,0
+wdbc,graded_hypothesis/all,graded_hypothesis,all,0,171,30,398,398,398,11940,1.007052808,0.003805577596,402.3216374,0,0.8869565217,0
+wdbc,locality/shared/k=3,locality,shared,3,171,30,3,3,3,90,1,0,3,0,0.9677419355,0
+wdbc,classical_rule,-,classical_rule,0,171,30,1.134502924,0,10,34.03508772,2.337922932,0,2.941520468,0.5555555556,0.02298850575,0.5906432749
+wdbc,accepted_share,-,accepted_share,0,171,30,1.134502924,0,10,34.03508772,2.337922932,0,2.941520468,0.5555555556,0.02173913043,0.5555555556
